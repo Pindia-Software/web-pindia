@@ -640,6 +640,18 @@ ul, ol { list-style: none; }
   margin-bottom: var(--sp-12);
 }
 
+/* Nota bajo un CTA: plazo y condiciones del presupuesto */
+.cta-note {
+  font-size: var(--text-sm);
+  color: var(--text-3);
+  line-height: var(--lh-base);
+  margin-top: var(--sp-3);
+}
+.hero__actions .cta-note {
+  flex-basis: 100%;
+  margin-top: 0;
+}
+
 .hero__stats {
   display: flex;
   gap: var(--sp-8);
