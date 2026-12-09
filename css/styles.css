@@ -3705,7 +3705,11 @@ ul, ol { list-style: none; }
   .hero--scroll .hero__scroll {
     display: none;
   }
-  .hero--scroll .hero__actions {
+}
+
+/* Móvil en horizontal: sin subtítulo, para que el botón quepa en pantalla */
+@media (max-height: 450px) {
+  .hero--scroll .hero__sub-stack {
     display: none;
   }
 }
@@ -3730,9 +3734,6 @@ ul, ol { list-style: none; }
     align-items: start;
     padding-block: var(--sp-4) 0;
   }
-  .hero--scroll .hero__actions {
-    display: none;
-  }
   .hero--scroll .hero__scroll {
     display: none;
   }
@@ -3752,6 +3753,21 @@ ul, ol { list-style: none; }
 
 /* ── Mobile portrait: size robot by viewport height (30–40vh) ── */
 @media (max-width: 639px) and (orientation: portrait) {
+  /* El robot va debajo del texto, no superpuesto, para que el botón de
+     presupuesto quede libre en la primera pantalla. */
+  .hero--scroll .hero__sticky {
+    flex-direction: column;
+  }
+  .hero--scroll .hero__sticky > .container {
+    width: 100%;
+  }
+  .hero--scroll .hero__visual {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    align-self: flex-end;
+    margin-top: var(--sp-6);
+  }
   .hero__visual {
     width: auto;
     max-width: 80vw;
