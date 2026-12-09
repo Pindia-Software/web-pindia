@@ -383,6 +383,30 @@ function loadAnalytics() {
   gtag('config', GA_ID, { anonymize_ip: true });
 }
 
+/* ── Eventos de conversión ──
+   Solo se envían si GA ya está cargado, es decir, con consentimiento de
+   analítica. Nunca se mandan datos personales (nombre, email, teléfono
+   escrito en el formulario): solo el tipo de consulta y la página. */
+function trackEvent(name, params) {
+  if (typeof window.gtag === 'function' && document.getElementById('gtag-script')) {
+    window.gtag('event', name, params);
+  }
+}
+
+/* Clic en cualquier enlace tel: (navbar, footer, contacto, servicios…).
+   Delegado en document para cubrir también enlaces que se pinten después. */
+document.addEventListener('click', (e) => {
+  const link = e.target.closest?.('a[href^="tel:"]');
+  if (!link) return;
+  trackEvent('phone_click', {
+    page_path: location.pathname,
+    link_location: link.closest('.wa') ? 'whatsapp'
+      : link.closest('footer') ? 'footer'
+      : link.closest('nav, header') ? 'navbar'
+      : 'contenido'
+  });
+});
+
 /* ── Contact form: honeypot + time-gate + validation ── */
 (function initForms() {
   const forms = document.querySelectorAll('.contact-form');
@@ -452,6 +476,11 @@ function loadAnalytics() {
         });
 
         if (res.ok) {
+          // El asunto se lee antes de sustituir el formulario por el mensaje de éxito
+          trackEvent('generate_lead', {
+            form_topic: body.asunto || 'sin-asunto',
+            page_path: location.pathname
+          });
           form.innerHTML = `
             <div class="form-success" role="status">
               <div class="form-success__image">
