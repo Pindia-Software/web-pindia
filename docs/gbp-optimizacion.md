@@ -147,6 +147,18 @@ Google prioriza fichas con fotos reales y recientes. Objetivo mínimo: **logo + 
 
 Publica 1 cada 1-2 semanas. Tipo "Novedad". Máx. útil ~1.500 car., pero lo ideal es corto + botón + imagen.
 
+**Estado al 9-dic-2026** (comprobado en la ficha):
+
+| Post | Estado |
+|---|---|
+| Post 1, diseño web | Publicado hacia agosto de 2026, con imagen |
+| Post 2, mantenimiento | Publicado hacia agosto de 2026, **sin imagen** y con el texto antiguo de abajo |
+| Post 3, software a medida | Publicado el 9-dic-2026 con el robot (`assets/img/software-robot.webp` pasado a JPG) |
+
+Entre agosto y diciembre no se publicó nada. El siguiente toca hacia el 16 o el 23 de diciembre y hay que escribirlo nuevo: los tres de abajo ya están usados.
+
+Imágenes: la ficha no admite WebP. Se convierte con `sips -s format jpeg assets/img/<nombre>.webp --out <nombre>.jpg`.
+
 ### Post 1 — Diseño web
 ```
 ¿Necesitas una web profesional en Santander?
@@ -169,11 +181,11 @@ Cuéntanos qué web tienes y te decimos qué necesita.
 - **Botón:** `Más información` → `https://pindia.es/servicios/mantenimiento-web?utm_source=google&utm_medium=organic&utm_campaign=gbp`
 - **Imagen:** cover de mantenimiento.
 
-### Post 3 — Software a medida (reserva)
+### Post 3: Software a medida (publicado el 9-dic-2026)
 ```
 Software a medida para tu empresa
 
-Desarrollamos aplicaciones de gestión, apps móviles e integraciones que se adaptan a cómo trabajas. Somos los creadores de TrowelApp, un SaaS usado por constructoras en varios países.
+Desarrollamos aplicaciones de gestión, apps móviles e integraciones que se adaptan a cómo trabajas. Somos los creadores de TrowelApp, un SaaS que usan constructoras en varios países.
 
 Hablemos de tu proyecto.
 ```
