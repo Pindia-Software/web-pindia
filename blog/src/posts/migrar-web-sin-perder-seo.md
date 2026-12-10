@@ -153,7 +153,7 @@ Suele añadir entre un 20 y un 30 % al coste del rediseño. Es sensiblemente men
 - [WordPress, plantilla o desarrollo a medida](https://pindia.es/blog/posts/wordpress-vs-desarrollo-medida-cantabria/), elige bien la plataforma antes de moverte.
 - [Posicionamiento web y SEO local en Santander](https://pindia.es/blog/posts/posicionamiento-web-santander/), lo primero que se resiente en una migración de negocio local.
 
-Si estás planificando un rediseño y quieres que no te cueste el posicionamiento, [hablemos](/contacto/). En la primera reunión te enseñamos qué hay en juego y dónde está el riesgo, antes de tocar nada.
+Si estás planificando un rediseño y quieres que no te cueste el posicionamiento, [hablemos](/contacto/?asunto=rediseno). En la primera reunión te enseñamos qué hay en juego y dónde está el riesgo, antes de tocar nada.
 
 <script type="application/ld+json">
 {

@@ -129,7 +129,7 @@ En sectores donde vendes capacidad, sí. Tus instalaciones, tu equipo y tu produ
 - [Diseño web profesional](https://pindia.es/blog/posts/diseno-web-profesional/), los criterios objetivos para juzgar una web.
 - [Cuánto cuesta una página web](https://pindia.es/blog/posts/precio-pagina-web-cantabria/), si toca rehacerla, los tramos reales.
 
-Si has reconocido varios de estos en tu web y quieres saber cuáles tienen arreglo y cuáles no, [hablemos](/contacto/).
+Si has reconocido varios de estos en tu web y quieres saber cuáles tienen arreglo y cuáles no, [hablemos](/contacto/?asunto=rediseno).
 
 <script type="application/ld+json">
 {

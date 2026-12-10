@@ -199,12 +199,26 @@
               </div>
 
               <div class="field">
+                <label class="field__label" for="web_actual">Web actual</label>
+                <input
+                  class="field__input"
+                  type="text"
+                  id="web_actual"
+                  name="web_actual"
+                  inputmode="url"
+                  autocomplete="url"
+                  spellcheck="false"
+                  placeholder="miempresa.es (si ya tienes una)">
+              </div>
+
+              <div class="field">
                 <label class="field__label" for="asunto">
                   Asunto <span style="color:var(--accent)" aria-hidden="true">*</span>
                 </label>
                 <select class="field__select" id="asunto" name="asunto" required>
                   <option value="" disabled selected>Selecciona un asunto</option>
                   <option value="diseno-web">Diseño web</option>
+                  <option value="rediseno">Rediseñar mi web actual</option>
                   <option value="mantenimiento">Mantenimiento web</option>
                   <option value="desarrollo-software">Desarrollo software</option>
                   <option value="app-movil">App móvil</option>
