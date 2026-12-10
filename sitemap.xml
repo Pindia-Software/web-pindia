@@ -30,6 +30,13 @@
   </url>
 
   <url>
+    <loc>https://pindia.es/servicios/rediseno-web</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://pindia.es/servicios/desarrollo-software</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -150,7 +157,7 @@
 
   <url>
     <loc>https://pindia.es/contacto/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -164,7 +171,7 @@
 
   <url>
     <loc>https://pindia.es/politica-privacidad/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>

@@ -9,6 +9,7 @@ Pindia Software es una empresa de desarrollo de software y diseño web con sede 
 - [Servicios](https://pindia.es/servicios/): Resumen de servicios de diseño, desarrollo y mantenimiento.
 - [Diseño web](https://pindia.es/servicios/diseno-web): Diseño y desarrollo web a medida en Santander y Cantabria. Incluye casos reales de la región, perfiles por sector y precios de partida.
 - [Diseño web en Torrelavega](https://pindia.es/servicios/diseno-web-torrelavega): Variante local para la comarca del Besaya.
+- [Rediseño web](https://pindia.es/servicios/rediseno-web): Rediseño de webs de empresa con migración y redirecciones para conservar el posicionamiento. Señales de cuándo toca, fases y precio de partida.
 - [Desarrollo de software](https://pindia.es/servicios/desarrollo-software): Software a medida en .NET, ERPs e integraciones.
 - [Apps móviles y APIs](https://pindia.es/servicios/apps-mobile-api): Apps móviles multiplataforma e integraciones por API.
 - [Mantenimiento web](https://pindia.es/servicios/mantenimiento-web): Planes de mantenimiento desde 99 €/mes.

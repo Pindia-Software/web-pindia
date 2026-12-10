@@ -822,6 +822,7 @@ function renderSitemap(posts, totalPages, tagPlan = []) {
     { loc: `${SITE_URL}/servicios/`,                         lastmod: pageLastModified('src/servicios/index.html'), changefreq: 'monthly', priority: '0.9' },
     { loc: `${SITE_URL}/servicios/diseno-web`,               lastmod: pageLastModified('src/servicios/diseno-web.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/servicios/diseno-web-torrelavega`,   lastmod: pageLastModified('src/servicios/diseno-web-torrelavega.html'), changefreq: 'monthly', priority: '0.7' },
+    { loc: `${SITE_URL}/servicios/rediseno-web`,             lastmod: pageLastModified('src/servicios/rediseno-web.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/servicios/desarrollo-software`,      lastmod: pageLastModified('src/servicios/desarrollo-software.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/servicios/apps-mobile-api`,          lastmod: pageLastModified('src/servicios/apps-mobile-api.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/servicios/mantenimiento-web`,        lastmod: pageLastModified('src/servicios/mantenimiento-web.html'), changefreq: 'monthly', priority: '0.8' },
