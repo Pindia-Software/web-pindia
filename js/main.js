@@ -83,11 +83,39 @@
 
   let navTicking = false;
   let lastScrolled = false;
+  /* ¿Lo que pasa por debajo del menú es claro? Busca el primer fondo
+     opaco (incluidos ::before/::after) bajo el borde inferior del menú. */
+  function luz(c) {
+    const m = c && c.match(/[\d.]+/g);
+    if (!m || (m[3] !== undefined && +m[3] < 0.5)) return null;
+    return (0.2126 * m[0] + 0.7152 * m[1] + 0.0722 * m[2]) / 255;
+  }
+  function fondoClaro() {
+    const y = nav.getBoundingClientRect().bottom + 2;
+    let el = document.elementFromPoint(window.innerWidth / 2, y);
+    while (el && el !== document.documentElement) {
+      if (el.dataset && el.dataset.nav) return el.dataset.nav === 'claro';
+      if (el.tagName === 'IMG' || el.tagName === 'PICTURE' || el.tagName === 'VIDEO') return false;
+      const cs = getComputedStyle(el);
+      const l = luz(cs.backgroundColor) ??
+                luz(getComputedStyle(el, '::after').backgroundColor) ??
+                luz(getComputedStyle(el, '::before').backgroundColor);
+      if (l !== null) return l > 0.6;
+      el = el.parentElement;
+    }
+    return false;
+  }
+  let lastClaro = null;
   function applyScrollState() {
     const scrolled = window.scrollY > 20;
     if (scrolled !== lastScrolled) {
       nav.classList.toggle('is-scrolled', scrolled);
       lastScrolled = scrolled;
+    }
+    const claro = fondoClaro();
+    if (claro !== lastClaro) {
+      nav.classList.toggle('is-claro', claro);
+      lastClaro = claro;
     }
     navTicking = false;
   }
@@ -155,6 +183,33 @@
       ticking = true;
     }
   }, { passive: true });
+})();
+
+/* ── Hero con foto: se fija, se difumina y el bloque siguiente lo tapa ── */
+(function initHeroCortina() {
+  const hero = document.querySelector('.hero--foto');
+  if (!hero) return;
+  const quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let ticking = false;
+
+  function update() {
+    ticking = false;
+    const vh = window.innerHeight;
+    if (window.innerWidth < 768) {
+      hero.style.setProperty('--hero-top', -Math.max(0, hero.offsetHeight - vh) + 'px');
+    }
+    // offsetTop no sirve en un elemento sticky: se mide por el bloque que sube encima
+    const siguiente = hero.nextElementSibling;
+    const p = siguiente ? Math.min(1, Math.max(0, 1 - siguiente.getBoundingClientRect().top / vh)) : 0;
+    if (!quieto) hero.style.setProperty('--hero-p', p.toFixed(3));
+    hero.classList.toggle('is-tapado', p >= 1);
+  }
+  function pedir() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', pedir, { passive: true });
+  window.addEventListener('resize', pedir);
+  update();
 })();
 
 /* ── Scroll reveal: IntersectionObserver ── */
@@ -542,250 +597,88 @@ document.querySelectorAll('.yt-facade').forEach(wrapper => {
 });
 
 /* ============================================
-   SCROLL-DRIVEN VIDEO ANIMATION
-   Robot WebP frame sequence synced to hero scroll.
-   Smooth scrubbing via rAF + lerp. Scroll lock handled
-   naturally by the 260vh container + sticky layout.
+   HERO: titular que rota con efecto de máquina de escribir
+   Cada pocos segundos cambia la línea del H1 y su subtítulo.
+   Con movimiento reducido se queda fija la primera línea.
    ============================================ */
-(function initScrollVideo() {
-  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const isMobile       = window.matchMedia('(max-width: 639px)').matches;
-  /* Hero estático (sin scroll-scrubbing) en móvil y con movimiento reducido:
-     dibuja un único frame y muestra el primer mensaje del H1. Evita la tarea
-     larga de JS (~1s) y la carga de 112 frames (~1,2 MB) → PageSpeed móvil. */
-  const staticHero     = prefersReduced || isMobile;
+(function initHeroRotator() {
+  const hero = document.getElementById('hero');
+  const heroH1 = hero && hero.querySelector('.hero__h1');
+  if (!heroH1) return;
+  const lines = heroH1.querySelectorAll('.hero__h1-line');
+  const subs  = hero.querySelectorAll('.hero__sub-line');
+  if (lines.length < 2) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const section  = document.getElementById('hero-scroll');
-  const canvas   = document.getElementById('scroll-canvas');
-  const skeleton = document.getElementById('scroll-skeleton');
-  const progress = document.getElementById('scroll-progress-fill');
-  const hint     = document.getElementById('scroll-hint');
-  const sticky   = section && section.querySelector('.hero__sticky');
-  const heroH1   = section && section.querySelector('.hero__h1');
-  const heroLines = heroH1 ? heroH1.querySelectorAll('.hero__h1-line') : [];
-  if (!staticHero && heroH1 && heroLines.length) heroH1.classList.add('hero__h1--animated');
-  const heroSubLines = section ? section.querySelectorAll('.hero__sub-line') : [];
-  let lastLineIndex = -1;
+  heroH1.classList.add('hero__h1--animated');
 
-  /* Typewriter setup: snapshot text-node content per h1 line, then empty
-     them. Markup like <em> is preserved; chars stream back in document
-     order on first activation. Skip line 0 — visible from page load. */
-  heroLines.forEach((line, i) => {
-    if (i === 0) {
-      line._typed = true;
-      line.classList.add('is-active');
-      return;
-    }
-    if (staticHero) {
-      /* No vaciamos las líneas 2/3: quedan en el DOM (SEO) pero ocultas por
-         CSS (:not(.is-active) → display:none). Solo se muestra la línea 0. */
-      line._typed = true;
-      return;
-    }
+  /* Guarda el texto de las líneas 2 y 3 y las vacía; se reescriben al activarse. */
+  lines.forEach((line, i) => {
+    if (i === 0) { line._typed = true; return; }
     const nodes = [];
     const walker = document.createTreeWalker(line, NodeFilter.SHOW_TEXT);
     let n;
-    while ((n = walker.nextNode())) {
-      nodes.push({ node: n, full: n.nodeValue });
-      n.nodeValue = '';
-    }
+    while ((n = walker.nextNode())) { nodes.push({ node: n, full: n.nodeValue }); }
     line._typeNodes = nodes;
-    line._typed = false;
   });
 
-  function playTypewriter(line) {
-    if (!line || line._typed || !line._typeNodes) return;
-    line._typed = true;
+  function escribir(line) {
+    if (!line._typeNodes) return;
+    line._typeNodes.forEach(t => { t.node.nodeValue = ''; });
+    line.classList.remove('is-typed');
     line.classList.add('is-typing');
     const nodes = line._typeNodes;
-    const SPEED = 70;
-    let nodeIdx = 0, charIdx = 0;
-    function step() {
-      while (nodeIdx < nodes.length && charIdx >= nodes[nodeIdx].full.length) {
-        nodeIdx++;
-        charIdx = 0;
-      }
-      if (nodeIdx >= nodes.length) {
+    let ni = 0, ci = 0;
+    (function paso() {
+      while (ni < nodes.length && ci >= nodes[ni].full.length) { ni++; ci = 0; }
+      if (ni >= nodes.length) {
         line.classList.remove('is-typing');
         line.classList.add('is-typed');
         return;
       }
-      const cur = nodes[nodeIdx];
-      cur.node.nodeValue = cur.full.slice(0, ++charIdx);
-      setTimeout(step, SPEED);
+      nodes[ni].node.nodeValue = nodes[ni].full.slice(0, ++ci);
+      setTimeout(paso, 70);
+    })();
+  }
+
+  /* La primera línea también se reescribe a partir de la segunda vuelta. */
+  if (!lines[0]._typeNodes) {
+    const nodes = [];
+    const walker = document.createTreeWalker(lines[0], NodeFilter.SHOW_TEXT);
+    let n;
+    while ((n = walker.nextNode())) { nodes.push({ node: n, full: n.nodeValue }); }
+    lines[0]._typeNodes = nodes;
+  }
+
+  let actual = 0;
+  function mostrar(i) {
+    if (i === actual) return;
+    actual = i;
+    lines.forEach((el, k) => el.classList.toggle('is-active', k === i));
+    subs.forEach((el, k) => el.classList.toggle('is-active', k === i));
+    escribir(lines[i]);
+  }
+
+  /* Escritorio: cada frase ocupa unos 2/3 de pantalla de scroll; hay que bajar
+     varias veces para verlas todas antes de salir del hero (ver .hero--foto en
+     styles.css). Móvil: cambian solas cada 5 s. */
+  if (window.matchMedia('(min-width: 768px)').matches) {
+    let ticking = false;
+    function porScroll() {
+      ticking = false;
+      const s = -hero.getBoundingClientRect().top / window.innerHeight;
+      mostrar(s < 0.6 ? 0 : s < 1.3 ? 1 : 2);
     }
-    step();
+    window.addEventListener('scroll', () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(porScroll); }
+    }, { passive: true });
+    porScroll();
+  } else {
+    setInterval(() => {
+      if (document.hidden) return;
+      mostrar((actual + 1) % lines.length);
+    }, 5000);
   }
-
-  if (!section || !canvas) return;
-
-  const ctx         = canvas.getContext('2d', { alpha: true });
-  const TOTAL       = 112;
-  const FRAME_START = 0;
-  const FRAME_END   = 111;
-  /* Mobile usa frames a 240px ancho (~10KB c/u, total ~1.3MB) en vez de
-     480px (~200KB c/u, total ~22MB). Mismo número de frames, misma
-     animación, 94% menos tráfico. */
-  const BASE_PATH = isMobile
-    ? '/assets/videos/frames-mobile/frame_'
-    : '/assets/videos/frames/frame_';
-  const LERP_FACTOR = 0.15; // lower = smoother / slower to catch up
-  const frames      = new Array(TOTAL);
-  let loadedCount   = 0;
-  let lastDrawn     = -1;
-  let targetFrame   = 0;  // driven by scroll position
-  let currentFrame  = 0;  // interpolated toward targetFrame each rAF tick
-
-  canvas.width  = 480;
-  canvas.height = 762;
-
-  /* ── Preload frames ── */
-  function preloadFrame(i) {
-    if (frames[i]) return;
-    const img    = new Image();
-    const num    = String(i + 1).padStart(4, '0');
-    img.decoding = 'async';
-    img.src      = `${BASE_PATH}${num}.webp`;
-
-    img.onload = () => {
-      loadedCount++;
-      if (i === FRAME_START) {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-        canvas.classList.add('is-ready');
-        if (skeleton) skeleton.classList.add('is-hidden');
-      }
-    };
-
-    frames[i] = img;
-  }
-
-  /* Hero estático: dibuja solo el primer frame (su onload añade .is-ready y
-     oculta el skeleton) y termina — sin loop rAF, sin listeners, sin más frames. */
-  if (staticHero) {
-    preloadFrame(FRAME_START);
-    return;
-  }
-
-  /* Eagerly preload first + last + a few key intermediates so the snap-to-end
-     in the buffer zone always has the final frame ready, even on first scroll. */
-  [FRAME_START, FRAME_END, 28, 56, 84].forEach(preloadFrame);
-
-  let preloadIndex = 1;
-  function preloadNext() {
-    while (preloadIndex < TOTAL && frames[preloadIndex]) preloadIndex++;
-    if (preloadIndex >= TOTAL) return;
-    preloadFrame(preloadIndex++);
-    if (typeof requestIdleCallback !== 'undefined') {
-      requestIdleCallback(preloadNext, { timeout: 200 });
-    } else {
-      setTimeout(preloadNext, 8);
-    }
-  }
-  requestAnimationFrame(preloadNext);
-
-  /* ── Draw frame by index, fall back to nearest loaded frame ── */
-  function drawFrame(index) {
-    const img = frames[index];
-    if (img && img.complete && img.naturalWidth > 0) {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-      lastDrawn = index;
-      return;
-    }
-    for (let d = 1; d < 16; d++) {
-      const prev = frames[index - d];
-      const next = frames[index + d];
-      const fb   = (prev && prev.complete && prev.naturalWidth > 0) ? prev
-                 : (next && next.complete && next.naturalWidth > 0) ? next
-                 : null;
-      if (fb) {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        ctx.drawImage(fb, 0, 0, canvas.width, canvas.height);
-        return;
-      }
-    }
-  }
-
-  /* ── Update side effects for progress p (0–1) ── */
-  function applyEffects(p) {
-    if (progress) progress.style.transform = `scaleX(${p})`;
-    if (hint)     hint.classList.toggle('is-hidden', p > 0.05);
-    if (sticky) {
-      const angle = p * Math.PI;
-      sticky.style.setProperty('--glow-x', (22 * Math.sin(angle))       + 'vw');
-      sticky.style.setProperty('--glow-y', (28 * (1 - Math.cos(angle))) + 'vh');
-    }
-    if (heroLines.length) {
-      const idx = p < 0.2 ? 0 : p < 0.6 ? 1 : 2;
-      if (idx !== lastLineIndex) {
-        heroLines.forEach((el, i) => el.classList.toggle('is-active', i === idx));
-        heroSubLines.forEach((el, i) => el.classList.toggle('is-active', i === idx));
-        lastLineIndex = idx;
-        playTypewriter(heroLines[idx]);
-      }
-    }
-  }
-
-  /* ── Robot siempre visible: no fade al final de la animación ── */
-  function applyFade(_uncapped) {}
-
-  /* ── Read scroll position → update targetFrame ──
-     Animation completes at ANIM_END (85%) of the sticky range.
-     The remaining 15% is a lerp/snap buffer: the last frame is fully
-     rendered before the sticky releases and the next section enters. */
-  const ANIM_END = 0.85;
-
-  let _sectionRectCache = null;
-  let _lastScrollY = -1;
-  function getUncappedProgress() {
-    if (window.scrollY === _lastScrollY && _sectionRectCache) {
-      return -_sectionRectCache.top / (section.offsetHeight - window.innerHeight);
-    }
-    _lastScrollY = window.scrollY;
-    _sectionRectCache = section.getBoundingClientRect();
-    const scrollable = section.offsetHeight - window.innerHeight;
-    if (scrollable <= 0) return 0;
-    return -_sectionRectCache.top / scrollable;
-  }
-
-  function getRawProgress() {
-    return Math.max(0, Math.min(1, getUncappedProgress()));
-  }
-
-  function updateTarget() {
-    const uncapped  = getUncappedProgress();
-    const raw       = Math.max(0, Math.min(1, uncapped));
-    const animProg  = Math.min(1, raw / ANIM_END);
-    targetFrame     = FRAME_START + animProg * (FRAME_END - FRAME_START);
-    applyEffects(animProg);
-    applyFade(uncapped);
-  }
-
-  /* ── Continuous rAF loop: lerp currentFrame toward targetFrame ──
-     In the final buffer zone (raw >= ANIM_END) snap immediately so
-     the last frame is guaranteed rendered before the sticky releases. */
-  function tick() {
-    if (getRawProgress() >= ANIM_END) {
-      currentFrame = targetFrame; // snap — no lerp lag in the buffer zone
-    } else {
-      currentFrame += (targetFrame - currentFrame) * LERP_FACTOR;
-      if (Math.abs(currentFrame - targetFrame) < 0.1) currentFrame = targetFrame;
-    }
-
-    const idx = Math.round(Math.max(FRAME_START, Math.min(FRAME_END, currentFrame)));
-    if (idx !== lastDrawn) drawFrame(idx);
-
-    requestAnimationFrame(tick);
-  }
-
-  window.addEventListener('scroll', updateTarget, { passive: true });
-
-  /* Init */
-  updateTarget();
-  currentFrame = targetFrame; // start at correct frame, no lerp catch-up on load
-  requestAnimationFrame(tick);
-
 })();
 
 /* ============================================

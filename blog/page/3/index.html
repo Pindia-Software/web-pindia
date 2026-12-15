@@ -36,7 +36,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261216a">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261216e">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -53,7 +53,8 @@
       <div class="nav__inner">
 
         <a href="/" class="nav__logo" aria-label="Pindia Software, inicio">
-          <img src="/assets/icons/logo-nav.svg" alt="Pindia Software" width="140" height="56" loading="eager">
+          <img class="nav__logo-claro" src="/assets/icons/logo-nav.svg" alt="Pindia Software" width="140" height="56" loading="eager">
+          <img class="nav__logo-oscuro" src="/assets/icons/logo-nav-oscuro.svg" alt="" width="140" height="56" loading="lazy" aria-hidden="true">
         </a>
 
         <nav class="nav__links" aria-label="Navegación principal">
@@ -101,7 +102,7 @@
     </nav>
 
     <!-- HERO -->
-    <section style="padding-block:var(--sp-12) var(--sp-6);background:var(--bg-main)" aria-labelledby="blog-hero-title">
+    <section class="seccion-oscura" style="padding-block:var(--sp-12) var(--sp-6);background:var(--bg-main)" aria-labelledby="blog-hero-title">
       <div class="container">
         <div style="max-width:640px" data-reveal>
           <span class="section__label">Nuestro blog</span>
@@ -134,7 +135,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/cuanto-cuesta-hacer-una-app/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/cuanto-cuesta-hacer-una-app/cover.webp" alt="Presupuesto de una app móvil: móvil con etiqueta de precio sobre fondo de marca Pindia" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/cuanto-cuesta-hacer-una-app/portada.webp" alt="Móvil y tableta sobre una mesa con bocetos de las pantallas de una aplicación" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -156,7 +157,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/erp-a-medida/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/erp-a-medida/cover.webp" alt="Sistema ERP a medida para la gestión de una empresa" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/erp-a-medida/portada.webp" alt="Gestión de stock con una tableta en un almacén con estanterías y cajas" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -178,7 +179,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/diseno-web-profesional/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/diseno-web-profesional/cover.webp" alt="Elementos de un diseño web profesional en pantalla" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/diseno-web-profesional/portada.webp" alt="Diseñador revisando las pantallas de una web en el portátil" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -200,7 +201,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/posicionamiento-web-santander/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/posicionamiento-web-santander/cover.webp" alt="Posicionamiento web en Santander para empresas" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/posicionamiento-web-santander/portada.webp" alt="Manos escribiendo una búsqueda en el teclado de un portátil" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -222,7 +223,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/software-a-medida/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/software-a-medida/cover.webp" alt="Desarrollo de software a medida para empresas" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/software-a-medida/portada.webp" alt="Equipo de programadores trabajando con varios monitores en una oficina" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -244,7 +245,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/tienda-online-a-medida/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/tienda-online-a-medida/cover.webp" alt="Desarrollo de una tienda online a medida para empresas" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/tienda-online-a-medida/portada.webp" alt="Persona comprando ropa en una tienda online desde el portátil" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -591,7 +592,7 @@
     </div>
   </div>
 
-  <script src="/js/main.min.js?v=20261216a" defer></script>
+  <script src="/js/main.min.js?v=20261216e" defer></script>
 
 </body>
 </html>

@@ -27,6 +27,11 @@
   --orange-d:  #C14933;
   --beige:     #EAE7E0;
   --white:     #FFFFFF;
+  /* Turquesa sacado de la foto del hero (15-dic-2026). Acento secundario:
+     antetítulos, iconos y subrayados. Nunca en botones (eso es del coral).
+     --turquesa sobre fondos oscuros; --turquesa-d sobre claros (5:1 en blanco). */
+  --turquesa:   #36D4CD;
+  --turquesa-d: #0B7470;
 
   /* ── Semantic bg / surface (dark — heroes only) ── */
   --bg:            var(--navy-900);
@@ -249,7 +254,7 @@ ul, ol { list-style: none; }
   font-weight: var(--w-med);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--turquesa-d);
   margin-bottom: var(--sp-4);
 }
 .section__headline {
@@ -280,13 +285,31 @@ ul, ol { list-style: none; }
   padding-top: env(safe-area-inset-top, 0px);
   display: flex;
   align-items: center;
-  background: var(--navy-900);
-  transition: box-shadow var(--dur-base);
+  /* Cristal esmerilado: deja ver el contenido desenfocado por debajo.
+     Tinte petróleo translúcido sobre fondos oscuros; tinte claro y texto
+     navy cuando pasa por encima de una sección clara (.is-claro, main.js). */
+  background: rgba(7 50 60 / 0.18);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+          backdrop-filter: blur(18px) saturate(160%);
+  border-bottom: 1px solid rgba(255 255 255 / 0.06);
+  transition: background-color var(--dur-base), border-color var(--dur-base);
 }
 
 .nav.is-scrolled {
-  box-shadow: 0 1px 0 var(--border);
+  background: rgba(7 50 60 / 0.42);
+  border-bottom-color: rgba(255 255 255 / 0.10);
 }
+
+.nav.is-claro {
+  background: rgba(244 241 235 / 0.66);
+  border-bottom-color: rgba(3 37 59 / 0.08);
+}
+.nav.is-claro:not(.is-scrolled) { background: rgba(255 255 255 / 0.18); }
+.nav.is-claro .nav__link { color: var(--navy-900); }
+.nav.is-claro .nav__toggle span { background: var(--navy-900); }
+.nav__logo-oscuro { display: none; }
+.nav.is-claro .nav__logo-claro { display: none; }
+.nav.is-claro .nav__logo-oscuro { display: block; }
 
 .nav__inner {
   display: flex;
@@ -309,6 +332,9 @@ ul, ol { list-style: none; }
   display: none;
   align-items: center;
   gap: var(--sp-8);
+  /* Opciones alineadas a la derecha, junto al botón */
+  margin-left: auto;
+  margin-right: var(--sp-8);
 }
 .nav__link {
   font-size: var(--text-sm);
@@ -986,12 +1012,13 @@ ul, ol { list-style: none; }
    columnas fijas; la captura siguiente sube como una cortina según el
    scroll (--c lo pone js/main.js: 1 = oculta, 0 = visible). */
 .casos__cabecera {
+  text-align: center;
+  margin-bottom: var(--sp-8);
+}
+.casos__pie {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: var(--sp-4);
-  margin-bottom: var(--sp-12);
+  justify-content: center;
+  margin-top: var(--sp-4);
 }
 .caso {
   display: grid;
@@ -1001,7 +1028,7 @@ ul, ol { list-style: none; }
   padding-block: var(--sp-10);
   border-top: 1px solid var(--border, rgba(3 37 59 / 0.1));
 }
-.caso:first-child { border-top: 0; padding-top: 0; }
+.caso:first-of-type { border-top: 0; padding-top: 0; }
 .caso__label {
   font-size: var(--text-xs);
   font-weight: var(--w-sb);
@@ -1104,15 +1131,18 @@ ul, ol { list-style: none; }
     height: calc(100vh - var(--nav-h));
     display: grid;
     grid-template-columns: 1fr auto 1fr;
-    grid-template-rows: 1fr auto;
+    grid-template-rows: auto auto auto;
     column-gap: var(--sp-16);
     align-items: center;
-    padding-bottom: var(--sp-6);
+    /* Título, casos y progreso forman un bloque centrado en la pantalla */
+    align-content: center;
+    padding-block: var(--sp-6);
   }
+  .casos--js .casos__cabecera { grid-column: 1 / -1; grid-row: 1; margin-bottom: var(--sp-6); }
   .casos--js .caso { display: contents; }
   .casos--js .caso__hicimos,
   .casos--js .caso__resena {
-    grid-row: 1;
+    grid-row: 2;
     opacity: 0;
     transform: translateY(16px);
     visibility: hidden;
@@ -1129,16 +1159,16 @@ ul, ol { list-style: none; }
   }
   .casos--js .caso__img {
     grid-column: 2;
-    grid-row: 1;
+    grid-row: 2;
     width: auto;
-    height: min(68vh, 620px);
+    height: min(60vh, 600px);
     z-index: var(--k);
     clip-path: inset(calc(var(--c, 1) * 100%) 0 0 0);
   }
-  .casos--js .caso:first-child .caso__img { clip-path: none; }
+  .casos--js .caso:first-of-type .caso__img { clip-path: none; }
   .casos--js .casos__progreso {
     grid-column: 2;
-    grid-row: 2;
+    grid-row: 3;
     display: flex;
     justify-content: center;
     gap: var(--sp-2);
@@ -4752,3 +4782,135 @@ ul, ol { list-style: none; }
 @media print {
   .wa { display: none; }
 }
+
+/* ============================================
+   HERO CON FOTO (desde el 15-dic-2026)
+   Sustituye a la animación del robot. Foto a sangre en tonos azules y
+   el titular en coral encima, como contraste de color complementario.
+   Las reglas de .hero--scroll y .hero__visual de arriba ya no se usan.
+   ============================================ */
+.hero--foto {
+  padding-top: 0;
+  display: block;
+  min-height: 0;
+}
+.hero--foto .hero__sticky {
+  position: relative;
+  top: auto;
+  height: auto;
+  min-height: 100dvh;
+  min-height: max(100dvh, 640px);
+}
+.hero--foto .hero__bg {
+  inset: 0;
+  transform: none;
+  will-change: auto;
+  background: var(--navy-900);
+}
+.hero__foto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 70% 30%;
+  display: block;
+}
+/* Hero claro: la foto va tal cual, con su turquesa. El contraste se
+   consigue al revés: texto navy sobre el turquesa (unos 9:1) y la palabra
+   clave del titular en blanco sobre un bloque coral (3,9:1, texto grande). */
+.hero--foto { --hero-turquesa: #6EE4D4; }
+.hero--foto .hero__sticky { background: var(--hero-turquesa); }
+.hero--foto .hero__bg { background: var(--hero-turquesa); }
+.hero--foto .hero__h1 { color: var(--navy-900); }
+.hero--foto .hero__h1 em {
+  color: #fff;
+  background: var(--accent);
+  padding: 0 0.12em;
+  -webkit-box-decoration-break: clone;
+          box-decoration-break: clone;
+}
+.hero--foto .hero__h1--animated .hero__h1-line::after { background: var(--navy-900); }
+.hero--foto .hero__eyebrow {
+  color: var(--navy-900);
+  border-color: rgba(3 37 59 / 0.35);
+  background: rgba(255 255 255 / 0.45);
+}
+.hero--foto .hero__eyebrow::before { background: var(--accent); }
+.hero--foto .hero__sub,
+.hero--foto .hero__valoracion,
+.hero--foto .hero__valoracion span,
+.hero--foto .cta-note,
+.hero--foto .hero__valoracion strong { color: var(--navy-900); }
+.hero--foto .btn--secondary {
+  color: var(--navy-900);
+  border-color: var(--navy-900);
+  background: transparent;
+}
+.hero--foto .btn--secondary:hover {
+  background: var(--navy-900);
+  color: #fff;
+}
+.hero--foto .hero__grid {
+  transform: none;
+  will-change: auto;
+}
+
+/* Móvil: el texto arriba sobre turquesa liso y la foto debajo, para que
+   el titular no caiga encima de la peluca de colores */
+@media (max-width: 767px) {
+  .hero--foto .hero__sticky {
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0;
+  }
+  .hero--foto .hero__inner { padding-block: var(--sp-8) var(--sp-10); }
+  .hero--foto .hero__bg {
+    position: relative;
+    inset: auto;
+    order: 2;
+    height: 62vh;
+  }
+  .hero__foto { object-position: 50% 0%; }
+}
+
+/* ── Turquesa como acento secundario ── */
+.flow .section__label,
+.page-hero .section__label,
+.seccion-oscura .section__label,
+main > section:first-child .section__label { color: var(--turquesa); }
+.glass__icon { color: var(--turquesa-d); }
+.nav__link::after { background: var(--turquesa); }
+.nav.is-claro .nav__link::after { background: var(--turquesa-d); }
+
+/* ── Hero: la foto se queda fija, se difumina y el bloque siguiente pasa por encima ──
+   js/main.js (initHeroCortina) pone --hero-p (0 a 1 mientras sube el bloque
+   siguiente) y, en móvil, --hero-top. Al llegar a 1 el hero se oculta. */
+.hero--foto + .section { position: relative; z-index: 1; }
+/* Escritorio: el hero mide 4 pantallas. Las 2 primeras de scroll cambian de frase
+   (initHeroRotator), la 3.ª difumina la foto mientras el bloque siguiente sube
+   encima (margen negativo de una pantalla). */
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  .hero--foto { height: 400vh; overflow: clip; }
+  .hero--foto .hero__sticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    min-height: 0;
+  }
+  .hero--foto + .section { margin-top: -100vh; }
+}
+/* Móvil: el hero es más alto que la pantalla; baja entero y luego se queda fijo */
+@media (max-width: 767px) {
+  .hero--foto {
+    position: sticky;
+    top: var(--hero-top, 0px);
+    z-index: 0;
+  }
+}
+.hero--foto .hero__foto {
+  filter: blur(calc(var(--hero-p, 0) * 14px));
+  transform: scale(calc(1 + var(--hero-p, 0) * 0.06));
+  will-change: filter, transform;
+}
+.hero--foto .hero__inner { opacity: calc(1 - var(--hero-p, 0) * 1.4); }
+.hero--foto.is-tapado { visibility: hidden; }
+

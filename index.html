@@ -33,15 +33,12 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261216a">
-  <script src="/js/intro-gate.js?v=20261216a"></script>
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261216e">
+  <script src="/js/intro-gate.js?v=20261216e"></script>
 
-  <!-- Preload primer frame del scroll-video (LCP candidate). Prioridad alta -->
-  <link rel="preload" as="image" href="/assets/videos/frames/frame_0001.webp" media="(min-width: 640px)" fetchpriority="high">
-  <link rel="preload" as="image" href="/assets/videos/frames-mobile/frame_0001.webp" media="(max-width: 639px)" fetchpriority="high">
-  <!-- Frames 2-3: low priority (warm-up para arranque suave del scroll, no afectan LCP) -->
-  <link rel="preload" as="image" href="/assets/videos/frames/frame_0002.webp" media="(min-width: 640px)" fetchpriority="low">
-  <link rel="preload" as="image" href="/assets/videos/frames/frame_0003.webp" media="(min-width: 640px)" fetchpriority="low">
+  <!-- Preload de la foto del hero (LCP) -->
+  <link rel="preload" as="image" href="/assets/img/hero/hero-pindia-movil.webp" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" as="image" imagesrcset="/assets/img/hero/hero-pindia-1400.webp 1400w, /assets/img/hero/hero-pindia-2400.webp 2400w" imagesizes="100vw" media="(min-width: 768px)" fetchpriority="high">
 
   <!-- Schema: WebSite -->
   <script type="application/ld+json">
@@ -186,7 +183,8 @@
       <div class="nav__inner">
 
         <a href="/" class="nav__logo" aria-label="Pindia Software, inicio">
-          <img src="/assets/icons/logo-nav.svg" alt="Pindia Software" width="140" height="56" loading="eager">
+          <img class="nav__logo-claro" src="/assets/icons/logo-nav.svg" alt="Pindia Software" width="140" height="56" loading="eager">
+          <img class="nav__logo-oscuro" src="/assets/icons/logo-nav-oscuro.svg" alt="" width="140" height="56" loading="lazy" aria-hidden="true">
         </a>
 
         <nav class="nav__links" aria-label="Navegación principal">
@@ -226,15 +224,17 @@
   <main id="main">
 
     <!-- ── HERO ─────────────────────────────────────────────── -->
-    <!--
-      .hero--scroll makes this section 300vh tall.
-      .hero__sticky stays in viewport (position:sticky) while
-      the extra height provides scroll distance for the animation.
-    -->
-    <section class="hero hero--scroll" id="hero-scroll" aria-label="Bienvenida">
+    <section class="hero hero--foto" id="hero" data-nav="claro" aria-label="Bienvenida">
       <div class="hero__sticky">
 
-        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__bg" aria-hidden="true">
+          <picture>
+            <source media="(max-width: 767px)" srcset="/assets/img/hero/hero-pindia-movil.webp" width="849" height="1200">
+            <img class="hero__foto" src="/assets/img/hero/hero-pindia-2400.webp"
+                 srcset="/assets/img/hero/hero-pindia-1400.webp 1400w, /assets/img/hero/hero-pindia-2400.webp 2400w"
+                 sizes="100vw" width="2400" height="1120" alt="" fetchpriority="high">
+          </picture>
+        </div>
         <div class="hero__grid" aria-hidden="true"></div>
 
         <div class="container">
@@ -279,31 +279,7 @@
           </div><!-- /.hero__inner -->
         </div><!-- /.container -->
 
-        <!-- Robot fuera del container: absolute en .hero__sticky,
-             no compite con el grid de texto                        -->
-        <div class="hero__visual" aria-hidden="true">
-          <div class="hero__glow"></div>
 
-          <canvas
-            id="scroll-canvas"
-            width="480"
-            height="762">
-          </canvas>
-
-          <div id="scroll-skeleton" class="hero__skeleton" aria-hidden="true">
-            <div class="hero__skeleton-pulse">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <path d="M21 12a9 9 0 1 1-6.219-8.56"/>
-              </svg>
-            </div>
-          </div>
-        </div><!-- /.hero__visual -->
-
-        <!-- Scroll hint. Se desvanece al empezar a hacer scroll -->
-        <div id="scroll-hint" class="hero__scroll" aria-hidden="true">
-          <span>Scroll</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-        </div>
 
       </div><!-- /.hero__sticky -->
     </section>
@@ -378,17 +354,12 @@
          Las reseñas son literales de la ficha de Google (recortes sin
          alterar el texto). Nada de cifras inventadas: solo datos del caso. -->
     <section class="section casos" id="proyectos" aria-labelledby="proy-title">
-      <div class="container">
-        <div class="casos__cabecera" data-reveal>
-          <div>
+      <div class="casos__escena" style="--n:3">
+        <div class="casos__fijo container">
+          <div class="casos__cabecera" data-reveal>
             <span class="section__label">Casos de éxito</span>
             <h2 id="proy-title" class="section__headline">Webs que ya están trabajando</h2>
           </div>
-          <a href="/proyectos/" class="btn btn--secondary">Ver todos los proyectos</a>
-        </div>
-      </div>
-      <div class="casos__escena" style="--n:3">
-        <div class="casos__fijo container">
           <article class="caso" style="--k:0" aria-label="El Camino de Gaudí">
             <div class="caso__hicimos">
               <p class="caso__label">Qué hicimos · El Camino de Gaudí</p>
@@ -442,6 +413,9 @@
           </article>
           <div class="casos__progreso" aria-hidden="true"><span></span><span></span><span></span></div>
         </div>
+      </div>
+      <div class="container casos__pie">
+        <a href="/proyectos/" class="btn btn--secondary">Ver todos los proyectos</a>
       </div>
     </section>
 
@@ -670,7 +644,7 @@
           <article class="blog-card">
                       
                       <a href="/blog/posts/ejemplos-paginas-web-empresas-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-                        <img src="/assets/img/blog/ejemplos-paginas-web-empresas-cantabria/cover.webp" alt="Ejemplos de páginas web de empresas de distintos sectores en Cantabria" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+                        <img src="/assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada.webp" alt="Recepcionistas de hotel atendiendo reservas en el mostrador" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
                       </a>
                       <div class="blog-card__body">
                         <div class="blog-card__date">
@@ -691,7 +665,7 @@
           <article class="blog-card">
                       
                       <a href="/blog/posts/empresa-diseno-web-santander/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-                        <img src="/assets/img/blog/empresa-diseno-web-santander/cover.webp" alt="Equipo de diseño web trabajando en un proyecto para una empresa" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+                        <img src="/assets/img/blog/empresa-diseno-web-santander/portada.webp" alt="Playa de la Magdalena y bahía de Santander vistas desde lo alto" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
                       </a>
                       <div class="blog-card__body">
                         <div class="blog-card__date">
@@ -712,7 +686,7 @@
           <article class="blog-card">
                       
                       <a href="/blog/posts/errores-comunes-web-empresa/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-                        <img src="/assets/img/blog/errores-comunes-web-empresa/cover.webp" alt="Auditoría de una web de empresa mostrando errores frecuentes" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+                        <img src="/assets/img/blog/errores-comunes-web-empresa/portada.webp" alt="Empresario preocupado delante del portátil en su oficina" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
                       </a>
                       <div class="blog-card__body">
                         <div class="blog-card__date">
@@ -1023,7 +997,7 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261216a" defer></script>
+  <script src="/js/main.min.js?v=20261216e" defer></script>
 
 </body>
 </html>

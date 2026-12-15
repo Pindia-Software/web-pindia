@@ -44,7 +44,7 @@ const BLOG_OUT  = join(ROOT, 'blog');
 const PARTIALS  = join(ROOT, 'src', 'partials');
 const SITE_URL  = 'https://pindia.es';
 const PER_PAGE  = 6;
-const ASSET_VER = 'v=20261216a';
+const ASSET_VER = 'v=20261216e';
 
 // Autora de referencia del blog. Su perfil se enlaza desde el schema (Person.sameAs)
 // y desde la caja de autor al final de cada post: es señal de E-E-A-T, que Google
@@ -693,7 +693,7 @@ ${commonHead({
     <!-- BREADCRUMB -->${breadcrumbHTML}
 
     <!-- HERO -->
-    <section style="padding-block:var(--sp-12) var(--sp-6);background:var(--bg-main)" aria-labelledby="blog-hero-title">
+    <section class="seccion-oscura" style="padding-block:var(--sp-12) var(--sp-6);background:var(--bg-main)" aria-labelledby="blog-hero-title">
       <div class="container">
         <div style="max-width:640px" data-reveal>
           <span class="section__label">${escapeHTML(heroLabel)}</span>

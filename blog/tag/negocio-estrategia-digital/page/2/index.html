@@ -36,7 +36,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261216a">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261216e">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -53,7 +53,8 @@
       <div class="nav__inner">
 
         <a href="/" class="nav__logo" aria-label="Pindia Software, inicio">
-          <img src="/assets/icons/logo-nav.svg" alt="Pindia Software" width="140" height="56" loading="eager">
+          <img class="nav__logo-claro" src="/assets/icons/logo-nav.svg" alt="Pindia Software" width="140" height="56" loading="eager">
+          <img class="nav__logo-oscuro" src="/assets/icons/logo-nav-oscuro.svg" alt="" width="140" height="56" loading="lazy" aria-hidden="true">
         </a>
 
         <nav class="nav__links" aria-label="Navegación principal">
@@ -103,7 +104,7 @@
     </nav>
 
     <!-- HERO -->
-    <section style="padding-block:var(--sp-12) var(--sp-6);background:var(--bg-main)" aria-labelledby="blog-hero-title">
+    <section class="seccion-oscura" style="padding-block:var(--sp-12) var(--sp-6);background:var(--bg-main)" aria-labelledby="blog-hero-title">
       <div class="container">
         <div style="max-width:640px" data-reveal>
           <span class="section__label">Etiqueta del blog</span>
@@ -136,7 +137,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/precio-tienda-online/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/precio-tienda-online/cover.webp" alt="Escaparate de una tienda online con su catálogo de productos, una etiqueta de precio y monedas" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/precio-tienda-online/portada.webp" alt="Dueño de un pequeño comercio consultando pedidos en el portátil junto a cajas preparadas" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -158,7 +159,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/wordpress-vs-desarrollo-medida-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/cover.webp" alt="Comparativa entre WordPress, plantilla y desarrollo web a medida" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/portada.webp" alt="Desarrollador programando con varios monitores en una oficina luminosa" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -180,7 +181,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/app-nativa-hibrida-web/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/app-nativa-hibrida-web/cover.webp" alt="Comparativa entre app nativa, app híbrida y app web en la pantalla de un móvil" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/app-nativa-hibrida-web/portada.webp" alt="Diseñador probando una aplicación en el móvil junto a los bocetos de la interfaz" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -202,7 +203,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/cuanto-cuesta-hacer-una-app/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/cuanto-cuesta-hacer-una-app/cover.webp" alt="Presupuesto de una app móvil: móvil con etiqueta de precio sobre fondo de marca Pindia" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/cuanto-cuesta-hacer-una-app/portada.webp" alt="Móvil y tableta sobre una mesa con bocetos de las pantallas de una aplicación" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -224,7 +225,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/erp-a-medida/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/erp-a-medida/cover.webp" alt="Sistema ERP a medida para la gestión de una empresa" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/erp-a-medida/portada.webp" alt="Gestión de stock con una tableta en un almacén con estanterías y cajas" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -246,7 +247,7 @@
           <article class="blog-card">
             
             <a href="/blog/posts/diseno-web-profesional/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/diseno-web-profesional/cover.webp" alt="Elementos de un diseño web profesional en pantalla" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/diseno-web-profesional/portada.webp" alt="Diseñador revisando las pantallas de una web en el portátil" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -593,7 +594,7 @@
     </div>
   </div>
 
-  <script src="/js/main.min.js?v=20261216a" defer></script>
+  <script src="/js/main.min.js?v=20261216e" defer></script>
 
 </body>
 </html>

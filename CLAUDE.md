@@ -194,7 +194,7 @@ Convenciones:
   grep -rho 'v=2026[0-9]*[a-z]' src/partials/*.html scripts/build-blog.mjs | sort -u
   ```
 
-  Si ese comando devuelve más de una línea, hay un sitio sin actualizar. Al 24-sep-2026 el valor era `v=20260924b`.
+  Si ese comando devuelve más de una línea, hay un sitio sin actualizar. Al 16-dic-2026 el valor era `v=20261216e` y vivía también en `src/index.html` (la etiqueta del script de la intro), así que hay que tocar **cuatro** sitios.
 
 ---
 
@@ -298,6 +298,8 @@ Excepciones. Las dos primeras son funcionales; las dos últimas las pidió Beatr
 - **`.cookie-banner__dot`**: su `box-shadow` es el fotograma de una animación de pulso, no profundidad.
 - **Fondo de "¿Qué necesitas?" en la home** (`.necesidades::after`): blanco roto (#F4F1EB) con grano suave y la cuadrícula del hero en navy muy tenue (`.necesidades::before`, patrón de líneas como `.hero__grid`). Las tarjetas encima son de cristal esmerilado (`.glass`: `backdrop-filter`, reflejo en diagonal, escarcha y halo de luz con `box-shadow`).
 - **`.google-estrellas`**: las cinco estrellas de Google con un destello que las recorre (relleno en degradado bajo una máscara).
+- **Menú de cristal** (`.nav`, 16-dic-2026): fondo translúcido con `backdrop-filter: blur()` en todas las páginas, sin navy. Sobre fondos claros `js/main.js` le pone `.is-claro` (texto navy y logo oscuro, `logo-nav-oscuro.svg`). Beatriz no quiere volver al menú navy.
+- **Difuminado de la foto del hero** (`filter: blur()` según el scroll): efecto pedido por Beatriz, no profundidad.
 
 Comprobación:
 
@@ -309,7 +311,11 @@ Comprobación:
 // solo deben salir nav, hero__grid, cookie-banner__dot, los scrims, glass y google-estrellas
 ```
 
-**Los degradados de ambiente también se fueron** (25-sep-2026): el hero es navy plano, sin los dos focos rojos ni la rampa navy-950 a navy-800, y sin el foco que seguía al scroll. Igual con los lavados de `.diseno-web`, `.trowelapp`, `.cta-final` y `.cookie-banner__card`.
+**Hero con foto (desde el 16-dic-2026).** El fondo del hero de la home es una foto de Adobe Stock licenciada con el plan de Adobe Express (id 192043497, peluca de colores sobre turquesa), en `assets/img/hero/`. Texto navy encima; la palabra en coral va como bloque con texto blanco (`.hero__h1 em`) porque el coral sobre turquesa no da contraste. No oscurecer ni velar la foto: Beatriz la quiere tal cual. En escritorio el hero mide 4 pantallas: el scroll pasa las tres frases y después la foto se difumina mientras «¿Qué necesitas?» sube encima. Probada y descartada (16-dic): una transición entre tres fotos de la misma sesión.
+
+**Turquesa como acento secundario** (16-dic-2026), sacado de la foto: `--turquesa` (#36D4CD) sobre fondos oscuros y `--turquesa-d` (#0B7470) sobre claros. Va en antetítulos (`.section__label`), iconos de `.glass` y subrayado del menú. **Nunca en botones**: la acción sigue siendo coral.
+
+**Los degradados de ambiente también se fueron** (25-sep-2026): el hero era navy plano (hasta que llegó la foto), sin los dos focos rojos ni la rampa navy-950 a navy-800, y sin el foco que seguía al scroll. Igual con los lavados de `.diseno-web`, `.trowelapp`, `.cta-final` y `.cookie-banner__card`.
 
 Ojo al tocar `.hero__bg`: su `linear-gradient(160deg, ...)` **era el fondo del hero**, no un adorno. Si se borra sin sustituirlo por un color, el hero se queda sin fondo.
 
