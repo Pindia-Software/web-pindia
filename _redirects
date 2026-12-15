@@ -57,3 +57,9 @@
 /blog/posts/velocidad-web-rendimiento-cantabria   /blog/posts/core-web-vitals-que-son   301
 /blog/posts/web-pyme-santander/                /blog/posts/diseno-web-a-medida/      301
 /blog/posts/web-pyme-santander                 /blog/posts/diseno-web-a-medida       301
+
+# --- Contenido retirado (dic 2026): Pindia deja de ofrecer webs para hostelería
+#     y restaurantes; los sectores objetivo son construcción, hoteles y clínicas
+#     de estética. 301 a la página comercial para no dejar el enlace roto. ---
+/blog/posts/web-restaurante-hosteleria-cantabria/  /servicios/diseno-web  301
+/blog/posts/web-restaurante-hosteleria-cantabria   /servicios/diseno-web  301

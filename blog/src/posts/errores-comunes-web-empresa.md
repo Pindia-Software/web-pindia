@@ -68,7 +68,7 @@ Las páginas de servicio genéricas no posicionan, porque nadie busca esas palab
 
 La señora del auricular sonriendo. El equipo diverso aplaudiendo en una sala de reuniones. Tu cliente ha visto esa foto en otras tres webs esta semana, y lo que le transmite es que no tienes nada propio que enseñar.
 
-En sectores donde vendes capacidad (industria, construcción, hostelería) esto es especialmente caro, porque tus instalaciones y tu producto **son** el argumento de venta.
+En sectores donde vendes capacidad (industria, construcción, hoteles) esto es especialmente caro, porque tus instalaciones y tu producto **son** el argumento de venta.
 
 ## 9. El banner de cookies no cumple
 

@@ -11,7 +11,7 @@ tags:
   - Negocio & Estrategia Digital
 cover: /assets/img/blog/web-restaurante-hosteleria-cantabria/cover.webp
 coverAlt: Web de un restaurante vista en móvil con sistema de reservas
-draft: false
+draft: true
 ---
 
 La hostelería es probablemente el sector que más facturación deja sobre la mesa por webs mal hechas, y el motivo es casi siempre el mismo: quien entra en la web de un restaurante va a ver **la carta y cómo reservar**. Si cualquiera de las dos falla, esa persona ya está mirando otro sitio.
@@ -96,7 +96,7 @@ Cuatro meses después estaba entre los tres primeros resultados para la búsqued
 
 ## Cuánto cuesta
 
-Una web de restaurante completa, con carta gestionable, reservas integradas y SEO local trabajado, parte de unos **3.000 €** y se mueve hasta los 5.000 si entran multi-idioma, integración con el TPV o fidelización. La sesión de fotos va aparte.
+Una web de restaurante completa, con carta gestionable, reservas integradas y SEO local trabajado, parte de unos **3.000 €**. Si entran multi-idioma, integración con el TPV o fidelización, se mueve de 3.500 a 7.000 €. La sesión de fotos va aparte.
 
 Los tramos del resto de proyectos web están en [cuánto cuesta una página web](https://pindia.es/blog/posts/precio-pagina-web-cantabria/).
 
@@ -104,7 +104,7 @@ Los tramos del resto de proyectos web están en [cuánto cuesta una página web]
 
 ### ¿Cuánto cuesta la web de un restaurante?
 
-Desde unos 3.000 € una web completa con carta gestionable, reservas integradas y SEO local, y hasta unos 5.000 € si añades multi-idioma, integración con el TPV o fidelización. La fotografía profesional se presupuesta aparte.
+Desde unos 3.000 € una web completa con carta gestionable, reservas integradas y SEO local, y de 3.500 a 7.000 € si añades multi-idioma, integración con el TPV o fidelización. La fotografía profesional se presupuesta aparte.
 
 ### ¿Es mejor tener la carta en PDF o como página web?
 
@@ -149,7 +149,7 @@ Si tienes un restaurante y la web no te trae reservas, [hablemos](/contacto/). E
       "name": "¿Cuánto cuesta la web de un restaurante?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Desde unos 3.000 € una web completa con carta gestionable, reservas integradas y SEO local, y hasta unos 5.000 € si añades multi-idioma, integración con el TPV o fidelización. La fotografía profesional se presupuesta aparte."
+        "text": "Desde unos 3.000 € una web completa con carta gestionable, reservas integradas y SEO local, y de 3.500 a 7.000 € si añades multi-idioma, integración con el TPV o fidelización. La fotografía profesional se presupuesta aparte."
       }
     },
     {

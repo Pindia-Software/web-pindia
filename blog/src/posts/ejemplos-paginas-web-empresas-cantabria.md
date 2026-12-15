@@ -46,17 +46,17 @@ Ninguno de los seis ejemplos que siguen tiene la web más espectacular del mundo
 
 **Lo que se podría mejorar:** la cita online. Es el siguiente paso natural y les quitaría llamadas de encima.
 
-## 3. Restaurante de producto en el Sardinero
+## 3. Grupo de alojamientos en la costa de Cantabria
 
-**Lo que había:** una web hecha por un familiar en una plataforma gratuita, con la carta en PDF.
+**Lo que había:** cinco alojamientos y una web suelta para cada uno, montada por su cuenta. Cinco diseños distintos, cinco mantenimientos y cinco sitios diferentes donde reservar, sin nada que dijera que eran el mismo grupo.
 
-**Lo que se hizo:** home con un vídeo corto del comedor lleno, carta como página siempre actualizada, reservas integradas con plataforma y también propias para no depender de un solo canal, y un mini-blog de temporada contando cuándo entra el bocarte o la anchoa.
+**Lo que se hizo:** una sola web de marca con una página propia por alojamiento, cada una con sus fotos, su carácter y su reserva conectada al motor que el grupo ya usaba. Todo en español y en inglés, porque buena parte de sus huéspedes vienen de fuera.
 
-**Lo que funcionó:** las reservas directas crecieron un 40 % en seis meses. La clave no fue el diseño, fue quitar la comisión de en medio en las reservas de quien ya les buscaba por su nombre.
+**Lo que funcionó:** meter la reserva dentro de la página de cada hotel. El huésped elige fechas y reserva sin salir de la web ni pasar por un portal externo, y cada reserva directa es una comisión que no se lleva el portal.
 
-**Lo que se podría mejorar:** la carta podría estar mejor estructurada para que Google la lea plato a plato. Está en la lista.
+**Lo que se podría mejorar:** la velocidad en móvil. Es una web muy visual, con vídeo en la portada, y todavía tiene margen para cargar más rápido. Es lo siguiente en la lista.
 
-Si tienes un restaurante, el detalle completo está en [diseño web para restaurantes](https://pindia.es/blog/posts/web-restaurante-hosteleria-cantabria/).
+Este sí está en el portfolio, con todo el detalle: [Limón Hoteles](https://pindia.es/proyectos/limon-hoteles).
 
 ## 4. Constructora de obra civil en Torrelavega
 
