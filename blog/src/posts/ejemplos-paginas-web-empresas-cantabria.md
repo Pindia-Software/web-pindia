@@ -1,9 +1,9 @@
 ---
-title: 'Ejemplos de páginas web reales de empresas en Cantabria'
-metaTitle: 'Ejemplos de páginas web de empresas en Cantabria'
+title: 'Ejemplos de páginas web de empresas: seis proyectos reales'
+metaTitle: 'Ejemplos de páginas web de empresas reales'
 description: >-
-  Seis casos reales de webs de empresa en Cantabria por sector: qué tenían
-  antes, qué se cambió, qué funcionó y qué se podría mejorar.
+  Seis webs de empresa que hemos hecho, de Cantabria y de fuera: de dónde
+  partían, qué hicimos y qué decisión pesó más en cada una.
 date: 2026-09-02T00:00:00.000Z
 author: Beatriz Santa Cruz Llanillo
 tags:
@@ -13,10 +13,9 @@ cover: /assets/img/blog/ejemplos-paginas-web-empresas-cantabria/cover.webp
 coverAlt: Ejemplos de páginas web de empresas de distintos sectores en Cantabria
 draft: false
 ---
+Cuando una empresa se plantea rehacer su web, lo primero que pide casi siempre es lo mismo: **"queremos ver ejemplos"**. Y mejor de empresas que se parezcan a la suya que de grandes marcas de Berlín o San Francisco.
 
-Cuando una empresa se plantea rehacer su web, lo primero que pide casi siempre es lo mismo: **"queremos ver ejemplos"**. Y no de Berlín ni de San Francisco. De aquí, de empresas que se parezcan a la suya, en sectores parecidos y con presupuestos plausibles.
-
-Este artículo hace ese ejercicio con seis casos reales de Cantabria. Sin nombrar marcas, porque algunos clientes prefieren discreción, pero con el detalle de qué tenían antes, qué se cambió, qué funcionó y qué seguimos pensando que se podría mejorar. Esa última parte es la que no suele aparecer en los porfolios y es la que más se aprende.
+Aquí van seis proyectos nuestros. Todos tienen su ficha en el [portfolio](/proyectos/) y su web en línea, así que puedes abrirlas mientras lees. Cuatro son de Cantabria o tienen aquí su raíz, y dos son de fuera. De cada uno contamos de dónde partía, qué hicimos y qué decisión pesó más, que es lo que no suele salir en un portfolio y lo que más se aprende.
 
 ## Contra qué medimos
 
@@ -26,83 +25,77 @@ Una web de empresa hace bien su trabajo si cumple cuatro cosas: se entiende en c
 
 Ninguno de los seis ejemplos que siguen tiene la web más espectacular del mundo. Todos tienen una que funciona.
 
-## 1. Metalmecánica en el polígono de Guarnizo
+## 1. Clínica de medicina estética en Santander
 
-**Lo que había:** una web de hacía ocho años, catálogo en PDF y un formulario que no llegaba a nadie.
+**El punto de partida:** no había web. La clínica tenía un Instagram muy cuidado y un WhatsApp que ya funcionaba como vía principal para captar pacientes y dar citas.
 
-**Lo que se hizo:** home centrada en sus tres líneas de negocio (mecanizado, soldadura especial y montajes en obra) en lugar de un mensaje corporativo genérico, fichas técnicas como páginas indexables en vez de PDFs muertos, versión en inglés para clientes europeos, y las consultas llegando a la vez al correo del jefe de planta y al CRM.
+**Lo que hicimos:** una web a medida en tres meses, con una página por área (medicina estética, cabina, piel, capilar, ginecología y cirugía), las biografías de la directora médica y del equipo, un glosario de tratamientos y SEO local para Santander desde el primer día.
 
-**Lo que funcionó:** convertir el catálogo en páginas. Su comprador es técnico y busca por proceso y por material, no por el nombre de la empresa. Mientras el catálogo fue un PDF, esas búsquedas no podían encontrarles.
+**La decisión que más pesó:** no tocar lo que ya funcionaba. WhatsApp es el botón principal en toda la web, sin una reserva online que obligue a las pacientes a aprender otro sistema. Tampoco hay blog, por decisión de la clienta: el contenido vivo ya está en Instagram, y un blog a medio mantener habría restado.
 
-**Lo que se podría mejorar:** falta vídeo de planta. En industria, ver la máquina funcionando vende más que cualquier descripción, y lo sabemos porque lo preguntan los clientes.
+Ficha completa: [Clínica Ofelia Casanueva](/proyectos/clinica-ofelia-casanueva).
 
-## 2. Asesoría laboral y fiscal en el centro de Santander
+## 2. Grupo de alojamientos en la costa de Cantabria
 
-**Lo que había:** poco más que una tarjeta de visita digital.
+**El punto de partida:** cinco alojamientos y una web suelta para cada uno, montada por su cuenta. Cinco diseños distintos, cinco mantenimientos y cinco sitios diferentes donde reservar, sin nada que dijera que eran el mismo grupo.
 
-**Lo que se hizo:** una web deliberadamente pequeña, tres páginas y media, con foto real del equipo en lugar de banco de imágenes, la ficha de Google trabajada en serio y artículos breves respondiendo dudas concretas de sus clientes: cómo darse de alta como autónomo, qué cambia este año en el IRPF.
+**Lo que hicimos:** una sola web de marca con una página propia por alojamiento, cada una con sus fotos y su carácter. Todo en español y en inglés, porque buena parte de los huéspedes vienen de fuera.
 
-**Lo que funcionó:** el foco. No intenta vender de todo a todo el mundo. En seis meses estaban en el top 3 del mapa de Google en su zona, que para una asesoría local es prácticamente todo el juego.
+**La decisión que más pesó:** meter la reserva dentro de la página de cada hotel, conectada al motor que el grupo ya usaba. El huésped elige fechas y reserva sin salir de la web ni pasar por un portal externo, y cada reserva directa es una comisión que no se lleva el portal.
 
-**Lo que se podría mejorar:** la cita online. Es el siguiente paso natural y les quitaría llamadas de encima.
+Ficha completa: [Limón Hoteles](/proyectos/limon-hoteles).
 
-## 3. Grupo de alojamientos en la costa de Cantabria
+## 3. Software de gestión de obra para constructoras
 
-**Lo que había:** cinco alojamientos y una web suelta para cada uno, montada por su cuenta. Cinco diseños distintos, cinco mantenimientos y cinco sitios diferentes donde reservar, sin nada que dijera que eran el mismo grupo.
+**El punto de partida:** una web solo en castellano y pensada para un único mercado, cuando el producto se vende en España, Latinoamérica y el mundo anglosajón.
 
-**Lo que se hizo:** una sola web de marca con una página propia por alojamiento, cada una con sus fotos, su carácter y su reserva conectada al motor que el grupo ya usaba. Todo en español y en inglés, porque buena parte de sus huéspedes vienen de fuera.
+**Lo que hicimos:** una web comercial nueva, a medida y sin gestor de contenidos, en nueve versiones de idioma y región. Diseño y desarrollo en una semana.
 
-**Lo que funcionó:** meter la reserva dentro de la página de cada hotel. El huésped elige fechas y reserva sin salir de la web ni pasar por un portal externo, y cada reserva directa es una comisión que no se lleva el portal.
+**La decisión que más pesó:** hablar a cada oficio por separado. Contratistas, reformas, dirección de obra, piscinas o jardinería tienen su propio bloque con fotos reales de obra, para que el visitante se reconozca antes de pedir la demo.
 
-**Lo que se podría mejorar:** la velocidad en móvil. Es una web muy visual, con vídeo en la portada, y todavía tiene margen para cargar más rápido. Es lo siguiente en la lista.
+Aquí el cliente es de casa: TrowelApp es el software de obra que desarrollamos nosotros. Ficha completa: [web comercial de TrowelApp](/proyectos/web-trowelapp).
 
-Este sí está en el portfolio, con todo el detalle: [Limón Hoteles](https://pindia.es/proyectos/limon-hoteles).
+## 4. Asociación cultural entre Cantabria y Castilla y León
 
-## 4. Constructora de obra civil en Torrelavega
+**El punto de partida:** nada. Una iniciativa recién creada por los responsables de las tres obras de Gaudí fuera de Cataluña (El Capricho en Comillas, Casa Botines en León y el Palacio de Astorga), sin marca y sin presencia digital.
 
-**Lo que había:** una web que parecía el catálogo de una empresa de software. Iconos azules, degradados y ni una obra visible.
+**Lo que hicimos:** el logotipo, la identidad visual y una web que sirve de puerta de entrada a las tres rutas y lleva a la web propia de cada monumento.
 
-**Lo que se hizo:** el foco entero en el trabajo. Cada obra con su página, fotos de antes y después, datos del proyecto, y una sección de adjudicaciones públicas porque la mayor parte de su facturación llega por licitación.
+**La decisión que más pesó:** que el botón principal no fuera vender entradas, sino captar socios. La web empuja hacia los socios corporativos y el Club de Amigos, que es lo que sostiene a la asociación.
 
-**Lo que funcionó:** el efecto lateral. Empezaron a recibir consultas de empresas privadas, porque las páginas de obra aparecían en búsquedas de rehabilitación que antes no tocaban. Ese tráfico no estaba en el plan.
+Ficha completa: [El Camino de Gaudí](/proyectos/el-camino-de-gaudi).
 
-**Lo que se podría mejorar:** el histórico. Tienen obras de hace años sin documentar que valdrían tanto como las nuevas.
+## 5. Empresa de software para la investigación
 
-Si tu empresa es de la comarca, el detalle de cómo trabajamos allí está en [diseño web en Torrelavega](https://pindia.es/servicios/diseno-web-torrelavega).
+**El punto de partida:** una empresa con dos públicos muy distintos. Por un lado, quien compra su software para gestionar ensayos clínicos y proyectos de investigación. Por otro, quien lo usa a diario y necesita formarse y certificarse.
 
-## 5. Consultora de ingeniería en Castro Urdiales
+**Lo que hicimos:** dos webs en WordPress, cada una con su dominio, su menú y su mensaje. La del software está en español, inglés y portugués.
 
-**Lo que había:** una web correcta y sin nada que la diferenciara de otras cincuenta.
+**La decisión que más pesó:** separar en dos webs en lugar de meterlo todo en una. Quien busca el software no tiene que atravesar la formación, y quien busca un curso llega a la plataforma sin pasos de más. Al estar en WordPress, su equipo sigue cambiando los textos desde el panel.
 
-**Lo que se hizo:** apostar por contenido en lugar de por diseño. Casos reales bien contados, con números (ahorro conseguido, tiempo invertido, resultado), y un artículo técnico al mes.
+Ficha completa: [Fundanet](/proyectos/fundanet).
 
-**Lo que funcionó:** les llegan consultas cualificadas de Bilbao, Oviedo y Pamplona. Un equipo de cinco personas compitiendo fuera de su provincia gracias a lo que publica.
+## 6. Firma de inversión en Gran Canaria
 
-**Lo que se podría mejorar:** nada del diseño, y eso es justamente lo interesante. En B2B técnico, el contenido pesa más que la estética, y este caso lo demuestra.
+**El punto de partida:** una firma que compra pequeñas empresas de sectores tradicionales, como la construcción, y desarrolla promociones inmobiliarias. Tenía que explicarse a dos públicos que desconfían del lenguaje financiero: el fundador de una empresa familiar que piensa en vender y el inversor que estudia una operación.
 
-## 6. Marca de productos gourmet cántabros
+**Lo que hicimos:** una web de una sola página que se lee como una memoria de inversión, en cinco capítulos numerados: convicción, qué hacen, tesis, casos con cifras y equipo.
 
-**Lo que había:** venta solo en tienda física y en restaurantes.
+**La decisión que más pesó:** no pedirle nada al visitante. Sin cookies, sin rastreadores y sin formularios: el contacto es un correo. Una firma que presume de disciplina no podía tener una web recargada.
 
-**Lo que se hizo:** una tienda online no muy grande, unos cincuenta productos, pero con la operativa conectada al ERP desde el primer día para que el stock nunca mintiera, y trabajo de posicionamiento sobre búsquedas de regalo y producto típico.
-
-**Lo que funcionó:** capturar al turista que probó el producto aquí y lo compra después desde Madrid o Barcelona. Ese comprador ya estaba convencido; solo faltaba dónde comprar.
-
-**Lo que se podría mejorar:** la parte de repetición de compra. Tienen los datos y no los están usando.
-
-Si te ves aquí, la parte de operativa está en [antes de montar una tienda online](https://pindia.es/blog/posts/tienda-online-cantabria/).
+Ficha completa: [Uro Capital](/proyectos/uro-capital).
 
 ## Lo que tienen en común los seis
 
-**Ninguno es espectacular.** Todos comunican, cargan rápido, posicionan y convierten. Lo demás es ego, y el ego no factura.
+**Todos parten de cómo trabaja el cliente.** La clínica ya captaba por WhatsApp, el grupo hotelero ya tenía su motor de reservas y la asociación vive de sus socios. La web se construyó alrededor de eso.
 
-**Todos resolvieron un problema concreto de negocio**, no un problema de imagen. El PDF que escondía el catálogo, la comisión de la plataforma de reservas, las obras invisibles, el stock que mentía. Ninguno de esos problemas se arregla con un rediseño bonito.
+**Ninguno sale de una plantilla.** Son proyectos de [diseño web a medida](https://pindia.es/servicios/diseno-web), y la estructura de cada uno responde a lo que tiene que hacer quien entra: reservar, pedir una demo, hacerse socio o escribir un correo.
 
-**En todos hay alguien dentro que se ocupa.** Es el factor que más se repite y el que menos se presupuesta. Sin una persona que actualice el contenido, o sin un contrato de [mantenimiento web](https://pindia.es/servicios/mantenimiento-web) que lo cubra, ninguna web sobrevive dos años en buen estado, y ninguna de estas sería hoy un buen ejemplo.
+**Todos necesitan a alguien que los cuide después.** Sin una persona que actualice el contenido, o sin un contrato de [mantenimiento web](https://pindia.es/servicios/mantenimiento-web) que lo cubra, ninguna web sigue en buen estado dos años después de la entrega.
 
 ## Qué mirar cuando veas ejemplos de otras agencias
 
-Ya que estás comparando, tres cosas que puedes comprobar tú en dos minutos y que dicen más que el porfolio entero:
+Ya que estás comparando, tres cosas que puedes comprobar tú en dos minutos y que dicen más que el portfolio entero:
 
 **Ábrelos en tu móvil con datos**, no con wifi, y cuenta cuánto tardan.
 
@@ -110,11 +103,11 @@ Ya que estás comparando, tres cosas que puedes comprobar tú en dos minutos y q
 
 **Comprueba si son webs vivas** o si el último contenido es del año en que se lanzaron. Una web que nadie ha tocado desde la entrega dice tanto del proveedor como del cliente.
 
-## Si quieres ver casos de tu sector
+## Si quieres ver más
 
-No publicamos todos estos en el porfolio porque algunos clientes prefieren discreción, pero se pueden enseñar en una reunión, con datos de antes y después. Todos salieron de un proyecto de [diseño web a medida en Cantabria](https://pindia.es/servicios/diseno-web), no de una plantilla adaptada.
+Cada proyecto tiene en el [portfolio](/proyectos/) su ficha con capturas, el reto, las decisiones de diseño y la tecnología. Si tu sector no aparece aquí, también te podemos contar cómo plantearíamos un [diseño web a medida en Cantabria](https://pindia.es/servicios/diseno-web) para tu caso.
 
-Si estás valorando rehacer la web de tu empresa, [hablemos](/contacto/). Te enseñamos los del sector que más se parezca al tuyo y empezamos por ahí, que es bastante mejor punto de partida que una plantilla.
+Si estás valorando rehacer la web de tu empresa, [hablemos](/contacto/). Te enseñamos el proyecto que más se parezca al tuyo y empezamos por ahí.
 
 ## Más en el blog
 

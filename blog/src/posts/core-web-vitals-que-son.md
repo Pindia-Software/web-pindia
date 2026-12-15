@@ -41,9 +41,9 @@ Google lo sabe. Por eso penaliza en ranking. No es capricho: es que cuando tú e
 
 LCP es "cuándo ves lo importante". Si tu home lleva un video de fondo con autoplay, ese vídeo es el elemento más grande. LCP espera a que cargue. Si pesa 15 MB, acabas de esperar 5 segundos en ADSL.
 
-Casos reales que encontramos:
+Los culpables habituales:
 
-- **Fotos sin optimizar.** Una inmobiliaria con imágenes de 8 MB de fichero. LCP = 7 segundos. Solución: reducir a WebP de 300 KB. LCP = 0,8 segundos.
+- **Fotos sin optimizar.** Imágenes de varios megas donde bastaría un WebP de 300 KB. Es lo más común y lo más fácil de arreglar.
 - **Tema pesado.** Un e-commerce WordPress que carga 400 KB de CSS por el theme, aunque la home solo necesita 30 KB. Diferir estilos no usados.
 - **Fuentes externas.** Cargar cuatro tipografías de Google Fonts suma 200-400ms. Usar system fonts en la home, tipografías externas solo donde es necesario.
 - **API lenta.** Un widget que llama a una API externa (stats, reviews en directo). Si la API tarda 3 segundos, LCP = 3 segundos.
@@ -110,14 +110,6 @@ Un plugin de caché mejora la primera métrica y no toca las otras dos. La respu
 Y hay un efecto secundario que vemos a menudo: la optimización agresiva por plugin rompe cosas. Se difiere un script que hacía falta, se comprime una imagen que era el logo, deja de funcionar un formulario. Sin alguien que sepa qué está tocando, cambias un problema medible por otro que no ves.
 
 Por eso una optimización seria empieza por medir con datos de usuarios reales y por decidir qué merece la pena tocar, no por instalar nada.
-
-## Segundo caso real: empresa industrial de Torrelavega
-
-Nos llamaron porque las consultas comerciales habían bajado y no sabían por qué. No había pasado nada raro: la web cargaba en 6,8 segundos en móvil, las imágenes del catálogo pesaban 8 MB cada una y el tema llevaba años sin actualizar.
-
-Dos semanas de trabajo, y el tiempo de carga bajó a 1,2 segundos. Tres meses después, las consultas orgánicas habían subido un 35 % sin haber tocado una sola línea del contenido.
-
-No hay magia: llevaban años perdiendo gente que ni siquiera llegaba a leer su propuesta. Si tu empresa también está en el Besaya, te contamos cómo trabajamos allí en [diseño web en Torrelavega](https://pindia.es/servicios/diseno-web-torrelavega).
 
 Y hay un punto en el que optimizar deja de salir a cuenta y compensa más un [diseño web a medida](https://pindia.es/servicios/diseno-web) construido rápido desde el principio.
 

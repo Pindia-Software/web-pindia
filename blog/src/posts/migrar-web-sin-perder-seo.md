@@ -18,15 +18,11 @@ Hay un momento de pánico que se repite: la empresa lanza la web nueva, y a las 
 
 Casi siempre es lo mismo: **una migración mal hecha**. Es el riesgo que más vigilamos cuando alguien nos encarga un [rediseño web a medida](https://pindia.es/servicios/diseno-web), porque destruye en dos semanas lo que costó años. Y lo peor es que no se nota el día del lanzamiento, cuando aún se podría corregir barato, sino semanas después, cuando ya has celebrado la web nueva.
 
-## El caso que mejor lo explica
+## Lo que suele pasar
 
-Una asesoría vino a vernos después de rediseñar su web con otro proveedor. Tráfico orgánico: **caída del 70 % en seis semanas**.
+El patrón se repite: la web nueva estrena URLs y nadie redirige las viejas. Las páginas que llevaban años posicionando por los servicios principales dejan de existir, y todos los enlaces externos que apuntaban a ellas acaban en un error.
 
-El diagnóstico fue rápido. La web nueva tenía URLs nuevas y nadie había redirigido las viejas. Las páginas que llevaban años posicionando por sus servicios principales sencillamente habían dejado de existir, y todos los enlaces externos que apuntaban a ellas iban a parar a un error.
-
-El rescate llevó cuatro meses: rehacer el mapa completo, montar las redirecciones que faltaban, recuperar contenido perdido buscando en archivos históricos de internet y reescribir las páginas clave. Recuperaron el 90 % del tráfico.
-
-La cuenta final: cuatro meses de tráfico bajo, y pagar dos veces. Hacer la migración bien desde el principio les habría costado un 30 % más que la migración que contrataron, y cero tráfico perdido.
+Arreglarlo después se puede, pero es lento: rehacer el mapa de URLs, montar las redirecciones que faltan, recuperar el contenido perdido y reescribir las páginas clave. Son meses de tráfico bajo y pagar el trabajo dos veces. Hacer la migración bien desde el principio sale bastante más barato que rescatarla.
 
 ## Qué se pierde exactamente cuando migras
 

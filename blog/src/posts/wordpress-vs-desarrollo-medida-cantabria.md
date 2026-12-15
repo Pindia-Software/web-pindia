@@ -64,9 +64,7 @@ Es exactamente lo que hicimos en la web de [Clínica Ofelia Casanueva](https://p
 
 Cuando detrás de la web hay un producto, no un folleto. Cuando el rendimiento o la [accesibilidad](https://pindia.es/blog/posts/accesibilidad-web-empresas-cantabria/) son requisitos contractuales y no aspiraciones. Cuando la web es un canal de venta serio y cada décima de carga se paga en conversión.
 
-Un ejemplo nuestro: una empresa industrial necesitaba un configurador B2B donde el cliente elegía acabados, dimensiones y opciones y obtenía un PDF con presupuesto vinculante. En WordPress salía encadenando tres plugins, y era un castillo de naipes. A medida quedó robusto y barato de mantener.
-
-Y otro que puedes auditar tú: [esta misma web](https://pindia.es/proyectos/web-pindia) es a medida, con Lighthouse 100. Ábrela en el móvil y compárala con las webs de las agencias que estés valorando. Es la prueba más honesta que te podemos dar.
+Un ejemplo que puedes auditar tú: [esta misma web](https://pindia.es/proyectos/web-pindia) es a medida, con Lighthouse 100. Ábrela en el móvil y compárala con las webs de las agencias que estés valorando. Es la prueba más honesta que te podemos dar.
 
 ## Plantilla o a medida: la comparación que casi nadie hace bien
 

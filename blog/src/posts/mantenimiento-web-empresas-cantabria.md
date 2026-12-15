@@ -93,7 +93,7 @@ Señales que vemos cada semana:
 
 ## Qué pasa cuando se descuida
 
-Vemos las consecuencias casi cada semana en empresas que vienen a pedir rescate. Webs hackeadas porque un plugin desactualizado tenía una vulnerabilidad pública desde hacía meses. Tiendas online que perdieron pedidos porque la pasarela de pago dejó de funcionar tras un cambio en el TPV y nadie lo notó. Webs penalizadas por Google porque tras una actualización fallida se rompió el sitemap. Una empresa de Castro Urdiales perdió tres meses de tráfico orgánico por un detalle así.
+Son problemas que se repiten cuando nadie mantiene la web. Webs hackeadas porque un plugin desactualizado tenía una vulnerabilidad pública desde hacía meses. Tiendas online que perdieron pedidos porque la pasarela de pago dejó de funcionar tras un cambio en el TPV y nadie lo notó. Webs penalizadas por Google porque tras una actualización fallida se rompió el sitemap, y recuperar ese tráfico lleva meses.
 
 **El coste medio de un rescate** (limpieza de malware, restauración, recuperación de SEO) suele ser superior al de varios años de mantenimiento bien hecho. La cuenta no sale.
 

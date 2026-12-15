@@ -137,7 +137,7 @@
               <span aria-hidden="true">·</span>
               <span class="post__author" itemprop="author">Beatriz Santa Cruz Llanillo</span>
               <span aria-hidden="true">·</span>
-              <span class="post__reading-time">8 min de lectura</span>
+              <span class="post__reading-time">7 min de lectura</span>
             </div>
           </div>
         </div>
@@ -163,7 +163,6 @@
               <li><a href="#como-medir-core-web-vitals">Cómo medir Core Web Vitals</a></li>
               <li><a href="#que-hace-lenta-a-una-web-de-empresa">Qué hace lenta a una web de empresa</a></li>
               <li><a href="#por-que-no-se-arregla-instalando-un-plugin">Por qué no se arregla instalando un plugin</a></li>
-              <li><a href="#segundo-caso-real-empresa-industrial-de-torrelavega">Segundo caso real: empresa industrial de Torrelavega</a></li>
               <li><a href="#cuanto-cuesta-arreglarlo">Cuánto cuesta arreglarlo</a></li>
               <li><a href="#cuando-optimizar-y-cuando-rehacer">Cuándo optimizar y cuándo rehacer</a></li>
               <li><a href="#mas-en-el-blog">Más en el blog</a></li>
@@ -184,9 +183,9 @@
 <p>Pero hay más. Cuando entras a una web y esperas más de 3 segundos, tiendes a irte. No porque sea infinito, sino porque hay otras opciones a un clic. En Cantabria, donde probablemente tus competidores están intentando lo mismo, ese cambio de experiencia es brutal.</p>
 <p>Google lo sabe. Por eso penaliza en ranking. No es capricho: es que cuando tú estés en la posición 4 en vez de la 2 por culpa de Core Web Vitals malos, generarás menos tráfico. Punto.</p>
 <h2 id="lcp-contenido-principal-lento"><a href="#lcp-contenido-principal-lento" class="prose__anchor" aria-label="Enlace a esta sección">#</a>LCP: contenido principal lento</h2><p>LCP es &quot;cuándo ves lo importante&quot;. Si tu home lleva un video de fondo con autoplay, ese vídeo es el elemento más grande. LCP espera a que cargue. Si pesa 15 MB, acabas de esperar 5 segundos en ADSL.</p>
-<p>Casos reales que encontramos:</p>
+<p>Los culpables habituales:</p>
 <ul>
-<li><strong>Fotos sin optimizar.</strong> Una inmobiliaria con imágenes de 8 MB de fichero. LCP = 7 segundos. Solución: reducir a WebP de 300 KB. LCP = 0,8 segundos.</li>
+<li><strong>Fotos sin optimizar.</strong> Imágenes de varios megas donde bastaría un WebP de 300 KB. Es lo más común y lo más fácil de arreglar.</li>
 <li><strong>Tema pesado.</strong> Un e-commerce WordPress que carga 400 KB de CSS por el theme, aunque la home solo necesita 30 KB. Diferir estilos no usados.</li>
 <li><strong>Fuentes externas.</strong> Cargar cuatro tipografías de Google Fonts suma 200-400ms. Usar system fonts en la home, tipografías externas solo donde es necesario.</li>
 <li><strong>API lenta.</strong> Un widget que llama a una API externa (stats, reviews en directo). Si la API tarda 3 segundos, LCP = 3 segundos.</li>
@@ -224,9 +223,6 @@
 <p>Un plugin de caché mejora la primera métrica y no toca las otras dos. La respuesta a la interacción depende de qué JavaScript se ejecuta y cuándo, y eso hay que mirarlo caso por caso. La estabilidad visual depende de cómo esté construido el maquetado, y ningún plugin va a reservarle el hueco a un banner que aparece tarde.</p>
 <p>Y hay un efecto secundario que vemos a menudo: la optimización agresiva por plugin rompe cosas. Se difiere un script que hacía falta, se comprime una imagen que era el logo, deja de funcionar un formulario. Sin alguien que sepa qué está tocando, cambias un problema medible por otro que no ves.</p>
 <p>Por eso una optimización seria empieza por medir con datos de usuarios reales y por decidir qué merece la pena tocar, no por instalar nada.</p>
-<h2 id="segundo-caso-real-empresa-industrial-de-torrelavega"><a href="#segundo-caso-real-empresa-industrial-de-torrelavega" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Segundo caso real: empresa industrial de Torrelavega</h2><p>Nos llamaron porque las consultas comerciales habían bajado y no sabían por qué. No había pasado nada raro: la web cargaba en 6,8 segundos en móvil, las imágenes del catálogo pesaban 8 MB cada una y el tema llevaba años sin actualizar.</p>
-<p>Dos semanas de trabajo, y el tiempo de carga bajó a 1,2 segundos. Tres meses después, las consultas orgánicas habían subido un 35 % sin haber tocado una sola línea del contenido.</p>
-<p>No hay magia: llevaban años perdiendo gente que ni siquiera llegaba a leer su propuesta. Si tu empresa también está en el Besaya, te contamos cómo trabajamos allí en <a href="https://pindia.es/servicios/diseno-web-torrelavega">diseño web en Torrelavega</a>.</p>
 <p>Y hay un punto en el que optimizar deja de salir a cuenta y compensa más un <a href="https://pindia.es/servicios/diseno-web">diseño web a medida</a> construido rápido desde el principio.</p>
 <h2 id="cuanto-cuesta-arreglarlo"><a href="#cuanto-cuesta-arreglarlo" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuánto cuesta arreglarlo</h2><p>Una auditoría de rendimiento con datos de usuario real y un plan priorizado se mueve entre 300 y 600 euros. Aplicar las mejoras, según el alcance, entre 600 y 2.000.</p>
 <p>En la mayoría de pymes se amortiza en pocos meses, y no por el SEO: por la gente que sí llega a ver la web.</p>
@@ -294,11 +290,11 @@
                 <span aria-hidden="true">·</span><span class="blog-card__reading-time">6 min</span>
               </div>
               <h3 class="blog-card__title">
-                <a href="/blog/posts/ejemplos-paginas-web-empresas-cantabria/">Ejemplos de páginas web reales de empresas en Cantabria</a>
+                <a href="/blog/posts/ejemplos-paginas-web-empresas-cantabria/">Ejemplos de páginas web de empresas: seis proyectos reales</a>
               </h3>
-              <p class="blog-card__excerpt">Seis casos reales de webs de empresa en Cantabria por sector: qué tenían antes, qué se cambió, qué funcionó y qué se podría mejorar.</p>
+              <p class="blog-card__excerpt">Seis webs de empresa que hemos hecho, de Cantabria y de fuera: de dónde partían, qué hicimos y qué decisión pesó más en cada una.</p>
               <div class="blog-card__tags"><span class="post__tag">Diseño &amp; Desarrollo Web</span><span class="post__tag">Negocio &amp; Estrategia Digital</span></div>
-              <a href="/blog/posts/ejemplos-paginas-web-empresas-cantabria/" class="blog-card__more" aria-label="Leer Ejemplos de páginas web reales de empresas en Cantabria">
+              <a href="/blog/posts/ejemplos-paginas-web-empresas-cantabria/" class="blog-card__more" aria-label="Leer Ejemplos de páginas web de empresas: seis proyectos reales">
                 Leer artículo
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>

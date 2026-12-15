@@ -3,7 +3,7 @@ title: 'Integrar tu ERP con la web: lo que sí merece la pena automatizar'
 metaTitle: 'Integrar tu ERP con la web: qué automatizar'
 description: >-
   Cuándo tiene sentido integrar la web con tu ERP (Holded, A3, Sage, SAP) y qué
-  procesos automatizar primero. Casos reales en Cantabria.
+  procesos automatizar primero, con rangos de precio orientativos.
 date: 2026-04-16T00:00:00.000Z
 author: Beatriz Santa Cruz Llanillo
 tags:
@@ -75,14 +75,6 @@ Depende mucho del ERP y del alcance, pero rangos orientativos para una empresa c
 - **Configurador B2B integrado**: **6.000-15.000 euros** según complejidad
 
 A esto se suma mantenimiento, porque las APIs cambian y el ERP también.
-
-## Caso real: distribuidora industrial en Cantabria
-
-Una distribuidora industrial con sede en el polígono de Guarnizo trabajaba con ~2.500 referencias y tenía la web hecha en WordPress, completamente desconectada de su Sage 50. El equipo de administración invertía cerca de 20 horas semanales actualizando precios, fotos y stock a mano.
-
-Montamos sincronización nocturna desde Sage hacia la web (catálogo, precios, stock) y un flujo en sentido contrario para que los pedidos web entraran como presupuestos en Sage para validación humana antes de pasar a pedido. El equipo de administración recuperó esas horas y casi no hay errores de catálogo desde el primer mes.
-
-Inversión: 6.500 euros. Retorno estimado en menos de seis meses solo por horas liberadas.
 
 ## Lo que falla en integraciones mal hechas
 

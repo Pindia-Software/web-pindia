@@ -12,13 +12,11 @@ coverAlt: 'Documentos legales y cumplimiento RGPD en pantalla'
 draft: false
 ---
 
-Una pyme de Bilbao recibió una multa de 2.000 euros por no tener política de cookies. Otro e-commerce de Logroño recibió un aviso de un usuario (traducido con Google): "Habéis procesado mis datos sin consentimiento y voy a reportaros a Aepd.es" (la Agencia Española de Protección de Datos). No hizo nada, y seis meses después, llegó la multa: 4.500 euros.
-
-No es raro. Es que muchas webs en España cumplen "a medias" o directamente no cumplen. Y la AEPD cada año sanciona más casos. Vamos a desmitificar qué es obligatorio, qué es riesgo real, y cómo no gastar 5.000 euros con un abogado. Lo contamos desde el lado técnico, que es el nuestro: en cada proyecto de [diseño web a medida](https://pindia.es/servicios/diseno-web) esto va montado de serie.
+Muchas webs de empresa en España cumplen la normativa a medias, o directamente no la cumplen, y la Agencia Española de Protección de Datos (AEPD) sanciona. Vamos a separar qué es obligatorio y qué es riesgo real. Lo contamos desde el lado técnico, que es el nuestro: en cada proyecto de [diseño web a medida](https://pindia.es/servicios/diseno-web) esto va montado de serie.
 
 ## Los cuatro pilares: qué es obligatorio
 
-**1. Aviso Legal (obligatorio por Ley 34/1988 de Publicidad y LSSICE)**
+**1. Aviso Legal (obligatorio por la Ley 34/2002, LSSI-CE)**
 
 Quién sois, quién os representa legalmente, domicilio fiscal, CIF/NIF. Una pyme puede resumirlo en media página. Debe estar visible (típicamente en el footer). No es complicado, pero es obligatorio.
 
@@ -66,17 +64,6 @@ Falso. Eso es solo documentación. Cumplir RGPD es:
 - **Respetar derechos de usuario**: si alguien dice "borra mi cuenta", borres en máximo 30 días.
 
 Muchos ven "política de privacidad" como un checkbox. Es un documento que documenta qué haces, no que te haya hecho legal.
-
-## Caso real: tienda online de Santander
-
-Una tienda de ropa recogía email, teléfono y dirección en checkout. No tenía:
-- Banner de cookies (Google Analytics sin consentimiento).
-- Política de privacidad (usuarios no sabían qué pasaba con sus datos).
-- Consentimiento explícito para marketing (recibían emails de promoción sin pedir permiso).
-
-Un cliente reportó a AEPD. La agencia investigó, confirmó violaciones. Multa: 3.500 euros. Además, el cliente pidió "derecho al olvido" (borrar sus datos). La tienda no tenía proceso para hacerlo (tenía que recuperar datos de tres años de backups). Costó 1.200 euros en horas de IT.
-
-Total: 4.700 euros por no gastar 500 euros en documentación + implementación correcta.
 
 ## Qué necesitas (el checklist real)
 
@@ -187,12 +174,6 @@ Esta es la frase que conviene leer dos veces. **Legalmente, el responsable del t
 Puedes tener un contrato con tu proveedor, y debes tenerlo, pero eso regula vuestra relación, no te quita la responsabilidad frente al regulador. Es decir: si tu agencia te montó la web mal, la multa te llega a ti y luego ya reclamarás.
 
 Por eso el cumplimiento no es un extra que se negocia al final del presupuesto. Una web barata y rápida que deja esto a medias te traslada un riesgo que no habías calculado.
-
-## Segundo caso real: empresa industrial en Santander
-
-Llegaron con una propuesta de sanción de la AEPD de 5.000 euros encima de la mesa. Tres incumplimientos a la vez: cookies cargando antes del consentimiento, política de privacidad de 2014 y formulario de contacto sin casilla de aceptación.
-
-Adecuamos la web en una semana y presentaron alegaciones acreditando las correcciones. La sanción se redujo. Pero el susto, el tiempo y el coste eran evitables por completo, y el trabajo de arreglarlo fue una fracción de lo que costaba la multa.
 
 ## Por qué esto se hace mal tan a menudo
 

@@ -101,14 +101,6 @@ El resto exige revisión manual: recorrer la web con teclado, escucharla con lec
 
 Una auditoría de accesibilidad sobre una web de pyme, con revisión manual e informe priorizado, se mueve entre 600 y 1.500 euros. La refactorización posterior depende de lo que salga, y es donde cambia mucho según cómo esté construida la web: sobre un [diseño web a medida](https://pindia.es/servicios/diseno-web) se toca el marcado y ya está, sobre una plantilla cerrada a veces no hay por dónde entrar.
 
-## Caso real: la licitación que no podían firmar
-
-Una empresa industrial que vende en mercados europeos nos llamó con prisa. No les preocupaba la accesibilidad: les preocupaba que una licitación pública europea les exigía una declaración de conformidad que no podían firmar con la web que tenían.
-
-Tres semanas de trabajo: refactorización de plantillas, textos alternativos, contraste, formularios y navegación por teclado. Pudieron presentarse. Ganaron la licitación. La inversión se cubrió en una semana.
-
-Esa es la conversación real sobre accesibilidad en el mundo de la empresa, y no va de sanciones.
-
 ## Cuesta mucho menos antes que después
 
 Si la accesibilidad se plantea desde el diseño, el sobrecoste es casi nulo: es elegir bien los colores, estructurar bien el HTML y probar con teclado. Está dentro de hacer las cosas bien.
