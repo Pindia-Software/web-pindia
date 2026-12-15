@@ -74,7 +74,7 @@ Aquí está el error más caro del sector, y no tiene que ver con WordPress.
 
 Una plantilla arrastra todo lo que no usas. Un tema comercial trae funciones para mil casos de uso y tu web las carga todas aunque uses tres. Encima, los huecos que deja se tapan con plugins, muchos de suscripción anual. Acabas con una web que carga cuatro veces lo necesario, cuesta más de mantener porque hay más piezas que vigilar, y en la que cualquier cambio de fondo choca con las decisiones que tomó el autor del tema.
 
-La comparación correcta no es "900 € contra 3.500 €". Es esto, a tres años:
+La comparación correcta no es "900 € contra 3.000 €". Es esto, a tres años:
 
 - **Plantilla**: precio inicial bajo, licencias anuales, mantenimiento más caro (más piezas), y una probabilidad alta de rehacerla al segundo o tercer año.
 - **A medida**: precio inicial más alto, sin licencias, mantenimiento más barato, y una vida útil que se mide en años y se amplía por partes.
