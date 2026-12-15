@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Cumplimiento & Accesibilidad
   - Diseño & Desarrollo Web
-cover: /assets/img/blog/errores-comunes-web-empresa/cover.webp
-coverAlt: Auditoría de una web de empresa mostrando errores frecuentes
+cover: /assets/img/blog/errores-comunes-web-empresa/portada.webp
+coverAlt: 'Empresario preocupado delante del portátil en su oficina'
 draft: false
 ---
 

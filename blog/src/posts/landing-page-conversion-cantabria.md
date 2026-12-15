@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - SEO & Crecimiento
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/landing-page-conversion-cantabria/cover.webp
-coverAlt: Landing page de captación vista en escritorio y móvil
+cover: /assets/img/blog/landing-page-conversion-cantabria/portada.webp
+coverAlt: 'Equipo de trabajo revisando una web en el portátil durante una reunión'
 draft: false
 ---
 

@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/tienda-online-a-medida/cover.webp
-coverAlt: Desarrollo de una tienda online a medida para empresas
+cover: /assets/img/blog/tienda-online-a-medida/portada.webp
+coverAlt: 'Persona comprando ropa en una tienda online desde el portátil'
 draft: false
 ---
 

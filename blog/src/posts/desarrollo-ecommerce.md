@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/desarrollo-ecommerce/cover.webp
-coverAlt: 'Tienda online vista por dentro, conectada a los módulos de catálogo, pagos e integración con el ERP'
+cover: /assets/img/blog/desarrollo-ecommerce/portada.webp
+coverAlt: 'Responsable de una tienda online revisando pedidos en el portátil entre cajas de envío'
 draft: false
 ---
 

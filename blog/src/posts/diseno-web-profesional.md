@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/diseno-web-profesional/cover.webp
-coverAlt: Elementos de un diseño web profesional en pantalla
+cover: /assets/img/blog/diseno-web-profesional/portada.webp
+coverAlt: 'Diseñador revisando las pantallas de una web en el portátil'
 draft: false
 ---
 

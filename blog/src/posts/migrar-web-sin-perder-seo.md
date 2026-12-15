@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - SEO & Crecimiento
-cover: /assets/img/blog/migrar-web-sin-perder-seo/cover.webp
-coverAlt: Migración de una web conservando el posicionamiento en Google
+cover: /assets/img/blog/migrar-web-sin-perder-seo/portada.webp
+coverAlt: 'Oficina en plena mudanza con cajas de cartón y un portátil sobre la mesa'
 draft: false
 ---
 

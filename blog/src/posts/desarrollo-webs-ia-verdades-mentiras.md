@@ -6,8 +6,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/desarrollo-webs-ia-verdades-mentiras/cover.webp
-coverAlt: 'Código generado por IA en pantalla con herramientas de desarrollo'
+cover: /assets/img/blog/desarrollo-webs-ia-verdades-mentiras/portada.webp
+coverAlt: 'Dos programadores revisando código en la pantalla del ordenador'
 draft: false
 ---
 

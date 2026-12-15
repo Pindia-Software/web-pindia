@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/app-nativa-hibrida-web/cover.webp
-coverAlt: 'Comparativa entre app nativa, app híbrida y app web en la pantalla de un móvil'
+cover: /assets/img/blog/app-nativa-hibrida-web/portada.webp
+coverAlt: 'Diseñador probando una aplicación en el móvil junto a los bocetos de la interfaz'
 draft: false
 ---
 

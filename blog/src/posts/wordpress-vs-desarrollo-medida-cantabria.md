@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/cover.webp
-coverAlt: 'Comparativa entre WordPress, plantilla y desarrollo web a medida'
+cover: /assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/portada.webp
+coverAlt: 'Desarrollador programando con varios monitores en una oficina luminosa'
 draft: false
 ---
 

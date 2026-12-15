@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/software-a-medida/cover.webp
-coverAlt: Desarrollo de software a medida para empresas
+cover: /assets/img/blog/software-a-medida/portada.webp
+coverAlt: 'Equipo de programadores trabajando con varios monitores en una oficina'
 draft: false
 ---
 

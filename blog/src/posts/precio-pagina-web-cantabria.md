@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/precio-pagina-web-cantabria/cover.webp
-coverAlt: Presupuesto y precio de una página web profesional para una empresa
+cover: /assets/img/blog/precio-pagina-web-cantabria/portada.webp
+coverAlt: 'Empresario calculando un presupuesto con calculadora delante del ordenador'
 draft: false
 ---
 

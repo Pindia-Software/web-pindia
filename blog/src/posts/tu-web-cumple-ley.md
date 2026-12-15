@@ -7,8 +7,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Cumplimiento & Accesibilidad
   - General
-cover: /assets/img/blog/tu-web-cumple-ley/cover.webp
-coverAlt: 'Documentos legales y cumplimiento RGPD en pantalla'
+cover: /assets/img/blog/tu-web-cumple-ley/portada.webp
+coverAlt: 'Firma de documentos legales en una mesa de oficina junto al portátil'
 draft: false
 ---
 

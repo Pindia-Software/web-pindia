@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/cuanto-cuesta-hacer-una-app/cover.webp
-coverAlt: 'Presupuesto de una app móvil: móvil con etiqueta de precio sobre fondo de marca Pindia'
+cover: /assets/img/blog/cuanto-cuesta-hacer-una-app/portada.webp
+coverAlt: 'Móvil y tableta sobre una mesa con bocetos de las pantallas de una aplicación'
 draft: false
 ---
 

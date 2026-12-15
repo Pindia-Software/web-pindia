@@ -8,8 +8,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/diseno-web-a-medida/cover.webp
-coverAlt: Diseño web a medida para empresas
+cover: /assets/img/blog/diseno-web-a-medida/portada.webp
+coverAlt: 'Diseñadora trabajando sobre los bocetos de una web junto al portátil'
 draft: false
 ---
 

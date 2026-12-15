@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/empresa-diseno-web-santander/cover.webp
-coverAlt: Equipo de diseño web trabajando en un proyecto para una empresa
+cover: /assets/img/blog/empresa-diseno-web-santander/portada.webp
+coverAlt: 'Playa de la Magdalena y bahía de Santander vistas desde lo alto'
 draft: false
 ---
 

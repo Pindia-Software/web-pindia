@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Cumplimiento & Accesibilidad
   - Diseño & Desarrollo Web
-cover: /assets/img/blog/accesibilidad-web-empresas-cantabria/cover.webp
-coverAlt: Pruebas de accesibilidad sobre la web de una empresa
+cover: /assets/img/blog/accesibilidad-web-empresas-cantabria/portada.webp
+coverAlt: 'Persona escribiendo en un teclado braille conectado al ordenador'
 draft: false
 ---
 

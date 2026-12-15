@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/erp-a-medida/cover.webp
-coverAlt: Sistema ERP a medida para la gestión de una empresa
+cover: /assets/img/blog/erp-a-medida/portada.webp
+coverAlt: 'Gestión de stock con una tableta en un almacén con estanterías y cajas'
 draft: false
 ---
 

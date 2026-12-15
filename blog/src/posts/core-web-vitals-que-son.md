@@ -8,8 +8,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - SEO & Crecimiento
   - Diseño & Desarrollo Web
-cover: /assets/img/blog/core-web-vitals-que-son/cover.webp
-coverAlt: 'Comparación de métricas Core Web Vitals en Google PageSpeed Insights'
+cover: /assets/img/blog/core-web-vitals-que-son/portada.webp
+coverAlt: 'Portátil sobre una mesa de oficina con un panel de analítica de tráfico web en pantalla'
 draft: false
 ---
 

@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/mantenimiento-web-empresas-cantabria/cover.webp
-coverAlt: Mantenimiento web para empresas, revisión técnica de una web corporativa
+cover: /assets/img/blog/mantenimiento-web-empresas-cantabria/portada.webp
+coverAlt: 'Técnico revisando un servidor con el portátil en un centro de datos'
 draft: false
 ---
 

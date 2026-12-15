@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/ejemplos-paginas-web-empresas-cantabria/cover.webp
-coverAlt: Ejemplos de páginas web de empresas de distintos sectores en Cantabria
+cover: /assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada.webp
+coverAlt: 'Recepcionistas de hotel atendiendo reservas en el mostrador'
 draft: false
 ---
 Cuando una empresa se plantea rehacer su web, lo primero que pide casi siempre es lo mismo: **"queremos ver ejemplos"**. Y mejor de empresas que se parezcan a la suya que de grandes marcas de Berlín o San Francisco.

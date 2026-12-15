@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - SEO & Crecimiento
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/posicionamiento-web-santander/cover.webp
-coverAlt: Posicionamiento web en Santander para empresas
+cover: /assets/img/blog/posicionamiento-web-santander/portada.webp
+coverAlt: 'Manos escribiendo una búsqueda en el teclado de un portátil'
 draft: false
 ---
 

@@ -9,8 +9,8 @@ author: Beatriz Santa Cruz Llanillo
 tags:
   - Diseño & Desarrollo Web
   - Negocio & Estrategia Digital
-cover: /assets/img/blog/tienda-online-cantabria/cover.webp
-coverAlt: Preparación de pedidos de una tienda online en un almacén
+cover: /assets/img/blog/tienda-online-cantabria/portada.webp
+coverAlt: 'Operario de almacén precintando una caja para enviar un pedido'
 draft: false
 ---
 
