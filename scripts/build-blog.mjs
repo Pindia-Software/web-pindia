@@ -44,7 +44,7 @@ const BLOG_OUT  = join(ROOT, 'blog');
 const PARTIALS  = join(ROOT, 'src', 'partials');
 const SITE_URL  = 'https://pindia.es';
 const PER_PAGE  = 6;
-const ASSET_VER = 'v=20261209c';
+const ASSET_VER = 'v=20261216a';
 
 // Autora de referencia del blog. Su perfil se enlaza desde el schema (Person.sameAs)
 // y desde la caja de autor al final de cada post: es señal de E-E-A-T, que Google
@@ -242,8 +242,8 @@ function accordionizeFAQ(html) {
   if (!items.length) return html;
 
   const accordion = `<div class="faq-accordion">
-            ${items.map(it => `<details class="faq-item">
-              <summary class="faq-item__q">${it.question}<svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            ${items.map(it => `<details class="faq-item" name="faq">
+              <summary class="faq-item__q">${it.question}<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a">${it.answer}</div>
             </details>`).join('\n            ')}
           </div>`;

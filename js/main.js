@@ -966,6 +966,24 @@ document.querySelectorAll('.yt-facade').forEach(wrapper => {
 (function () {
   var select = document.getElementById('asunto');
   if (!select) return;
+
+  /* El texto de ayuda del mensaje cambia con el asunto, para que la
+     reunión llegue con días y horas y la auditoría con lo que preocupa. */
+  var mensaje = document.getElementById('mensaje');
+  if (mensaje) {
+    var porDefecto = mensaje.getAttribute('placeholder');
+    var ayudas = {
+      reunion: 'Cuéntanos en dos líneas tu caso y qué días y horas te vienen bien. Dinos también si prefieres vernos en Bezana o por videollamada.',
+      auditoria: 'Dinos qué te preocupa de tu web: si va lenta, si no aparece en Google, si no llegan contactos… Pon la dirección en el campo Web actual.',
+      'desarrollo-software': 'Cuéntanos qué proceso quieres resolver y con qué trabajáis hoy. En software y ERP a medida el presupuesto sale de una reunión y un análisis previo de pago.',
+      'app-movil': 'Cuéntanos qué tiene que hacer la app y quién la va a usar. En apps a medida el presupuesto sale de una reunión y un análisis previo de pago.',
+      rediseno: 'Cuéntanos qué no te convence de tu web actual y qué te gustaría que hiciera. Pon la dirección en el campo Web actual.'
+    };
+    select.addEventListener('change', function () {
+      mensaje.setAttribute('placeholder', ayudas[select.value] || porDefecto);
+    });
+  }
+
   var valor;
   try { valor = new URLSearchParams(window.location.search).get('asunto'); }
   catch (e) { return; }
@@ -974,4 +992,212 @@ document.querySelectorAll('.yt-facade').forEach(wrapper => {
   if (!opcion) return;
   select.value = valor;
   select.dispatchEvent(new Event('change', { bubbles: true }));
+})();
+
+/* ---------------------------------------------------------------
+   Reseñas en abanico (.spread): en móvil y tableta son una fila con
+   scroll horizontal. Marca si se está al principio o al final para
+   quitar el difuminado de ese borde (ver .spread en styles.css).
+--------------------------------------------------------------- */
+(function () {
+  document.querySelectorAll('.spread').forEach(function (fila) {
+    function actualizar() {
+      fila.classList.toggle('is-start', fila.scrollLeft <= 4);
+      fila.classList.toggle('is-end', fila.scrollLeft + fila.clientWidth >= fila.scrollWidth - 4);
+    }
+    fila.addEventListener('scroll', actualizar, { passive: true });
+    window.addEventListener('resize', actualizar);
+    actualizar();
+  });
+})();
+
+/* ---------------------------------------------------------------
+   Cómo trabajamos (.flow): los pasos se iluminan al llegar a ellos y
+   la línea se rellena en coral según el scroll. Sin JS, o con
+   movimiento reducido (lo resuelve el CSS), todo se ve encendido.
+--------------------------------------------------------------- */
+(function () {
+  var flow = document.querySelector('.flow');
+  if (!flow) return;
+  var lista = flow.querySelector('.flow__pasos');
+  var pasos = Array.prototype.slice.call(flow.querySelectorAll('.flow__paso'));
+  if (!lista || !pasos.length) return;
+  flow.classList.add('flow--js');
+  var pendiente = false;
+  function actualizar() {
+    pendiente = false;
+    var linea = window.innerHeight * 0.6;
+    pasos.forEach(function (p) {
+      p.classList.toggle('is-on', p.getBoundingClientRect().top < linea);
+    });
+    var r = lista.getBoundingClientRect();
+    var progreso = Math.min(1, Math.max(0, (linea - r.top) / r.height));
+    lista.style.setProperty('--progress', progreso.toFixed(3));
+  }
+  function pedir() {
+    if (pendiente) return;
+    pendiente = true;
+    window.requestAnimationFrame(actualizar);
+  }
+  window.addEventListener('scroll', pedir, { passive: true });
+  window.addEventListener('resize', pedir);
+  actualizar();
+})();
+
+/* ---------------------------------------------------------------
+   Casos de éxito (.casos): en escritorio, la captura siguiente sube
+   como una cortina según el scroll y cambian los textos de los lados.
+   Por debajo de 1024px el CSS deja los casos apilados.
+--------------------------------------------------------------- */
+(function () {
+  var sec = document.querySelector('.casos');
+  if (!sec) return;
+  var escena = sec.querySelector('.casos__escena');
+  var casos = Array.prototype.slice.call(sec.querySelectorAll('.caso'));
+  var barras = Array.prototype.slice.call(sec.querySelectorAll('.casos__progreso span'));
+  if (!escena || casos.length < 2) return;
+  sec.classList.add('casos--js');
+  var mq = window.matchMedia('(min-width: 1024px)');
+  var pendiente = false;
+  function actualizar() {
+    pendiente = false;
+    if (!mq.matches) return;
+    var r = escena.getBoundingClientRect();
+    var recorrido = r.height - window.innerHeight;
+    var t = recorrido > 0 ? Math.min(1, Math.max(0, -r.top / recorrido)) : 0;
+    var p = t * (casos.length - 1);
+    var activo = Math.round(p);
+    casos.forEach(function (c, i) {
+      if (i > 0) {
+        var visible = Math.min(1, Math.max(0, p - (i - 1)));
+        c.style.setProperty('--c', (1 - visible).toFixed(4));
+      }
+      c.classList.toggle('is-on', i === activo);
+      if (barras[i]) barras[i].classList.toggle('is-on', i === activo);
+    });
+  }
+  function pedir() {
+    if (pendiente) return;
+    pendiente = true;
+    window.requestAnimationFrame(actualizar);
+  }
+  window.addEventListener('scroll', pedir, { passive: true });
+  window.addEventListener('resize', pedir);
+  actualizar();
+})();
+
+/* ---------------------------------------------------------------
+   Intro de la home (.intro): "nidpia" se ordena hasta "pindia" entre
+   dos cursores, "Tú" y "Pindia", mientras el coral sube por las letras.
+   Solo corre si js/intro-gate.js puso html.intro-on. Dura unos 3,5 s y
+   se salta con clic, tecla, rueda o toque.
+--------------------------------------------------------------- */
+(function () {
+  var html = document.documentElement;
+  var intro = document.getElementById('intro');
+  if (!intro || !html.classList.contains('intro-on')) return;
+  try { sessionStorage.setItem('pindia-intro', '1'); } catch (e) {}
+
+  var palabra = intro.querySelector('.intro__palabra');
+  var cur = {
+    tu: intro.querySelector('[data-cursor="tu"]'),
+    pindia: intro.querySelector('[data-cursor="pindia"]')
+  };
+  var letra = function (k) { return palabra.querySelector('[data-l="' + k + '"]'); };
+  var terminado = false;
+  var espera = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+
+  /* Orden inicial desordenado: n i d p i a */
+  ['n', 'i1', 'd', 'p', 'i2', 'a'].forEach(function (k) { palabra.appendChild(letra(k)); });
+
+  /* Relleno coral de 0 a 100 % en 3 s */
+  var t0 = performance.now();
+  (function subir(t) {
+    if (terminado) return;
+    var p = Math.min(1, (t - t0) / 3000);
+    palabra.style.setProperty('--lvl', (p * 100).toFixed(1) + '%');
+    if (p < 1) requestAnimationFrame(subir);
+  })(t0);
+
+  function apuntar(quien, k) {
+    var c = cur[quien], l = letra(k);
+    var r = l.getBoundingClientRect(), base = intro.getBoundingClientRect();
+    var x = r.left - base.left + r.width * 0.55;
+    var y = r.top - base.top + r.height * 0.12;
+    var pos = 'translate(' + x + 'px,' + y + 'px)';
+    if (!c.classList.contains('is-on')) {
+      /* La primera vez aparece ya en su sitio, sin cruzar la pantalla */
+      c.style.transition = 'none';
+      c.style.transform = pos;
+      void c.offsetWidth;
+      c.style.transition = '';
+    } else {
+      c.style.transform = pos;
+    }
+    c.classList.add('is-on');
+    palabra.querySelectorAll('[data-quien="' + quien + '"]').forEach(function (e) {
+      e.classList.remove('is-elegida'); e.removeAttribute('data-quien');
+    });
+    l.classList.add('is-elegida'); l.setAttribute('data-quien', quien);
+  }
+  function decir(quien, texto) {
+    var b = cur[quien].querySelector('.intro__bocadillo');
+    b.textContent = texto;
+    b.classList.add('is-on');
+    setTimeout(function () { b.classList.remove('is-on'); }, 1100);
+  }
+  /* Intercambia dos letras con un FLIP: se mueven desde donde estaban */
+  function cambiar(a, b) {
+    var la = letra(a), lb = letra(b);
+    var letras = Array.prototype.slice.call(palabra.children);
+    var antes = letras.map(function (e) { return e.getBoundingClientRect().left; });
+    var marca = document.createElement('span');
+    palabra.insertBefore(marca, la);
+    palabra.insertBefore(la, lb);
+    palabra.insertBefore(lb, marca);
+    marca.remove();
+    letras.forEach(function (e, i) {
+      var dx = antes[i] - e.getBoundingClientRect().left;
+      if (!dx) return;
+      e.animate([{ transform: 'translate(' + dx + 'px,-0.12em)' }, { transform: 'translate(0,0)' }],
+        { duration: 520, easing: 'cubic-bezier(0.34, 1.4, 0.64, 1)' });
+    });
+  }
+  function soltar() {
+    palabra.querySelectorAll('.is-elegida').forEach(function (e) {
+      e.classList.remove('is-elegida'); e.removeAttribute('data-quien');
+    });
+  }
+  function acabar() {
+    if (terminado) return;
+    terminado = true;
+    ['click', 'keydown', 'wheel', 'touchstart'].forEach(function (ev) { window.removeEventListener(ev, acabar); });
+    palabra.style.setProperty('--lvl', '100%');
+    intro.classList.add('is-fuera');
+    setTimeout(function () { html.classList.remove('intro-on'); intro.remove(); }, 750);
+  }
+  ['click', 'keydown', 'wheel', 'touchstart'].forEach(function (ev) {
+    window.addEventListener(ev, acabar, { passive: true });
+  });
+
+  (async function () {
+    await espera(350); if (terminado) return;
+    apuntar('tu', 'n'); apuntar('pindia', 'p');
+    await espera(350); if (terminado) return;
+    decir('tu', 'mmm, así no…');
+    await espera(500); if (terminado) return;
+    cambiar('n', 'p'); soltar();
+    await espera(650); if (terminado) return;
+    apuntar('pindia', 'd'); apuntar('tu', 'n');
+    await espera(300); if (terminado) return;
+    decir('pindia', '¿y si probamos esto?');
+    await espera(550); if (terminado) return;
+    cambiar('d', 'n'); soltar();
+    await espera(500); if (terminado) return;
+    intro.classList.add('is-lista');
+    apuntar('tu', 'a'); soltar();
+    decir('tu', '¡esa es!');
+    await espera(1000);
+    acabar();
+  })();
 })();

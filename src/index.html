@@ -22,6 +22,7 @@
   <meta name="twitter:image"       content="https://pindia.es/assets/img/og-home.webp">
 
   <!-- @include head-assets -->
+  <script src="/js/intro-gate.js?v=20261216a"></script>
 
   <!-- Preload primer frame del scroll-video (LCP candidate). Prioridad alta -->
   <link rel="preload" as="image" href="/assets/videos/frames/frame_0001.webp" media="(min-width: 640px)" fetchpriority="high">
@@ -140,6 +141,7 @@
 </head>
 
 <body>
+  <!-- @include intro-pindia -->
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -192,11 +194,16 @@
               </div>
 
               <div class="hero__actions">
-                <a href="/contacto/" class="btn btn--primary btn--lg">
-                  Solicitar presupuesto
+                <a href="/contacto/?asunto=diseno-web" class="btn btn--primary btn--lg">
+                  Pedir presupuesto
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
-                <p class="cta-note">Presupuesto gratuito en 48 horas, sin compromiso.</p>
+                <a href="/contacto/?asunto=reunion" class="btn btn--secondary btn--lg">Reservar una reunión</a>
+                <a class="hero__valoracion" href="#resenas" aria-label="5,0 de 5 en Google, con 5 reseñas. Ver las reseñas">
+                  <span class="hero__estrellas" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
+                  <span><strong>5,0</strong> en Google · 5 reseñas</span>
+                </a>
+                <p class="cta-note">Presupuesto gratuito en 48 horas para páginas web.</p>
               </div>
 
             </div>
@@ -232,461 +239,158 @@
       </div><!-- /.hero__sticky -->
     </section>
 
-    <!-- ── ESPECIALIDADES ────────────────────────────────────── -->
-    <section class="section especialidades" id="servicios" aria-labelledby="esp-title">
-      <div class="container">
-
-        <div data-reveal>
-          <span class="section__label">Nuestros servicios</span>
-          <h2 id="esp-title" class="section__headline">Una sola agencia para tu presencia digital</h2>
-          <p class="section__sub">
-            Desde el diseño hasta el servidor, con un único equipo.
-          </p>
-        </div>
-
-        <div class="svc-grid" data-reveal-group>
-
-          <a class="svc-cell" href="/servicios/diseno-web">
-            <span class="svc-cell__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16"/><line x1="3" y1="9" x2="21" y2="9"/><circle cx="6" cy="6.5" r="0.5" fill="currentColor"/></svg>
-            </span>
-            <h3 class="svc-cell__title">Diseño web y presencia online</h3>
-            <p class="svc-cell__desc">Diseño pensado para móvil, SEO técnico y un rendimiento que se puede medir.</p>
-            <span class="svc-cell__more">Saber más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-          </a>
-
-          <a class="svc-cell" href="/servicios/desarrollo-software">
-            <span class="svc-cell__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            </span>
-            <h3 class="svc-cell__title">Desarrollo software a medida</h3>
-            <p class="svc-cell__desc">Aplicaciones .NET a medida: desktop, web, servicios, integraciones y Azure.</p>
-            <span class="svc-cell__more">Saber más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-          </a>
-
-          <a class="svc-cell" href="/servicios/apps-mobile-api">
-            <span class="svc-cell__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="1"/><line x1="10.5" y1="18" x2="13.5" y2="18"/></svg>
-            </span>
-            <h3 class="svc-cell__title">Apps móviles</h3>
-            <p class="svc-cell__desc">iOS, Android y Windows. Multiplataforma con .NET MAUI o nativas.</p>
-            <span class="svc-cell__more">Saber más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-          </a>
-
-          <a class="svc-cell" href="/servicios/apps-mobile-api">
-            <span class="svc-cell__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-            </span>
-            <h3 class="svc-cell__title">APIs e integraciones</h3>
-            <p class="svc-cell__desc">REST APIs, webhooks e integraciones con ERP, CRM y pasarelas de pago.</p>
-            <span class="svc-cell__more">Saber más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-          </a>
-
-          <a class="svc-cell" href="/servicios/mantenimiento-web">
-            <span class="svc-cell__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-            </span>
-            <h3 class="svc-cell__title">Mantenimiento web</h3>
-            <p class="svc-cell__desc">Actualizaciones, copias, monitorización y soporte con persona real.</p>
-            <span class="svc-cell__more">Saber más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-          </a>
-
-          <a class="svc-cell" href="/servicios/posicionamiento-web">
-            <span class="svc-cell__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="m8.5 11.5 2 2 3.5-4"/></svg>
-            </span>
-            <h3 class="svc-cell__title">Posicionamiento web (SEO)</h3>
-            <p class="svc-cell__desc">SEO técnico, SEO local y contenidos para posicionar tu negocio en Google.</p>
-            <span class="svc-cell__more">Saber más <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ── DISEÑO WEB FEATURED ───────────────────────────────── -->
-    <section class="section diseno-web" aria-labelledby="dw-title">
-      <div class="container">
-        <div class="diseno-web__split">
-
-          <div data-reveal="left">
-            <div class="diseno-web__badge">Nuevo servicio</div>
-            <h2 id="dw-title" class="section__headline">Webs que venden<br><span class="text-accent">desde el primer scroll</span></h2>
-            <p class="section__sub" style="margin-bottom: var(--sp-8)">
-              Diseñamos webs pensadas para vender, no solo para verse bien. Trabajamos el SEO, la velocidad y la accesibilidad desde el primer día.
-            </p>
-
-            <div class="diseno-web__features">
-              <div class="diseno-web__feature">
-                <div class="diseno-web__feature-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-                </div>
-                <div>
-                  <h3>Rendimiento real</h3>
-                  <p>Core Web Vitals en verde. LCP &lt; 2.5s, CLS &lt; 0.1. Webs rápidas en cualquier dispositivo.</p>
-                </div>
-              </div>
-              <div class="diseno-web__feature">
-                <div class="diseno-web__feature-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-                </div>
-                <div>
-                  <h3>SEO técnico avanzado</h3>
-                  <p>Datos estructurados, metadatos cuidados y optimización local para Cantabria y el resto de España.</p>
-                </div>
-              </div>
-              <div class="diseno-web__feature">
-                <div class="diseno-web__feature-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-                </div>
-                <div>
-                  <h3>Mobile-first siempre</h3>
-                  <p>Lo diseñamos primero para móvil, porque el 70% de tus visitas llega desde el teléfono.</p>
-                </div>
-              </div>
-            </div>
-
-            <div style="margin-top: var(--sp-8)">
-              <a href="/servicios/diseno-web" class="btn btn--primary btn--lg">Ver servicio de diseño web</a>
-            </div>
-          </div>
-
-          <div data-reveal="right">
-            <div class="browser-frame">
-              <div class="browser-frame__bar" aria-hidden="true">
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__url"></div>
-              </div>
-              <div class="browser-frame__content">
-                <img src="/assets/img/diseno-web-portfolio.webp" width="1672" height="941" alt="Portfolio de webs diseñadas por Pindia Software" loading="lazy" decoding="async">
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ── PROCESO ───────────────────────────────────────────── -->
-    <section class="section section--alt proceso" aria-labelledby="proceso-title">
+    <!-- ── ¿QUÉ NECESITAS? ───────────────────────────────────── -->
+    <!-- Tarjetas de cristal sobre fondo arena con dos manchas difuminadas
+         (navy y coral) y grano. El fondo es una excepción pedida a la norma
+         de "sin degradados" (15-dic-2026); ver .necesidades en styles.css. -->
+    <section class="section necesidades" id="que-necesitas" aria-labelledby="nec-title">
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Cómo trabajamos</span>
-          <h2 id="proceso-title" class="section__headline">Del concepto a producción</h2>
+          <span class="section__label">Por dónde empezamos</span>
+          <h2 id="nec-title" class="section__headline">¿Qué necesitas?</h2>
           <p class="section__sub" style="margin-inline:auto">
-            Un proceso claro, que se construye por pasos. Siempre sabes en qué punto está tu proyecto.
+            Elige tu caso: el formulario llega con el asunto ya puesto y te respondemos en menos de 24 horas.
           </p>
         </div>
 
-        <div class="timeline" data-reveal-group>
-
-          <div class="timeline__line" aria-hidden="true"><span class="timeline__line-fill"></span></div>
-
-          <div class="timeline__step">
-            <div class="timeline__node" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-              <span class="timeline__num">1</span>
-            </div>
-            <div class="timeline__body">
-              <h3 class="timeline__title">Entendemos</h3>
-              <p class="timeline__desc">Una reunión para conocer tu negocio, tus objetivos y a tus usuarios, sin dar nada por supuesto.</p>
-            </div>
-          </div>
-
-          <div class="timeline__step">
-            <div class="timeline__node" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
-              <span class="timeline__num">2</span>
-            </div>
-            <div class="timeline__body">
-              <h3 class="timeline__title">Diseñamos</h3>
-              <p class="timeline__desc">Arquitectura, flujos y diseño visual. Todo aprobado contigo antes de escribir una línea de código.</p>
-            </div>
-          </div>
-
-          <div class="timeline__step">
-            <div class="timeline__node" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              <span class="timeline__num">3</span>
-            </div>
-            <div class="timeline__body">
-              <h3 class="timeline__title">Desarrollamos</h3>
-              <p class="timeline__desc">Sprints cortos con demos reales. Código documentado y probado, sin deuda técnica escondida.</p>
-            </div>
-          </div>
-
-          <div class="timeline__step">
-            <div class="timeline__node" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-              <span class="timeline__num">4</span>
-            </div>
-            <div class="timeline__body">
-              <h3 class="timeline__title">Lanzamos</h3>
-              <p class="timeline__desc">Despliegue, formación y soporte post-lanzamiento. El proyecto pasa a ser tuyo, con todas las herramientas para llevarlo.</p>
-            </div>
-          </div>
-
+        <div class="glass-stack" data-reveal>
+          <article class="glass">
+            <span class="glass__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/><line x1="7" y1="16" x2="11" y2="16"/></svg></span>
+            <h3 class="glass__title">Web a medida</h3>
+            <p class="glass__desc">Diseño propio, rápida y con SEO desde el primer día.</p>
+            <p class="glass__precio">Desde 3.000 €</p>
+            <a href="/contacto/?asunto=diseno-web" class="btn glass__btn">Pedir presupuesto</a>
+          </article>
+          <article class="glass">
+            <span class="glass__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg></span>
+            <h3 class="glass__title">Rediseño web</h3>
+            <p class="glass__desc">Tu web renovada sin perder lo que ya posiciona en Google.</p>
+            <p class="glass__precio">Desde 3.000 €</p>
+            <a href="/contacto/?asunto=rediseno" class="btn glass__btn">Rediseñar mi web</a>
+          </article>
+          <article class="glass">
+            <span class="glass__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><polyline points="8 11 10.5 13.5 14 9"/></svg></span>
+            <h3 class="glass__title">Auditoría web</h3>
+            <p class="glass__desc">Qué frena tu web, por escrito y ordenado por prioridad.</p>
+            <p class="glass__precio">De 300 a 600 €</p>
+            <a href="/contacto/?asunto=auditoria" class="btn glass__btn">Pedir auditoría</a>
+          </article>
+          <article class="glass">
+            <span class="glass__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
+            <h3 class="glass__title">Mantenimiento</h3>
+            <p class="glass__desc">Actualizaciones, copias y soporte con una persona real.</p>
+            <p class="glass__precio">Desde 99 € al mes</p>
+            <a href="/servicios/mantenimiento-web#planes" class="btn glass__btn">Ver planes</a>
+          </article>
+          <article class="glass">
+            <span class="glass__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></span>
+            <h3 class="glass__title">SEO local</h3>
+            <p class="glass__desc">Para salir cuando te buscan en Santander y Cantabria.</p>
+            <p class="glass__precio">De 300 a 800 € al mes</p>
+            <a href="/servicios/posicionamiento-web" class="btn glass__btn">Ver el servicio</a>
+          </article>
         </div>
+
+        <div class="necesidades__pie" data-reveal>
+          <p>¿No sabes por dónde empezar? Cuéntanoslo en Bezana o por videollamada.</p>
+          <a href="/contacto/?asunto=reunion" class="btn btn--primary btn--lg">Reservar una reunión</a>
+          <p class="necesidades__software">¿Software, una app o un ERP a medida? Lo vemos en una reunión, con un análisis previo. Más sobre <a href="/servicios/desarrollo-software">desarrollo de software a medida</a>.</p>
+        </div>
+
       </div>
     </section>
 
-    <!-- ── PROYECTOS ─────────────────────────────────────────── -->
-    <section class="section section--alt proyectos" id="proyectos" aria-labelledby="proy-title">
-      <style>
-        .proyectos .project-card { position: relative; }
-        /* El bloque contenedor del pseudo es .project-card__body (position:absolute),
-           no la tarjeta. Se estira hacia arriba y .project-card (overflow:hidden) lo
-           recorta justo al area de la tarjeta: asi toda la tarjeta es clicable. */
-        .proyectos .stretched-link::after {
-          content: '';
-          position: absolute;
-          inset: -1000px 0 0 0;
-          z-index: 1;
-        }
-        /* Evita que el arrastre del carrusel dispare el drag nativo de enlace/imagen. */
-        .proyectos .stretched-link,
-        .proyectos .project-card__thumb img { -webkit-user-drag: none; }
-      </style>
+    <!-- ── PROYECTOS: CASOS DE ÉXITO ─────────────────────────── -->
+    <!-- Tres columnas fijas (sticky) en escritorio: qué hicimos, captura en
+         móvil y reseña real de Google. Al hacer scroll, la captura siguiente
+         sube como una cortina y los textos cambian (js/main.js, bloque
+         .casos). En móvil y sin JS, los casos van uno debajo de otro.
+         Las reseñas son literales de la ficha de Google (recortes sin
+         alterar el texto). Nada de cifras inventadas: solo datos del caso. -->
+    <section class="section casos" id="proyectos" aria-labelledby="proy-title">
       <div class="container">
-
-        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:var(--sp-4);margin-bottom:var(--sp-4)" data-reveal>
+        <div class="casos__cabecera" data-reveal>
           <div>
             <span class="section__label">Casos de éxito</span>
-            <h2 id="proy-title" class="section__headline">Proyectos recientes</h2>
+            <h2 id="proy-title" class="section__headline">Webs que ya están trabajando</h2>
           </div>
           <a href="/proyectos/" class="btn btn--secondary">Ver todos los proyectos</a>
         </div>
-
-        <div class="carousel" data-reveal>
-          <div class="carousel__track" role="group" aria-label="Proyectos de Pindia">
-
-            <article class="project-card carousel__item">
-              <div class="project-card__thumb">
-                <img src="/assets/img/case-limon-cover.webp" width="1920" height="1080" alt="Portada de limonhoteles.com: vista aérea del Faro de Cabo Mayor y la bahía de Santander" loading="lazy" decoding="async">
-                <div class="project-card__overlay"><span class="btn btn--primary">Ver caso de éxito</span></div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__tags">
-                  <span class="project-card__tag">Diseño web</span>
-                  <span class="project-card__tag">WordPress</span>
-                  <span class="project-card__tag">Reservas · Avirato</span>
-                </div>
-                <h3 class="project-card__title">
-                  <a href="/proyectos/limon-hoteles" class="stretched-link" style="color:inherit;text-decoration:none">Limón Hoteles: web unificada de grupo hotelero</a>
-                </h3>
-                <p class="project-card__desc">Unificación de las webs sueltas de cinco alojamientos de Cantabria en una sola marca. Diseño 100% a medida, con reserva conectada al motor Avirato en cada hotel y sitio bilingüe ES/EN.</p>
-              </div>
-            </article>
-
-            <article class="project-card carousel__item">
-              <div class="project-card__thumb" style="background:#0b0908">
-                <img src="/assets/img/case-uro/home.webp" width="1920" height="1080" alt="Home de urocapital.es: un toro en penumbra junto al titular «Invertimos en el tejido productivo español»" loading="lazy" decoding="async">
-                <div class="project-card__overlay"><span class="btn btn--primary">Ver caso de éxito</span></div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__tags">
-                  <span class="project-card__tag">Diseño web</span>
-                  <span class="project-card__tag">HTML/CSS/JS</span>
-                  <span class="project-card__tag">Sin cookies</span>
-                </div>
-                <h3 class="project-card__title">
-                  <a href="/proyectos/uro-capital" class="stretched-link" style="color:inherit;text-decoration:none">Uro Capital: web de firma de inversión</a>
-                </h3>
-                <p class="project-card__desc">Web corporativa de una sola página para una firma que invierte en pymes tradicionales e inmobiliario: tono editorial, casos con cifras, vídeo en el hero y ni una cookie ni un rastreador.</p>
-              </div>
-            </article>
-
-            <article class="project-card carousel__item">
-              <div class="project-card__thumb" style="background:#8b6f47">
-                <img src="/assets/img/case-camino-gaudi-cover.webp" width="1920" height="1283" alt="Portada del sitio elcaminodegaudi.com con el claim Sigue las huellas de su legado" loading="lazy" decoding="async">
-                <div class="project-card__overlay"><span class="btn btn--primary">Ver caso de éxito</span></div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__tags">
-                  <span class="project-card__tag">Branding</span>
-                  <span class="project-card__tag">Diseño de logotipo</span>
-                  <span class="project-card__tag">WordPress</span>
-                </div>
-                <h3 class="project-card__title">
-                  <a href="/proyectos/el-camino-de-gaudi" class="stretched-link" style="color:inherit;text-decoration:none">El Camino de Gaudí: branding y web</a>
-                </h3>
-                <p class="project-card__desc">Identidad de marca y sitio web para la asociación que une los tres edificios de Gaudí fuera de Cataluña: Comillas, León y Astorga. Logotipo C+G entrelazadas y captación de socios.</p>
-              </div>
-            </article>
-
-            <article class="project-card carousel__item">
-              <div class="project-card__thumb">
-                <img src="/assets/img/case-ofelia-cover.webp" width="1920" height="1283" alt="Captura de la home de Clínica Ofelia Casanueva: hero con vídeo y navegación principal" loading="lazy" decoding="async">
-                <div class="project-card__overlay"><span class="btn btn--primary">Ver caso de éxito</span></div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__tags">
-                  <span class="project-card__tag">Diseño web</span>
-                  <span class="project-card__tag">WordPress</span>
-                  <span class="project-card__tag">SEO local</span>
-                </div>
-                <h3 class="project-card__title">
-                  <a href="/proyectos/clinica-ofelia-casanueva" class="stretched-link" style="color:inherit;text-decoration:none">Clínica Ofelia Casanueva: web propia</a>
-                </h3>
-                <p class="project-card__desc">Web corporativa para clínica de medicina estética en Santander. WordPress con tema hijo sobre Hello Elementor, hero en vídeo, CTA dominante en WhatsApp y SEO local optimizado.</p>
-              </div>
-            </article>
-
-            <article class="project-card carousel__item">
-              <div class="project-card__thumb" style="background:#0b0908">
-                <img src="/assets/img/case-fundanet/academy-home.webp" width="1600" height="1046" alt="Home de Fundanet Academy: «Facilitamos formación y certificación en Fundanet a nuestra comunidad»" loading="lazy" decoding="async">
-                <div class="project-card__overlay"><span class="btn btn--primary">Ver caso de éxito</span></div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__tags">
-                  <span class="project-card__tag">Diseño web</span>
-                  <span class="project-card__tag">WordPress</span>
-                  <span class="project-card__tag">Dos webs</span>
-                </div>
-                <h3 class="project-card__title">
-                  <a href="/proyectos/fundanet" class="stretched-link" style="color:inherit;text-decoration:none">Fundanet: software de investigación y academia</a>
-                </h3>
-                <p class="project-card__desc">Dos webs para la misma empresa de gestión de la investigación: una para su software en tres idiomas y otra para su academia de formación y certificación. Diseño y desarrollo WordPress de ambas.</p>
-              </div>
-            </article>
-
-            <article class="project-card carousel__item">
-              <div class="project-card__thumb" style="background:#0d1210">
-                <img src="/assets/img/case-planfutbol/home.webp" width="1920" height="1080" alt="Home de planfutbol.app: «Tu próximo entrenamiento de fútbol base, bien preparado» con la app de entrenamientos debajo" loading="lazy" decoding="async">
-                <div class="project-card__overlay"><span class="btn btn--primary">Ver caso de éxito</span></div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__tags">
-                  <span class="project-card__tag">Producto propio</span>
-                  <span class="project-card__tag">App web · PWA</span>
-                  <span class="project-card__tag">React</span>
-                </div>
-                <h3 class="project-card__title">
-                  <a href="/proyectos/planfutbol" class="stretched-link" style="color:inherit;text-decoration:none">PlanFútbol: app para entrenadores de fútbol base</a>
-                </h3>
-                <p class="project-card__desc">Producto propio de Pindia, en beta, para entrenadores y clubes de fútbol base y sala: sesiones generadas y explicadas, modo entrenamiento sin cobertura, convocatorias con reparto de minutos y cuadrante de instalaciones.</p>
-              </div>
-            </article>
-
-            <article class="project-card carousel__item">
-              <div class="project-card__thumb">
-                <img src="/assets/img/case-trowelweb/home-hero.webp" width="1600" height="931" alt="Home de trowelapp.com: hero «Tu obra, bajo control» con el panel de presupuestos del producto" loading="lazy" decoding="async">
-                <div class="project-card__overlay"><span class="btn btn--primary">Ver caso de éxito</span></div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__tags">
-                  <span class="project-card__tag">Diseño web</span>
-                  <span class="project-card__tag">Desarrollo</span>
-                  <span class="project-card__tag">i18n · 9 locales</span>
-                </div>
-                <h3 class="project-card__title">
-                  <a href="/proyectos/web-trowelapp" class="stretched-link" style="color:inherit;text-decoration:none">TrowelApp: web comercial</a>
-                </h3>
-                <p class="project-card__desc">Diseño y desarrollo de la web comercial del SaaS TrowelApp: landing de conversión en HTML/CSS/JS a medida, internacionalizada de un idioma a 9 locales (España, LATAM y EN) y entregada en una semana.</p>
-              </div>
-            </article>
-
-            <article class="project-card carousel__item">
-              <div class="project-card__thumb" style="background:#03253b;display:flex;align-items:center;justify-content:center;padding:var(--sp-8)">
-                <img src="/assets/img/trowelapp-logo.webp" width="1200" height="436" alt="Logotipo de TrowelApp, el SaaS de gestión para constructoras desarrollado por Pindia" loading="lazy" decoding="async" style="width:75%;height:auto;max-height:160px;object-fit:contain">
-                <div class="project-card__overlay"><span class="btn btn--primary">Ver caso de éxito</span></div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__tags">
-                  <span class="project-card__tag">SaaS</span>
-                  <span class="project-card__tag">Branding</span>
-                  <span class="project-card__tag">Diseño de logotipo</span>
-                  <span class="project-card__tag">.NET Core</span>
-                  <span class="project-card__tag">Angular</span>
-                  <span class="project-card__tag">.NET MAUI</span>
-                </div>
-                <h3 class="project-card__title">
-                  <a href="/proyectos/trowelapp" class="stretched-link" style="color:inherit;text-decoration:none">TrowelApp: SaaS para constructoras</a>
-                </h3>
-                <p class="project-card__desc">Producto SaaS multipaís y multiplataforma desarrollado de cero por Pindia: Azure, backend en .NET Core, panel web en Angular y apps iOS, Android y Windows en .NET MAUI. +5.000 usuarios activos en 6 países.</p>
-              </div>
-            </article>
-
-            <article class="project-card carousel__item">
-              <div class="project-card__thumb" style="background:#1a1a1a">
-                <img src="/assets/img/case-pindia-home.webp" width="3572" height="2364" alt="Captura del home de pindia.es: hero con titular animado y robot mascota" loading="lazy" decoding="async">
-                <div class="project-card__overlay"><span class="btn btn--primary">Ver caso de éxito</span></div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__tags">
-                  <span class="project-card__tag">Diseño web</span>
-                  <span class="project-card__tag">SEO técnico</span>
-                  <span class="project-card__tag">Lighthouse 100</span>
-                </div>
-                <h3 class="project-card__title">
-                  <a href="/proyectos/web-pindia" class="stretched-link" style="color:inherit;text-decoration:none">pindia.es: nuestra propia web</a>
-                </h3>
-                <p class="project-card__desc">Web corporativa vanilla sin frameworks, build automatizado en Node, robot scroll-driven, SEO técnico y local optimizado para Cantabria, accesibilidad WCAG 2.1 AA y Core Web Vitals al 100.</p>
-              </div>
-            </article>
-
-            <article class="project-card carousel__item">
-              <div class="project-card__thumb" style="background:#000">
-                <img src="/assets/img/case-dot-cover.webp" width="1600" height="912" alt="Portada de Diary of a Token: portal de noticias de IA y robótica editado por Toki, una redactora sintética" loading="lazy" decoding="async">
-                <div class="project-card__overlay"><span class="btn btn--primary">Ver caso de éxito</span></div>
-              </div>
-              <div class="project-card__body">
-                <div class="project-card__tags">
-                  <span class="project-card__tag">Agente de IA</span>
-                  <span class="project-card__tag">Claude</span>
-                  <span class="project-card__tag">Cloudflare Workers</span>
-                </div>
-                <h3 class="project-card__title">
-                  <a href="/proyectos/diaryofatoken" class="stretched-link" style="color:inherit;text-decoration:none">Diary of a Token: portal editado por una IA</a>
-                </h3>
-                <p class="project-card__desc">Proyecto interno de Pindia: portal bilingüe ES/EN de noticias de IA y robótica editado de forma autónoma por Toki, una redactora sintética construida sobre Claude. Pipeline 4×/día y sitio estático en Cloudflare Workers.</p>
-              </div>
-            </article>
-
-          </div>
-
-          <div class="carousel__nav">
-            <button type="button" class="carousel__btn carousel__btn--prev" data-dir="prev" aria-label="Proyecto anterior">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
-            </button>
-            <button type="button" class="carousel__btn carousel__btn--next" data-dir="next" aria-label="Proyecto siguiente">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-            </button>
-          </div>
+      </div>
+      <div class="casos__escena" style="--n:3">
+        <div class="casos__fijo container">
+          <article class="caso" style="--k:0" aria-label="El Camino de Gaudí">
+            <div class="caso__hicimos">
+              <p class="caso__label">Qué hicimos · El Camino de Gaudí</p>
+              <h3 class="caso__frase"><em>Marca y web</em> para unir las tres obras de Gaudí fuera de Cataluña.</h3>
+              <p class="caso__dato"><strong>3</strong><span>monumentos en una sola ruta</span></p>
+              <a class="caso__link" href="/proyectos/el-camino-de-gaudi">Ver el caso</a>
+            </div>
+            <figure class="caso__img">
+              <img src="/assets/img/case-gaudi-movil.webp" width="600" height="1200" alt="La web de El Camino de Gaudí vista en un móvil" loading="lazy" decoding="async">
+            </figure>
+            <div class="caso__resena">
+              <p class="caso__label">Reseña en Google</p>
+              <span class="caso__estrellas" role="img" aria-label="5 de 5 estrellas en Google"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
+              <blockquote class="caso__cita">Cuando quieres buen trabajo pero sobre todo encontrarte con buenas personas, pues este es el lugar.</blockquote>
+              <p class="caso__autor"><span class="caso__avatar" aria-hidden="true">C</span><span><cite>Carlos M.</cite>Asociación El Camino de Gaudí</span></p>
+            </div>
+          </article>
+          <article class="caso" style="--k:1" aria-label="Limón Hoteles">
+            <div class="caso__hicimos">
+              <p class="caso__label">Qué hicimos · Limón Hoteles</p>
+              <h3 class="caso__frase"><em>Cinco webs sueltas</em> convertidas en una sola marca, con reserva directa.</h3>
+              <p class="caso__dato"><strong>5 en 1</strong><span>alojamientos en una sola web</span></p>
+              <a class="caso__link" href="/proyectos/limon-hoteles">Ver el caso</a>
+            </div>
+            <figure class="caso__img">
+              <img src="/assets/img/case-limon-movil.webp" width="600" height="1200" alt="La web de Limón Hoteles vista en un móvil" loading="lazy" decoding="async">
+            </figure>
+            <div class="caso__resena">
+              <p class="caso__label">Reseña en Google</p>
+              <span class="caso__estrellas" role="img" aria-label="5 de 5 estrellas en Google"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
+              <blockquote class="caso__cita">No solo por su profesionalidad, por entender nuestras necesidades desde el primer minuto y adaptarse a ellas, si no también por el trato tan cercano.</blockquote>
+              <p class="caso__autor"><span class="caso__avatar" aria-hidden="true">A</span><span><cite>Alicia M.</cite>Limón Hoteles, Cantabria</span></p>
+            </div>
+          </article>
+          <article class="caso" style="--k:2" aria-label="Clínica Ofelia Casanueva">
+            <div class="caso__hicimos">
+              <p class="caso__label">Qué hicimos · Clínica Ofelia Casanueva</p>
+              <h3 class="caso__frase"><em>De solo Instagram</em> a una web propia pensada para Santander.</h3>
+              <p class="caso__dato"><strong>100%</strong><span>personalizada, sin plantilla</span></p>
+              <a class="caso__link" href="/proyectos/clinica-ofelia-casanueva">Ver el caso</a>
+            </div>
+            <figure class="caso__img">
+              <img src="/assets/img/case-ofelia-movil.webp" width="600" height="1200" alt="La web de Clínica Ofelia Casanueva vista en un móvil" loading="lazy" decoding="async">
+            </figure>
+            <div class="caso__resena">
+              <p class="caso__label">Reseña en Google</p>
+              <span class="caso__estrellas" role="img" aria-label="5 de 5 estrellas en Google"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
+              <blockquote class="caso__cita">Da gusto trabajar con profesionales que hacen las cosas tan fáciles.</blockquote>
+              <p class="caso__autor"><span class="caso__avatar" aria-hidden="true">R</span><span><cite>Recepción OCS</cite>Clínica Ofelia Casanueva</span></p>
+            </div>
+          </article>
+          <div class="casos__progreso" aria-hidden="true"><span></span><span></span><span></span></div>
         </div>
       </div>
     </section>
 
-    <!-- ── CTA ACOMPAÑAMIENTO ────────────────────────────────── -->
-    <section class="cta-acompanamiento" aria-label="Acompañamiento Pindia" style="padding:var(--sp-12) 0;background:#03253b;width:100%">
-      <div class="container">
-        <!-- @include cta-blog -->
-      </div>
-    </section>
-    <style>
-      .cta-acompanamiento .post-cta{margin:0 !important;max-width:none !important;background:transparent !important;border:0 !important;border-radius:0 !important}
-      .cta-acompanamiento .post-cta__media{background:transparent !important}
-    </style>
-
     <!-- ── TESTIMONIOS ───────────────────────────────────────── -->
-    <section class="section testimonios" aria-labelledby="test-title">
+    <section class="section section--alt testimonios" id="resenas" aria-labelledby="test-title">
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Lo que dicen nuestros clientes</span>
-          <h2 id="test-title" class="section__headline">Reseñas en Google</h2>
+          <span class="section__label">Reseñas en Google</span>
+          <h2 id="test-title" class="section__headline">5,0 de 5 en Google.<br><span style="color:var(--ink-3)">Lo dicen nuestros clientes.</span></h2>
+          <!-- @include estrellas-google -->
           <p class="section__sub" style="max-width:600px;margin-inline:auto">
-            Reseñas publicadas en nuestra ficha de Google. Puedes comprobarlas sin fiarte de nosotros.
+            Cinco reseñas publicadas en nuestra ficha de Google, todas de cinco estrellas. Puedes comprobarlas sin fiarte de nosotros.
           </p>
         </div>
 
-        <div class="resenas__grid" data-reveal-group>
-
-          <!-- @include resenas-google -->
-
+        <div data-reveal>
+          <!-- @include resenas-spread -->
         </div>
 
         <div class="text-center" data-reveal style="margin-top:var(--sp-10)">
@@ -696,19 +400,52 @@
       </div>
     </section>
 
-    <!-- ── CTA FINAL ─────────────────────────────────────────── -->
-    <section class="cta-final" aria-labelledby="cta-title">
-      <div class="container" style="position:relative;z-index:1">
-        <p class="cta-final__label" data-reveal>¿Tienes un proyecto en mente?</p>
-        <h2 id="cta-title" class="cta-final__title" data-reveal>
-          Cuéntanos tu idea<br>y te contamos qué hace falta para hacerla.
-        </h2>
-        <p class="cta-final__sub" data-reveal>
-          Desde una web corporativa hasta una plataforma SaaS. Sin compromiso. Presupuesto en 48 horas.
-        </p>
-        <div data-reveal>
-          <a href="/contacto/" class="btn btn--primary btn--lg">Solicitar presupuesto gratuito</a>
+    <!-- ── PROCESO ───────────────────────────────────────────── -->
+    <!-- Timeline de dos columnas: a la izquierda el texto queda fijo (sticky)
+         en escritorio; a la derecha los pasos se iluminan y la línea se rellena
+         en coral al hacer scroll (js/main.js, bloque .flow). Sin JS o con
+         movimiento reducido se ve todo encendido. -->
+    <section class="flow" id="como-trabajamos" aria-labelledby="proceso-title">
+      <div class="container flow__grid">
+
+        <div class="flow__intro">
+          <span class="section__label">Cómo trabajamos</span>
+          <h2 id="proceso-title" class="flow__title">Contigo<br><span>en cada paso</span></h2>
+          <p class="flow__sub">Nos sentamos contigo a escucharte, te enseñamos cada avance y lo decides tú. Y cuando la web sale, seguimos al otro lado del teléfono.</p>
+          <p class="flow__precio">Una <a href="/servicios/diseno-web">web corporativa a medida</a> parte de 3.000 €, con presupuesto cerrado y desglosado antes de empezar.</p>
+          <div class="flow__acciones">
+            <a href="/contacto/?asunto=diseno-web" class="btn btn--primary btn--lg">Pedir presupuesto</a>
+            <a href="/contacto/?asunto=reunion" class="btn btn--secondary btn--lg">Reservar una reunión</a>
+          </div>
         </div>
+
+        <ol class="flow__pasos">
+          <li class="flow__paso">
+            <span class="flow__punto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+            <p class="flow__fase">Entendemos</p>
+            <h3 class="flow__nombre">Primero, escucharte</h3>
+            <p class="flow__desc">Nos cuentas tu negocio en Bezana o por videollamada. Preguntamos mucho, porque la web tiene que parecerse a ti y a tus clientes.</p>
+          </li>
+          <li class="flow__paso">
+            <span class="flow__punto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
+            <p class="flow__fase">Diseñamos</p>
+            <h3 class="flow__nombre">Lo ves antes de construirlo</h3>
+            <p class="flow__desc">Te enseñamos cómo va a quedar la web antes de programar nada. Si algo no te convence, lo cambiamos juntos.</p>
+          </li>
+          <li class="flow__paso">
+            <span class="flow__punto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>
+            <p class="flow__fase">Desarrollamos</p>
+            <h3 class="flow__nombre">Sin desaparecer</h3>
+            <p class="flow__desc">Mientras la construimos te vamos enseñando avances. Siempre sabes cómo va y a quién llamar.</p>
+          </li>
+          <li class="flow__paso">
+            <span class="flow__punto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg></span>
+            <p class="flow__fase">Lanzamos</p>
+            <h3 class="flow__nombre">Y después, también</h3>
+            <p class="flow__desc">La publicamos contigo y te enseñamos a manejarla. Si mañana te surge una duda, te atiende alguien que conoce tu web.</p>
+          </li>
+        </ol>
+
       </div>
     </section>
 
@@ -716,29 +453,51 @@
     <section class="section" aria-labelledby="faq-title" style="padding-block:var(--sp-16)">
       <div class="container container--sm">
         <h2 id="faq-title" class="section__headline text-center" style="margin-bottom:var(--sp-10)" data-reveal>Preguntas frecuentes</h2>
-        <dl style="display:flex;flex-direction:column;gap:var(--sp-4)" data-reveal-group>
-
-          <div style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-6)">
-            <dt style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-2)">¿Qué servicios ofrece Pindia Software?</dt>
-            <dd style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base)">Pindia Software ofrece desarrollo de software a medida (.NET), diseño web de alto impacto, aplicaciones móviles (iOS, Android, Windows) y APIs e integraciones. También somos creadores de TrowelApp, un SaaS de gestión para empresas constructoras.</dd>
+        <div class="faq-accordion" data-reveal-group>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Qué servicios ofrece Pindia Software?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Pindia Software ofrece desarrollo de software a medida (.NET), diseño web de alto impacto, aplicaciones móviles (iOS, Android, Windows) y APIs e integraciones. También somos creadores de TrowelApp, un SaaS de gestión para empresas constructoras.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Dónde está ubicada Pindia Software?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Estamos en Santa Cruz de Bezana (Cantabria, España), en Calle Ramón Ramírez 5, 1º, 39100. Trabajamos con clientes de toda España.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Qué es TrowelApp?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>TrowelApp es un software SaaS para la digitalización de empresas constructoras. Incluye gestión de presupuestos, seguimiento económico, planificación, gestión técnica, documentación, planos, facturación y empleados. Disponible desde 0€ por usuario/mes y subvencionable con Kit Digital.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Cuánto cuesta una web con Pindia Software?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Una web corporativa a medida parte de 3.000 €, y el precio final depende de las páginas, los idiomas y las integraciones. Si es una página web, te damos un presupuesto gratuito y sin compromiso en menos de 48 horas. Si es software, una app o un ERP a medida, empezamos con una reunión y un análisis previo de pago, porque sin él no se puede dar un precio serio.</p></div>
+          </details>
+        </div>
+        <div class="faq-pie" data-reveal>
+          <div>
+            <p class="faq-pie__titulo">¿Te queda alguna duda?</p>
+            <p class="faq-pie__texto">Escríbenos o llámanos al 679 55 15 18 y lo hablamos.</p>
           </div>
+          <a href="/contacto/" class="btn btn--primary">Escríbenos</a>
+        </div>
+      </div>
+    </section>
 
-          <div style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-6)">
-            <dt style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-2)">¿Dónde está ubicada Pindia Software?</dt>
-            <dd style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base)">Estamos en Santa Cruz de Bezana (Cantabria, España), en Calle Ramón Ramírez 5, 1º, 39100. Trabajamos con clientes de toda España.</dd>
-          </div>
-
-          <div style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-6)">
-            <dt style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-2)">¿Qué es TrowelApp?</dt>
-            <dd style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base)">TrowelApp es un software SaaS para la digitalización de empresas constructoras. Incluye gestión de presupuestos, seguimiento económico, planificación, gestión técnica, documentación, planos, facturación y empleados. Disponible desde 0€ por usuario/mes y subvencionable con Kit Digital.</dd>
-          </div>
-
-          <div style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-6)">
-            <dt style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-2)">¿Cuánto cuesta una web con Pindia Software?</dt>
-            <dd style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base)">El presupuesto depende del alcance del proyecto. Ofrecemos presupuesto personalizado y gratuito en menos de 48 horas. Contáctanos y cuéntanos tu idea: sin compromiso.</dd>
-          </div>
-
-        </dl>
+    <!-- ── CTA FINAL ─────────────────────────────────────────── -->
+    <section class="cta-final" aria-labelledby="cta-title">
+      <div class="container" style="position:relative;z-index:1">
+        <p class="cta-final__label" data-reveal>¿Hablamos?</p>
+        <h2 id="cta-title" class="cta-final__title" data-reveal>
+          Dinos qué necesitas<br>y te contamos cómo lo haríamos.
+        </h2>
+        <p class="cta-final__sub" data-reveal>
+          Una web nueva, un rediseño, una auditoría o una primera reunión. Te respondemos en menos de 24 horas.
+        </p>
+        <div class="cta-final__acciones" data-reveal>
+          <a href="/contacto/?asunto=diseno-web" class="btn btn--primary btn--lg">Pedir presupuesto</a>
+          <a href="/contacto/?asunto=rediseno" class="btn btn--secondary btn--lg">Rediseñar mi web</a>
+          <a href="/contacto/?asunto=auditoria" class="btn btn--secondary btn--lg">Pedir una auditoría</a>
+          <a href="/contacto/?asunto=reunion" class="btn btn--secondary btn--lg">Reservar una reunión</a>
+        </div>
+        <p class="cta-note" data-reveal>Páginas web: presupuesto gratuito en 48 horas, sin compromiso. Software y ERP a medida: reunión y análisis previo de pago.<br>O llámanos al <a href="tel:+34679551518" style="color:var(--accent);font-weight:var(--w-sb)">679 55 15 18</a>.</p>
       </div>
     </section>
 

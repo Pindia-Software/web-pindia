@@ -1,0 +1,21 @@
+<!-- Intro de la primera visita (home): las letras de "pindia" se ordenan
+     entre dos cursores, "Tú" (el cliente) y "Pindia", mientras un líquido
+     coral las rellena. Decorativa: aria-hidden. Solo se ve con la clase
+     .intro-on (js/intro-gate.js) y la anima js/main.js. Se salta con un
+     clic, una tecla, la rueda o un toque. -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__palabra">
+    <span class="intro__l" data-l="p"><span class="intro__base">p</span><span class="intro__fill">p</span></span><span class="intro__l" data-l="i1"><span class="intro__base">i</span><span class="intro__fill">i</span></span><span class="intro__l" data-l="n"><span class="intro__base">n</span><span class="intro__fill">n</span></span><span class="intro__l" data-l="d"><span class="intro__base">d</span><span class="intro__fill">d</span></span><span class="intro__l" data-l="i2"><span class="intro__base">i</span><span class="intro__fill">i</span></span><span class="intro__l" data-l="a"><span class="intro__base">a</span><span class="intro__fill">a</span></span>
+  </div>
+  <div class="intro__cursor intro__cursor--tu" data-cursor="tu">
+    <svg viewBox="0 0 16 16"><path d="M1 1l5.5 13 2-5.5L14 6.5z"/></svg>
+    <span class="intro__nombre">Tú</span>
+    <span class="intro__bocadillo"></span>
+  </div>
+  <div class="intro__cursor intro__cursor--pindia" data-cursor="pindia">
+    <svg viewBox="0 0 16 16"><path d="M1 1l5.5 13 2-5.5L14 6.5z"/></svg>
+    <span class="intro__nombre">Pindia</span>
+    <span class="intro__bocadillo"></span>
+  </div>
+  <span class="intro__saltar">Pulsa para saltar</span>
+</div>

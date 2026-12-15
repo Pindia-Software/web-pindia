@@ -338,13 +338,12 @@
         <div class="text-center" data-reveal>
           <span class="section__label">Clientes</span>
           <h2 id="pw-resenas-title" class="section__headline">Reseñas de clientes en Google</h2>
+          <!-- @include estrellas-google -->
           <p class="section__sub" style="max-width:600px;margin-inline:auto">Están publicadas en nuestra ficha, así que puedes comprobarlas sin fiarte de nosotros.</p>
         </div>
 
-        <div class="resenas__grid" data-reveal-group>
-
-          <!-- @include resenas-google -->
-
+        <div data-reveal>
+          <!-- @include resenas-spread -->
         </div>
 
         <div class="text-center" data-reveal style="margin-top:var(--sp-10)">
@@ -363,38 +362,38 @@
           <p class="section__sub">Lo que más nos preguntan las empresas antes de empezar a trabajar el SEO.</p>
         </div>
 
-        <div class="especialidades__grid especialidades__grid--3" data-reveal-group>
-
-          <article class="service-card">
-            <h3 class="service-card__title">¿Cuánto tarda en notarse el SEO?</h3>
-            <p class="service-card__desc">Es una inversión a medio plazo. Las primeras mejoras suelen verse entre el segundo y el cuarto mes, y los resultados sólidos a partir de los seis. En búsquedas locales de Santander y Cantabria, con menos competencia, los avances llegan antes.</p>
-          </article>
-
-          <article class="service-card">
-            <h3 class="service-card__title">¿Qué es el SEO local?</h3>
-            <p class="service-card__desc">Es el trabajo para aparecer cuando alguien busca cerca de ti, como "agencia de diseño en Santander". Combina la optimización de tu web con tu ficha de Google Business Profile para salir en el mapa y en el pack local.</p>
-          </article>
-
-          <article class="service-card">
-            <h3 class="service-card__title">¿Trabajáis solo en Santander?</h3>
-            <p class="service-card__desc">Trabajamos el posicionamiento web en Santander y toda Cantabria, y también SEO nacional para empresas del resto de España. El SEO local lo enfocamos a tu zona de influencia real.</p>
-          </article>
-
-          <article class="service-card">
-            <h3 class="service-card__title">¿SEO o Google Ads?</h3>
-            <p class="service-card__desc">Google Ads son anuncios: apareces mientras pagas. El SEO trabaja el posicionamiento orgánico para aparecer de forma natural y sostenida. Se complementan, pero el SEO construye un activo que sigue trayendo visitas sin pagar por cada clic.</p>
-          </article>
-
-          <article class="service-card">
-            <h3 class="service-card__title">¿Garantizáis salir el primero?</h3>
-            <p class="service-card__desc">Nadie serio garantiza el número uno, porque el ranking lo decide Google. Sí garantizamos un trabajo técnico y de contenidos correcto, objetivos realistas por palabra clave y un informe mensual donde ves cómo evolucionan tus posiciones.</p>
-          </article>
-
-          <article class="service-card">
-            <h3 class="service-card__title">¿Y si mi web está anticuada?</h3>
-            <p class="service-card__desc">Lo valoramos en la auditoría. A veces compensa optimizar lo que hay y otras rehacer la web para que posicione bien de base. Como también hacemos <a href="/servicios/diseno-web" style="color:var(--accent)">diseño web</a>, te decimos con honestidad qué sale más a cuenta.</p>
-          </article>
-
+        <div class="faq-accordion" data-reveal-group>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Cuánto tarda en notarse el SEO?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Es una inversión a medio plazo. Las primeras mejoras suelen verse entre el segundo y el cuarto mes, y los resultados sólidos a partir de los seis. En búsquedas locales de Santander y Cantabria, con menos competencia, los avances llegan antes.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Qué es el SEO local?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Es el trabajo para aparecer cuando alguien busca cerca de ti, como "agencia de diseño en Santander". Combina la optimización de tu web con tu ficha de Google Business Profile para salir en el mapa y en el pack local.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Trabajáis solo en Santander?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Trabajamos el posicionamiento web en Santander y toda Cantabria, y también SEO nacional para empresas del resto de España. El SEO local lo enfocamos a tu zona de influencia real.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿SEO o Google Ads?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Google Ads son anuncios: apareces mientras pagas. El SEO trabaja el posicionamiento orgánico para aparecer de forma natural y sostenida. Se complementan, pero el SEO construye un activo que sigue trayendo visitas sin pagar por cada clic.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Garantizáis salir el primero?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Nadie serio garantiza el número uno, porque el ranking lo decide Google. Sí garantizamos un trabajo técnico y de contenidos correcto, objetivos realistas por palabra clave y un informe mensual donde ves cómo evolucionan tus posiciones.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Y si mi web está anticuada?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Lo valoramos en la auditoría. A veces compensa optimizar lo que hay y otras rehacer la web para que posicione bien de base. Como también hacemos <a href="/servicios/diseno-web" style="color:var(--accent)">diseño web</a>, te decimos con honestidad qué sale más a cuenta.</p></div>
+          </details>
+        </div>
+        <div class="faq-pie" data-reveal>
+          <div>
+            <p class="faq-pie__titulo">¿Te queda alguna duda?</p>
+            <p class="faq-pie__texto">Escríbenos o llámanos al 679 55 15 18 y lo hablamos.</p>
+          </div>
+          <a href="/contacto/" class="btn btn--primary">Escríbenos</a>
         </div>
       </div>
     </section>

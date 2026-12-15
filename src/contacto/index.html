@@ -28,7 +28,7 @@
     .field { display:flex; flex-direction:column; gap:var(--sp-2); margin-bottom:var(--sp-5); }
     .field__label { font-size:var(--text-sm); font-weight:var(--w-med); color:var(--text-2); }
     .field__input, .field__textarea, .field__select {
-      background: var(--bg-card); border: 1px solid var(--border); border-radius: 0;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius:var(--r-sm);
       padding: var(--sp-3) var(--sp-4); color: var(--text-1); font: inherit;
       font-size: var(--text-base); transition: border-color var(--dur-fast);
       width: 100%;
@@ -44,21 +44,21 @@
     .field__error { font-size: var(--text-xs); color: var(--accent); }
     .field__check { display:flex; align-items:flex-start; gap:var(--sp-3); cursor:pointer; }
     .field__check input { margin-top:2px; accent-color:var(--accent); flex-shrink:0; }
-    .contact-form { background:var(--bg-card); border:1px solid var(--border); border-radius: 0; padding:var(--sp-8); }
+    .contact-form { background:var(--bg-card); border:1px solid var(--border); border-radius:var(--r-lg); padding:var(--sp-8); }
     .form-success { display:flex; flex-direction:column; align-items:center; gap:var(--sp-8); padding:var(--sp-12) var(--sp-8); text-align:center; }
     .form-success__image { flex-shrink:0; }
     .form-success__image img { display:block; width:160px; height:160px; }
     .form-success__content {}
     .form-success h3 { font-size:var(--text-2xl); font-weight:var(--w-sb); color:var(--text-1); margin:0; }
     .form-success p { font-size:var(--text-base); color:var(--text-2); margin:var(--sp-2) 0 0 0; line-height:var(--lh-relaxed); }
-    .form-error-global { background:rgba(229 86 63/0.1); border:1px solid rgba(229 86 63/0.3); border-radius: 0; padding:var(--sp-3) var(--sp-4); font-size:var(--text-sm); color:var(--accent); margin-top:var(--sp-4); }
+    .form-error-global { background:rgba(229 86 63/0.1); border:1px solid rgba(229 86 63/0.3); border-radius:var(--r-md); padding:var(--sp-3) var(--sp-4); font-size:var(--text-sm); color:var(--accent); margin-top:var(--sp-4); }
     .contact-layout { display:grid; grid-template-columns:1fr; gap:var(--sp-10); }
     @media (min-width:900px) {
       .contact-layout { grid-template-columns:1fr 380px; align-items:start; }
     }
     .contact-info { display:flex; flex-direction:column; gap:var(--sp-5); }
-    .contact-info__item { display:flex; align-items:flex-start; gap:var(--sp-4); background:var(--bg-card); border:1px solid var(--border); border-radius: 0; padding:var(--sp-5); }
-    .contact-info__icon { width:40px; height:40px; background:rgba(229 86 63/0.1); border-radius: 0; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+    .contact-info__item { display:flex; align-items:flex-start; gap:var(--sp-4); background:var(--bg-card); border:1px solid var(--border); border-radius:var(--r-md); padding:var(--sp-5); }
+    .contact-info__icon { width:40px; height:40px; background:rgba(229 86 63/0.1); border-radius:var(--r-sm); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
     .contact-info__label { font-size:var(--text-xs); font-weight:var(--w-sb); color:var(--text-3); text-transform:uppercase; letter-spacing:.05em; margin-bottom:var(--sp-1); }
     .contact-info__value { font-size:var(--text-sm); color:var(--text-1); line-height:var(--lh-base); }
     .contact-info__value a { color:var(--text-1); text-decoration:none; }
@@ -219,6 +219,8 @@
                   <option value="" disabled selected>Selecciona un asunto</option>
                   <option value="diseno-web">Diseño web</option>
                   <option value="rediseno">Rediseñar mi web actual</option>
+                  <option value="auditoria">Auditoría de mi web</option>
+                  <option value="reunion">Reservar una reunión</option>
                   <option value="mantenimiento">Mantenimiento web</option>
                   <option value="desarrollo-software">Desarrollo software</option>
                   <option value="app-movil">App móvil</option>
@@ -267,7 +269,7 @@
               </button>
 
               <p style="font-size:var(--text-xs);color:var(--text-3);margin-top:var(--sp-3);text-align:center">
-                Te respondemos en menos de 24 horas y el presupuesto llega en 48, sin compromiso.<br>Los campos marcados con <span style="color:var(--accent)">*</span> son obligatorios.
+                Te respondemos en menos de 24 horas. Si es una página web, el presupuesto llega en 48, gratis y sin compromiso. Si es software, una app o un ERP a medida, primero nos reunimos y hacemos un análisis previo de pago.<br>Los campos marcados con <span style="color:var(--accent)">*</span> son obligatorios.
               </p>
 
             </form>
@@ -334,7 +336,7 @@
                 </div>
               </div>
 
-              <div style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5)">
+              <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-5)">
                 <p style="font-size:var(--text-xs);font-weight:var(--w-sb);color:var(--text-3);text-transform:uppercase;letter-spacing:.05em;margin-bottom:var(--sp-2)">Horario</p>
                 <p style="font-size:var(--text-sm);color:var(--text-2)">Lunes a viernes, 9:00 a 18:00</p>
                 <p style="font-size:var(--text-xs);color:var(--text-3);margin-top:var(--sp-1)">Respondemos emails también fuera de horario</p>
@@ -353,13 +355,12 @@
         <div class="text-center" data-reveal>
           <span class="section__label">Clientes</span>
           <h2 id="contacto-resenas-title" class="section__headline">Lo que dicen los que ya trabajaron con nosotros</h2>
+          <!-- @include estrellas-google -->
           <p class="section__sub" style="max-width:600px;margin-inline:auto">Reseñas publicadas en nuestra ficha de Google. Puedes comprobarlas.</p>
         </div>
 
-        <div class="resenas__grid" data-reveal-group>
-
-          <!-- @include resenas-google -->
-
+        <div data-reveal>
+          <!-- @include resenas-spread -->
         </div>
 
         <div class="text-center" data-reveal style="margin-top:var(--sp-10)">
@@ -376,27 +377,34 @@
           <h2 id="contacto-faq-title" class="section__headline" style="font-size:clamp(1.5rem,3vw,2rem);margin-bottom:var(--sp-3)">Preguntas frecuentes antes de escribirnos</h2>
           <p style="color:var(--text-2);line-height:var(--lh-relaxed);margin-bottom:var(--sp-8)">Resolvemos las dudas más habituales de quienes contactan con Pindia Software. Si la tuya no está aquí, cuéntanosla en el formulario y te respondemos personalmente.</p>
 
-          <div style="display:flex;flex-direction:column;gap:var(--sp-6)">
+          <div class="faq-accordion" data-reveal-group>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">¿Cuánto tardáis en responder?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__a"><p>Normalmente contestamos en menos de un día hábil. Si tu proyecto tiene plazos ajustados, indícalo en el mensaje y le damos prioridad. Trabajamos de lunes a viernes, de 9:00 a 18:00, aunque revisamos el correo también fuera de horario.</p></div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">¿Trabajáis con empresas de fuera de Cantabria?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__a"><p>Sí. Estamos en Santa Cruz de Bezana, cerca de Santander, pero desarrollamos webs, software a medida y aplicaciones para clientes de toda España. La mayor parte del trabajo se coordina en remoto con reuniones periódicas, y podemos vernos en persona cuando el proyecto lo requiere.</p></div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">¿Cuánto cuesta una página web o un desarrollo?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__a"><p>Depende del alcance: no es lo mismo una web corporativa que una tienda online o un software de gestión a medida. Tras una primera conversación te enviamos un presupuesto cerrado, sin sorpresas ni letra pequeña. Cuéntanos qué necesitas y qué presupuesto manejas para orientarte con realismo.</p></div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">¿Qué información conviene incluir en el mensaje?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__a"><p>Con un par de líneas nos basta para empezar, pero ayuda saber a qué se dedica tu empresa, qué problema quieres resolver, si ya tienes web o sistema en marcha y qué plazos tienes en mente. Cuanto más contexto, más concreta será nuestra respuesta.</p></div>
+            </details>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">¿Ofrecéis mantenimiento después de la entrega?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <div class="faq-item__a"><p>Sí. No desaparecemos tras publicar el proyecto: ofrecemos mantenimiento, actualizaciones de seguridad, mejoras de rendimiento y soporte continuo para que tu web o tu software sigan funcionando y evolucionando con el tiempo.</p></div>
+            </details>
+          </div>
+          <div class="faq-pie" data-reveal>
             <div>
-              <h3 style="font-size:var(--text-lg);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-2)">¿Cuánto tardáis en responder?</h3>
-              <p style="color:var(--text-2);line-height:var(--lh-relaxed)">Normalmente contestamos en menos de un día hábil. Si tu proyecto tiene plazos ajustados, indícalo en el mensaje y le damos prioridad. Trabajamos de lunes a viernes, de 9:00 a 18:00, aunque revisamos el correo también fuera de horario.</p>
+              <p class="faq-pie__titulo">¿Te queda alguna duda?</p>
+              <p class="faq-pie__texto">Llámanos y te lo contamos en un momento.</p>
             </div>
-            <div>
-              <h3 style="font-size:var(--text-lg);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-2)">¿Trabajáis con empresas de fuera de Cantabria?</h3>
-              <p style="color:var(--text-2);line-height:var(--lh-relaxed)">Sí. Estamos en Santa Cruz de Bezana, cerca de Santander, pero desarrollamos webs, software a medida y aplicaciones para clientes de toda España. La mayor parte del trabajo se coordina en remoto con reuniones periódicas, y podemos vernos en persona cuando el proyecto lo requiere.</p>
-            </div>
-            <div>
-              <h3 style="font-size:var(--text-lg);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-2)">¿Cuánto cuesta una página web o un desarrollo?</h3>
-              <p style="color:var(--text-2);line-height:var(--lh-relaxed)">Depende del alcance: no es lo mismo una web corporativa que una tienda online o un software de gestión a medida. Tras una primera conversación te enviamos un presupuesto cerrado, sin sorpresas ni letra pequeña. Cuéntanos qué necesitas y qué presupuesto manejas para orientarte con realismo.</p>
-            </div>
-            <div>
-              <h3 style="font-size:var(--text-lg);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-2)">¿Qué información conviene incluir en el mensaje?</h3>
-              <p style="color:var(--text-2);line-height:var(--lh-relaxed)">Con un par de líneas nos basta para empezar, pero ayuda saber a qué se dedica tu empresa, qué problema quieres resolver, si ya tienes web o sistema en marcha y qué plazos tienes en mente. Cuanto más contexto, más concreta será nuestra respuesta.</p>
-            </div>
-            <div>
-              <h3 style="font-size:var(--text-lg);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-2)">¿Ofrecéis mantenimiento después de la entrega?</h3>
-              <p style="color:var(--text-2);line-height:var(--lh-relaxed)">Sí. No desaparecemos tras publicar el proyecto: ofrecemos mantenimiento, actualizaciones de seguridad, mejoras de rendimiento y soporte continuo para que tu web o tu software sigan funcionando y evolucionando con el tiempo.</p>
-            </div>
+            <a href="tel:+34679551518" class="btn btn--primary">Llamar al 679 55 15 18</a>
           </div>
         </div>
       </div>

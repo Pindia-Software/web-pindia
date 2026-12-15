@@ -36,7 +36,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261209c">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261216a">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -195,24 +195,24 @@
 <p>Y si vemos que con una web te sobra, te lo diremos: preferimos acertar a venderte de más.</p>
 <h2 id="preguntas-frecuentes"><a href="#preguntas-frecuentes" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Preguntas frecuentes</h2>
           <div class="faq-accordion">
-            <details class="faq-item">
-              <summary class="faq-item__q">¿Qué diferencia hay entre una app nativa y una híbrida?<svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">¿Qué diferencia hay entre una app nativa y una híbrida?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Una app nativa se desarrolla por separado para cada sistema (iOS y Android) con sus herramientas propias y ofrece el máximo rendimiento, pero suele implicar dos desarrollos. Una app híbrida o multiplataforma usa una sola base de código para ambos sistemas (con frameworks como .NET MAUI, Flutter o React Native), con un rendimiento hoy muy cercano al nativo y un coste bastante menor.</p></div>
             </details>
-            <details class="faq-item">
-              <summary class="faq-item__q">¿Qué es una app web o PWA?<svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">¿Qué es una app web o PWA?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Una app web (PWA, Progressive Web App) es una web avanzada que se comporta como una app: se abre en el navegador, puede instalarse en la pantalla de inicio, funcionar sin conexión y enviar notificaciones. No se descarga desde App Store ni Google Play y no paga comisiones de tienda.</p></div>
             </details>
-            <details class="faq-item">
-              <summary class="faq-item__q">¿Qué es más barato, una app nativa o una multiplataforma?<svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">¿Qué es más barato, una app nativa o una multiplataforma?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Casi siempre la multiplataforma, porque con una sola base de código cubres iOS y Android en lugar de pagar dos desarrollos nativos. Además, mantener una única base es más barato a lo largo del tiempo. La app web suele ser aún más económica, pero con más límites de hardware y sin presencia en las tiendas.</p></div>
             </details>
-            <details class="faq-item">
-              <summary class="faq-item__q">¿Necesito una app o me vale con una web?<svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">¿Necesito una app o me vale con una web?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Si tu objetivo es que la gente acceda a un servicio desde el móvil sin descargar nada, y no necesitas funciones avanzadas del dispositivo, una web o una PWA suele bastar. Si necesitas estar en las tiendas, funcionar bien offline o usar a fondo el hardware del móvil, entonces conviene una app híbrida o nativa.</p></div>
             </details>
-            <details class="faq-item">
-              <summary class="faq-item__q">¿Con qué tecnología desarrolláis las apps?<svg class="faq-item__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <details class="faq-item" name="faq">
+              <summary class="faq-item__q">¿Con qué tecnología desarrolláis las apps?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Trabajamos sobre todo con .NET MAUI para apps multiplataforma (iOS, Android y Windows con una sola base de código) y desarrollamos webs y PWA cuando esa es la mejor opción. Elegimos según lo que necesita el proyecto, no al revés.</p></div>
             </details>
           </div><h2 id="mas-en-el-blog"><a href="#mas-en-el-blog" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Más en el blog</h2><ul>
@@ -357,7 +357,7 @@
         </section>
 
         
-        <section class="post-cta" aria-labelledby="post-cta-title" style="margin-top:var(--sp-16);background:#03253b;border:1px solid #1E293B;border-radius: 0;overflow:hidden;max-width:880px;margin-inline:auto;position:relative" data-reveal>
+        <section class="post-cta" aria-labelledby="post-cta-title" style="margin-top:var(--sp-16);background:#03253b;border:1px solid #1E293B;border-radius:var(--r-lg);overflow:hidden;max-width:880px;margin-inline:auto;position:relative" data-reveal>
           <div class="post-cta__grid" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:0">
             <div class="post-cta__media" style="position:relative;aspect-ratio:1/1;background:#03253b">
               <img src="/assets/img/blog/cta/robot-ayuda.webp" alt="Robot de Pindia con los brazos abiertos ofreciendo ayuda" loading="lazy" decoding="async" width="600" height="600" style="width:100%;height:100%;object-fit:cover;display:block">
@@ -677,7 +677,7 @@
     </div>
   </div>
 
-  <script src="/js/main.min.js?v=20261209c" defer></script>
+  <script src="/js/main.min.js?v=20261216a" defer></script>
 
 </body>
 </html>

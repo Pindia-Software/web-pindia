@@ -269,42 +269,35 @@ Lista, por fichero, las cifras en euros de `src/` y `blog/src/posts/` que **no**
 
 Dos normas de marca. Beatriz detecta a simple vista lo que parece salido de una IA o de una plantilla, y en una empresa que vende diseño web eso resta.
 
-### Diseño flat: esquina viva en imágenes y tarjetas
+### Radios: esquina suave y contenida
 
-**Ninguna imagen, tarjeta, panel o recuadro lleva `border-radius`.** Ni portadas de post, ni fotos de proyecto, ni mockups, ni la mascota del banner de cookies, ni las tarjetas de servicio, precio, testimonio o blog, ni los paneles de cookies, FAQ, formularios o la burbuja de WhatsApp.
+Desde el 15-dic-2026 la web lleva **un radio ligero** en tarjetas e imágenes (antes era todo a esquina viva; Beatriz lo cambió porque los botones, etiquetas y avatares ya eran redondos y la mezcla chirriaba). Cuatro valores, siempre con su token:
 
-En la práctica: los tokens `--r-sm`, `--r-md`, `--r-lg` y `--r-xl` ya no se usan en ningún sitio salvo anillos de foco. Si escribes uno nuevo, casi seguro te estás saltando la norma.
+| Token | Valor | Para qué |
+|---|---|---|
+| `--r-sm` | 6px | Iconos en caja, campos de formulario, etiquetas pequeñas, paginación |
+| `--r-img` | 8px | Fotos y capturas sueltas (`.prose__img`, `.shot`, galerías) |
+| `--r-md` | 12px | Tarjetas: servicio, proyecto, blog, precio, reseña, FAQ, cristal, casos |
+| `--r-lg` | 16px | Paneles grandes: banner y ajustes de cookies, formulario de contacto, panel de WhatsApp, CTA de blog |
 
-Cuando el radio está en la tarjeta y no en la imagen (`.blog-card`, `.resena`, `.service-card--cover`, `.browser-frame`), el que se quita es el de la tarjeta: dejar la tarjeta redondeada y la imagen cuadrada rompe el borde superior.
+Reglas:
 
-Comprobación, que hay que hacer en el navegador porque muchos radios viven en los `<style>` de cada ficha de proyecto y no solo en `styles.css`:
-
-```js
-// en la consola, sobre cualquier página
-[...document.querySelectorAll('*')].filter(el => {
-  const br = getComputedStyle(el).borderTopLeftRadius;
-  if (!br || br === '0px' || br.includes('%')) return false;  // círculos fuera
-  return parseFloat(br) < 999;                                // píldoras fuera
-}).map(el => (el.className || el.tagName) + ' -> ' +
-       getComputedStyle(el).borderTopLeftRadius)
-// solo debe devolver los span de 2px del icono de menú
-```
-
-Se quedan redondos a propósito, y son la única excepción:
-
-- **Avatares circulares** (`50%`) y **píldoras** de botones y etiquetas (`--r-full`). Son formas completas, no esquinas suavizadas.
-- **Anillos de foco** (`:focus-visible`), que son señal de accesibilidad y no decoración.
-- Los `span` de 2px del icono de menú, que son remates de una línea.
+- **No inventar valores sueltos** (`border-radius: 10px`). Si algo no encaja, se habla antes.
+- **Imagen dentro de tarjeta:** redondea la tarjeta y lleva `overflow: hidden`; la imagen no lleva radio propio.
+- **Siguen rectos:** el hero, las secciones a sangre, las bandas de color, las tablas y las líneas de las cuadrículas.
+- **Siguen redondos del todo:** avatares (`50%`) y píldoras de botones y etiquetas (`--r-full`).
+- Muchos radios viven en los `<style>` de cada ficha de proyecto y en estilos en línea, no solo en `styles.css`. Al crear una página nueva, usar los tokens también ahí.
 
 ### Sin sombras ni degradados decorativos
 
 Los tokens `--shadow-*` y `--glow-*` están en `none`. **No se reintroducen.** Tampoco degradados de relleno: los avatares y los fondos de miniatura van a color plano.
 
-Tres excepciones, y son funcionales, no decorativas:
+Excepciones. Las dos primeras son funcionales; las dos últimas las pidió Beatriz expresamente (15-dic-2026) y **no se copian a otras secciones**:
 
-- **`.timeline__node`**: su `box-shadow: 0 0 0 8px var(--surface-muted)` no es sombra, es un **anillo** que tapa la línea del timeline que pasa por detrás. Si lo quitas, la línea cruza el círculo.
 - **Scrims de legibilidad**: `.carousel .project-card__body` y `.vcard__label` usan `linear-gradient(to top, ...)` para sostener texto blanco sobre foto. Sin ellos el texto no se lee.
 - **`.cookie-banner__dot`**: su `box-shadow` es el fotograma de una animación de pulso, no profundidad.
+- **Fondo de "¿Qué necesitas?" en la home** (`.necesidades::after`): blanco roto (#F4F1EB) con grano suave y la cuadrícula del hero en navy muy tenue (`.necesidades::before`, patrón de líneas como `.hero__grid`). Las tarjetas encima son de cristal esmerilado (`.glass`: `backdrop-filter`, reflejo en diagonal, escarcha y halo de luz con `box-shadow`).
+- **`.google-estrellas`**: las cinco estrellas de Google con un destello que las recorre (relleno en degradado bajo una máscara).
 
 Comprobación:
 
@@ -313,7 +306,7 @@ Comprobación:
   const cs = getComputedStyle(el);
   return (cs.boxShadow !== 'none') || cs.backgroundImage.includes('gradient');
 }).map(el => (el.className || el.tagName))
-// solo deben salir timeline__node, cookie-banner__dot, los scrims y el ambiente del hero
+// solo deben salir nav, hero__grid, cookie-banner__dot, los scrims, glass y google-estrellas
 ```
 
 **Los degradados de ambiente también se fueron** (25-sep-2026): el hero es navy plano, sin los dos focos rojos ni la rampa navy-950 a navy-800, y sin el foco que seguía al scroll. Igual con los lavados de `.diseno-web`, `.trowelapp`, `.cta-final` y `.cookie-banner__card`.

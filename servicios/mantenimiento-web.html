@@ -33,7 +33,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261209c">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261216a">
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -291,6 +291,108 @@
             </div>
           </div>
 
+        </div>
+      </div>
+    </section>
+
+    <!-- ── RESEÑAS EN GOOGLE ─────────────────────────────────── -->
+    <section class="section section--alt testimonios" aria-labelledby="mw-resenas-title">
+      <div class="container">
+        <div class="text-center" data-reveal>
+          <span class="section__label">Reseñas en Google</span>
+          <h2 id="mw-resenas-title" class="section__headline">5,0 de 5 en Google</h2>
+          <!-- Cinco estrellas de Google con destello (ver .google-estrellas en
+               styles.css). Va bajo el título de los bloques de reseñas. -->
+          <div class="google-estrellas" role="img" aria-label="5 de 5 estrellas en Google"></div>
+          <p class="section__sub" style="max-width:600px;margin-inline:auto">Entre ellas, la de un cliente de mantenimiento web. Están publicadas en nuestra ficha de Google, así que puedes comprobarlas.</p>
+        </div>
+        <div data-reveal>
+          <!-- Reseñas públicas del Google Business Profile de Pindia (5 de 5, revisado
+               el 15-dic-2026), en abanico: en escritorio las tarjetas se solapan y la que
+               tiene el ratón o el foco se endereza y aparta a las vecinas (solo CSS); en
+               móvil y tableta son una fila con scroll horizontal (js/main.js pone los
+               difuminados de los bordes).
+
+               Texto literal, sin retocar, incluidas tildes y erratas. Las dos reseñas
+               largas (Semicrol y Recepción OCS) van recortadas con […] y enlazan al texto
+               completo. Cualquier cambio tiene que corresponderse con la ficha. Si se
+               añade o quita una tarjeta, revisar --i y la posición en .spread (pensado
+               para cinco).
+
+               NO añadir schema Review ni AggregateRating: las reseñas sobre la propia
+               entidad que aloja la página no son elegibles para rich results, y marcar
+               reseñas recogidas de un tercero incumple las directrices de review
+               snippets. Se muestran como contenido y se enlaza a la ficha. -->
+          <ul class="spread" aria-label="Reseñas de clientes en Google">
+            <li class="spread__card spread__card--claro" style="--i:0">
+              <div class="spread__top">
+                <span class="spread__avatar" aria-hidden="true">C</span>
+                <span class="spread__pill">Asociación cultural</span>
+              </div>
+              <div class="spread__marca">
+                <span class="spread__comillas" aria-hidden="true">“</span>
+                <span class="spread__estrellas" role="img" aria-label="5 de 5 estrellas en Google"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
+              </div>
+              <blockquote class="spread__texto">He trabajado con ellos varias veces. Cuando quieres buen trabajo pero sobre todo encontrarte con buenas personas, pues este es el lugar. Mi experiencia ha sido con trabajos relacionados con web.</blockquote>
+              <p class="spread__autor"><cite>Carlos M.</cite><span>El Camino de Gaudí</span></p>
+              <a class="spread__link" href="/proyectos/el-camino-de-gaudi">Ver el proyecto</a>
+            </li>
+            <li class="spread__card spread__card--oscuro" style="--i:1">
+              <div class="spread__top">
+                <span class="spread__avatar" aria-hidden="true">A</span>
+                <span class="spread__pill">Hoteles</span>
+              </div>
+              <div class="spread__marca">
+                <span class="spread__comillas" aria-hidden="true">“</span>
+                <span class="spread__estrellas" role="img" aria-label="5 de 5 estrellas en Google"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
+              </div>
+              <blockquote class="spread__texto">Encantados con los servicios de Pindia. No solo por su profesionalidad, por entender nuestras necesidades desde el primer minuto y adaptarse a ellas, si no también por el trato tan cercano. Muy contentos con el resultado.</blockquote>
+              <p class="spread__autor"><cite>Alicia M.</cite><span>Limón Hoteles, Cantabria</span></p>
+              <a class="spread__link" href="/proyectos/limon-hoteles">Ver el proyecto</a>
+            </li>
+            <li class="spread__card spread__card--claro" style="--i:2">
+              <div class="spread__top">
+                <span class="spread__avatar" aria-hidden="true">S</span>
+                <span class="spread__pill">Software</span>
+              </div>
+              <div class="spread__marca">
+                <span class="spread__comillas" aria-hidden="true">“</span>
+                <span class="spread__estrellas" role="img" aria-label="5 de 5 estrellas en Google"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
+              </div>
+              <blockquote class="spread__texto">Teníamos dos públicos con necesidades muy diferentes, y la web principal tenía que estar en tres idiomas (español, inglés y portugués). Pindia lo resolvió con dos webs claras, cada una enfocada a lo que busca su visitante […]</blockquote>
+              <p class="spread__autor"><cite>Semicrol S.L.</cite><span>Fundanet</span></p>
+              <a class="spread__link" href="/proyectos/fundanet">Ver el proyecto</a>
+            </li>
+            <li class="spread__card spread__card--oscuro" style="--i:3">
+              <div class="spread__top">
+                <span class="spread__avatar" aria-hidden="true">R</span>
+                <span class="spread__pill">Mantenimiento web</span>
+              </div>
+              <div class="spread__marca">
+                <span class="spread__comillas" aria-hidden="true">“</span>
+                <span class="spread__estrellas" role="img" aria-label="5 de 5 estrellas en Google"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
+              </div>
+              <blockquote class="spread__texto">Nuestra experiencia con Pindia es excelente. Estamos muy satisfechos con el servicio de mantenimiento web […] Da gusto trabajar con profesionales que hacen las cosas tan fáciles.</blockquote>
+              <p class="spread__autor"><cite>Recepción OCS</cite><span>Cliente de mantenimiento web</span></p>
+              <a class="spread__link" href="https://www.google.com/maps/place/?q=place_id:ChIJVYehhj1JSQ0RAsGm8ax_yuM" target="_blank" rel="noopener">Leer completa en Google<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </li>
+            <li class="spread__card spread__card--claro" style="--i:4">
+              <div class="spread__top">
+                <span class="spread__avatar" aria-hidden="true">F</span>
+                <span class="spread__pill">Reseña en Google</span>
+              </div>
+              <div class="spread__marca">
+                <span class="spread__comillas" aria-hidden="true">“</span>
+                <span class="spread__estrellas" role="img" aria-label="5 de 5 estrellas en Google"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
+              </div>
+              <blockquote class="spread__texto">Muy buena empresa, con un gran equipo de profesionales de primer nivel formados en tecnologia.</blockquote>
+              <p class="spread__autor"><cite>Francisco D.</cite></p>
+              <a class="spread__link" href="https://www.google.com/maps/place/?q=place_id:ChIJVYehhj1JSQ0RAsGm8ax_yuM" target="_blank" rel="noopener">Ver en Google<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </li>
+          </ul>
+        </div>
+        <div class="text-center" data-reveal style="margin-top:var(--sp-10)">
+          <a href="https://www.google.com/maps/place/?q=place_id:ChIJVYehhj1JSQ0RAsGm8ax_yuM" target="_blank" rel="noopener" class="btn btn--secondary">Ver las reseñas en Google</a>
         </div>
       </div>
     </section>
@@ -733,7 +835,7 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261209c" defer></script>
+  <script src="/js/main.min.js?v=20261216a" defer></script>
 
 </body>
 </html>

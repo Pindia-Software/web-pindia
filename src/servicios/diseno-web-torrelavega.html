@@ -163,7 +163,7 @@
     </section>
 
     <!-- ── POR QUÉ NO ES LO MISMO ────────────────────────────── -->
-    <section class="section" aria-labelledby="dif-title">
+    <section class="section section--alt" aria-labelledby="dif-title">
       <div class="container container--sm">
         <div data-reveal>
           <span class="section__label">El matiz que cambia el proyecto</span>
@@ -185,7 +185,7 @@
     </section>
 
     <!-- ── CUATRO PERFILES ───────────────────────────────────── -->
-    <section class="section section--alt" aria-labelledby="perfiles-title">
+    <section class="section" aria-labelledby="perfiles-title">
       <div class="container">
         <div data-reveal>
           <span class="section__label">Tejido empresarial del Besaya</span>
@@ -230,7 +230,7 @@
     </section>
 
     <!-- ── CÓMO TRABAJAMOS ───────────────────────────────────── -->
-    <section class="section" aria-labelledby="como-title">
+    <section class="section section--alt" aria-labelledby="como-title">
       <div class="container container--sm">
         <div data-reveal>
           <span class="section__label">Cómo trabajamos</span>
@@ -248,6 +248,24 @@
       </div>
     </section>
 
+    <!-- ── RESEÑAS EN GOOGLE ─────────────────────────────────── -->
+    <section class="section testimonios" aria-labelledby="tv-resenas-title">
+      <div class="container">
+        <div class="text-center" data-reveal>
+          <span class="section__label">Reseñas en Google</span>
+          <h2 id="tv-resenas-title" class="section__headline">5,0 de 5 en Google</h2>
+          <!-- @include estrellas-google -->
+          <p class="section__sub" style="max-width:600px;margin-inline:auto">Están publicadas en nuestra ficha de Google, así que puedes comprobarlas sin fiarte de nosotros.</p>
+        </div>
+        <div data-reveal>
+          <!-- @include resenas-spread -->
+        </div>
+        <div class="text-center" data-reveal style="margin-top:var(--sp-10)">
+          <a href="https://www.google.com/maps/place/?q=place_id:ChIJVYehhj1JSQ0RAsGm8ax_yuM" target="_blank" rel="noopener" class="btn btn--secondary">Ver las reseñas en Google</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ── FAQ ───────────────────────────────────────────────── -->
     <section class="section section--alt" aria-labelledby="faq-title">
       <div class="container container--sm">
@@ -257,38 +275,38 @@
           <h2 id="faq-title" class="section__headline">Diseño web en Torrelavega: dudas habituales</h2>
         </div>
 
-        <div style="display:flex;flex-direction:column;gap:var(--sp-4);margin-top:var(--sp-10)" data-reveal-group>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Cuánto cuesta el diseño de una página web en Torrelavega?</summary>
-            <p style="margin-top:var(--sp-4);color:var(--text-2);line-height:1.7">Los mismos rangos que en el resto de Cantabria: una web corporativa a medida parte de unos 3.000 € y sube según las páginas, las integraciones y los idiomas. No cobramos distinto por la ubicación. Enviamos presupuesto cerrado y desglosado en menos de 48 horas tras una llamada de 30 minutos.</p>
+        <div class="faq-accordion" data-reveal-group>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Cuánto cuesta el diseño de una página web en Torrelavega?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Los mismos rangos que en el resto de Cantabria: una web corporativa a medida parte de unos 3.000 € y sube según las páginas, las integraciones y los idiomas. No cobramos distinto por la ubicación. Enviamos presupuesto cerrado y desglosado en menos de 48 horas tras una llamada de 30 minutos.</p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Hacéis reuniones presenciales en Torrelavega?</summary>
-            <p style="margin-top:var(--sp-4);color:var(--text-2);line-height:1.7">Sí. Estamos en Santa Cruz de Bezana, a unos 25 minutos por la A-67, así que las visitas a fábrica, obra o tienda son viables sin que se conviertan en un día perdido. Para el trabajo del día a día usamos videollamada, que es más rápido para todos.</p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Hacéis reuniones presenciales en Torrelavega?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Sí. Estamos en Santa Cruz de Bezana, a unos 25 minutos por la A-67, así que las visitas a fábrica, obra o tienda son viables sin que se conviertan en un día perdido. Para el trabajo del día a día usamos videollamada, que es más rápido para todos.</p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">Mi empresa es industrial y vende a toda España. ¿Me sirve el SEO local?</summary>
-            <p style="margin-top:var(--sp-4);color:var(--text-2);line-height:1.7">Para vender, poco. Tu cliente busca por producto o proceso, no por ciudad. El SEO local te sirve sobre todo para reputación y para captar talento en la zona. Lo que mueve tus consultas es un catálogo técnico bien estructurado y posicionado a nivel nacional, que es un trabajo distinto.</p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">Mi empresa es industrial y vende a toda España. ¿Me sirve el SEO local?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Para vender, poco. Tu cliente busca por producto o proceso, no por ciudad. El SEO local te sirve sobre todo para reputación y para captar talento en la zona. Lo que mueve tus consultas es un catálogo técnico bien estructurado y posicionado a nivel nacional, que es un trabajo distinto.</p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Contra quién compito realmente si mi negocio está en Torrelavega?</summary>
-            <p style="margin-top:var(--sp-4);color:var(--text-2);line-height:1.7">Si vendes en local, compites por la comarca del Besaya, no por Cantabria entera: Torrelavega, Los Corrales de Buelna, Cartes, Reocín, Suances, Polanco o Cabezón de la Sal. Es una diferencia importante, porque plantear el SEO a escala regional te pone a competir con Santander sin necesidad.</p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Contra quién compito realmente si mi negocio está en Torrelavega?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Si vendes en local, compites por la comarca del Besaya, no por Cantabria entera: Torrelavega, Los Corrales de Buelna, Cartes, Reocín, Suances, Polanco o Cabezón de la Sal. Es una diferencia importante, porque plantear el SEO a escala regional te pone a competir con Santander sin necesidad.</p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Cuánto se tarda en tener la web publicada?</summary>
-            <p style="margin-top:var(--sp-4);color:var(--text-2);line-height:1.7">Entre 4 y 6 semanas una web corporativa completa. El cuello de botella casi nunca es técnico: son los contenidos y las fotos. Si en una industrial hay que fotografiar planta y producto, conviene reservar ese tiempo desde el primer día.</p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Cuánto se tarda en tener la web publicada?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Entre 4 y 6 semanas una web corporativa completa. El cuello de botella casi nunca es técnico: son los contenidos y las fotos. Si en una industrial hay que fotografiar planta y producto, conviene reservar ese tiempo desde el primer día.</p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Trabajáis también con empresas del resto de Cantabria?</summary>
-            <p style="margin-top:var(--sp-4);color:var(--text-2);line-height:1.7">Sí, y de fuera de Cantabria. Esta página existe porque el tejido empresarial del Besaya tiene particularidades que conviene explicar, no porque trabajemos solo aquí. La página general es la de <a href="/servicios/diseno-web" style="color:var(--accent);">diseño web en Santander y Cantabria</a>.</p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Trabajáis también con empresas del resto de Cantabria?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Sí, y de fuera de Cantabria. Esta página existe porque el tejido empresarial del Besaya tiene particularidades que conviene explicar, no porque trabajemos solo aquí. La página general es la de <a href="/servicios/diseno-web" style="color:var(--accent);">diseño web en Santander y Cantabria</a>.</p></div>
           </details>
-
+        </div>
+        <div class="faq-pie" data-reveal>
+          <div>
+            <p class="faq-pie__titulo">¿Te queda alguna duda?</p>
+            <p class="faq-pie__texto">Escríbenos o llámanos al 679 55 15 18 y lo hablamos.</p>
+          </div>
+          <a href="/contacto/" class="btn btn--primary">Escríbenos</a>
         </div>
       </div>
     </section>

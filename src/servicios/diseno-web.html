@@ -562,15 +562,14 @@
         <div class="text-center" data-reveal>
           <span class="section__label">Lo que dicen nuestros clientes</span>
           <h2 id="dw-test-title" class="section__headline">Reseñas de clientes en Google</h2>
+          <!-- @include estrellas-google -->
           <p class="section__sub" style="max-width:600px;margin-inline:auto">
             Están publicadas en nuestra ficha, así que puedes comprobarlas sin fiarte de nosotros.
           </p>
         </div>
 
-        <div class="resenas__grid" data-reveal-group>
-
-          <!-- @include resenas-google -->
-
+        <div data-reveal>
+          <!-- @include resenas-spread -->
         </div>
 
         <div class="text-center" data-reveal style="margin-top:var(--sp-10)">
@@ -589,55 +588,42 @@
           <h2 id="faq-title" class="section__headline">Preguntas frecuentes sobre diseño web</h2>
         </div>
 
-        <div data-reveal-group style="margin-top:var(--sp-8);display:flex;flex-direction:column;gap:var(--sp-4)">
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Cuánto cuesta el diseño de una página web en Santander?</summary>
-            <p style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base);margin-top:var(--sp-3)">
-              Una web corporativa a medida parte de <strong>unos 3.000 €</strong>, y una plantilla configurada se mueve entre <strong>600 y 1.500 €</strong>. A partir de ahí depende de cuántas páginas tenga, de si hay idiomas o integraciones y de quién escriba el contenido, que es la partida que más se subestima. Los tramos están desglosados en <a href="/blog/posts/precio-pagina-web-cantabria/" style="color:var(--accent);">cuánto cuesta una página web</a>. Te mandamos un presupuesto cerrado y gratuito en menos de 48 horas después de una llamada de 30 minutos, sin compromiso y sin letra pequeña.
-            </p>
+        <div class="faq-accordion" data-reveal-group>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Cuánto cuesta el diseño de una página web en Santander?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p> Una web corporativa a medida parte de <strong>unos 3.000 €</strong>, y una plantilla configurada se mueve entre <strong>600 y 1.500 €</strong>. A partir de ahí depende de cuántas páginas tenga, de si hay idiomas o integraciones y de quién escriba el contenido, que es la partida que más se subestima. Los tramos están desglosados en <a href="/blog/posts/precio-pagina-web-cantabria/" style="color:var(--accent);">cuánto cuesta una página web</a>. Te mandamos un presupuesto cerrado y gratuito en menos de 48 horas después de una llamada de 30 minutos, sin compromiso y sin letra pequeña. </p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Cuánto tarda el diseño de una web?</summary>
-            <p style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base);margin-top:var(--sp-3)">
-              Una web corporativa completa suele estar en producción entre 4 y 6 semanas: briefing, wireframes, diseño visual y desarrollo. Proyectos con e-commerce, integraciones o varios idiomas necesitan más. Trabajamos por fases con entregas visibles, así que en ningún momento estás esperando a ciegas.
-            </p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Cuánto tarda el diseño de una web?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p> Una web corporativa completa suele estar en producción entre 4 y 6 semanas: briefing, wireframes, diseño visual y desarrollo. Proyectos con e-commerce, integraciones o varios idiomas necesitan más. Trabajamos por fases con entregas visibles, así que en ningún momento estás esperando a ciegas. </p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Trabajáis con WordPress o desarrolláis a medida?</summary>
-            <p style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base);margin-top:var(--sp-3)">
-              Las dos cosas, según lo que convenga al proyecto. WordPress tiene sentido cuando necesitas publicar contenido a diario y gestionarlo tú. El desarrollo a medida gana cuando la velocidad, la seguridad o una funcionalidad concreta son críticas: nuestras webs a medida cargan más rápido, no dependen de plugins de terceros y no tienen mantenimiento de actualizaciones constante. Te decimos honestamente cuál te conviene, aunque sea la opción más barata.
-            </p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Trabajáis con WordPress o desarrolláis a medida?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p> Las dos cosas, según lo que convenga al proyecto. WordPress tiene sentido cuando necesitas publicar contenido a diario y gestionarlo tú. El desarrollo a medida gana cuando la velocidad, la seguridad o una funcionalidad concreta son críticas: nuestras webs a medida cargan más rápido, no dependen de plugins de terceros y no tienen mantenimiento de actualizaciones constante. Te decimos honestamente cuál te conviene, aunque sea la opción más barata. </p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Las webs son responsive y accesibles?</summary>
-            <p style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base);margin-top:var(--sp-3)">
-              Siempre. Diseñamos mobile-first porque cerca del 70 % de las visitas llegan desde el móvil, y cumplimos el estándar de accesibilidad WCAG 2.1 nivel AA. No es un extra que se cobra aparte: es el mínimo con el que entregamos.
-            </p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Las webs son responsive y accesibles?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p> Siempre. Diseñamos mobile-first porque cerca del 70 % de las visitas llegan desde el móvil, y cumplimos el estándar de accesibilidad WCAG 2.1 nivel AA. No es un extra que se cobra aparte: es el mínimo con el que entregamos. </p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Solo trabajáis con empresas de Cantabria?</summary>
-            <p style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base);margin-top:var(--sp-3)">
-              No. Estamos en Santa Cruz de Bezana y atendemos presencialmente a empresas de Santander y toda Cantabria, pero trabajamos con clientes de toda España y también fuera. TrowelApp, nuestro propio producto, está en producción en seis países.
-            </p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Solo trabajáis con empresas de Cantabria?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p> No. Estamos en Santa Cruz de Bezana y atendemos presencialmente a empresas de Santander y toda Cantabria, pero trabajamos con clientes de toda España y también fuera. TrowelApp, nuestro propio producto, está en producción en seis países. </p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Diseñáis webs para empresas de Torrelavega y del resto de Cantabria?</summary>
-            <p style="margin-top:var(--sp-4);color:var(--text-2);line-height:1.7">Sí. Estamos en Santa Cruz de Bezana, a menos de media hora de Santander, Torrelavega, el valle del Besaya, Camargo, Castro Urdiales y Laredo, así que las reuniones presenciales son viables en toda la región. Tenemos una página específica de <a href="/servicios/diseno-web-torrelavega" style="color:var(--accent);">diseño web en Torrelavega</a> con el detalle.</p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Diseñáis webs para empresas de Torrelavega y del resto de Cantabria?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Sí. Estamos en Santa Cruz de Bezana, a menos de media hora de Santander, Torrelavega, el valle del Besaya, Camargo, Castro Urdiales y Laredo, así que las reuniones presenciales son viables en toda la región. Tenemos una página específica de <a href="/servicios/diseno-web-torrelavega" style="color:var(--accent);">diseño web en Torrelavega</a> con el detalle.</p></div>
           </details>
-
-          <details class="faq-item" style="background:var(--bg-card);border:1px solid var(--border);border-radius: 0;padding:var(--sp-5) var(--sp-6)">
-            <summary style="font-size:var(--text-base);font-weight:var(--w-sb);color:var(--text-1);cursor:pointer">¿Qué pasa después del lanzamiento?</summary>
-            <p style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base);margin-top:var(--sp-3)">
-              La web es tuya, con su código y sus accesos. Te formamos para que puedas gestionarla y, si lo prefieres, tenemos <a href="/servicios/mantenimiento-web">planes de mantenimiento web</a> que cubren actualizaciones, copias de seguridad, monitorización y soporte. Sin permanencia obligatoria.
-            </p>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Qué pasa después del lanzamiento?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p> La web es tuya, con su código y sus accesos. Te formamos para que puedas gestionarla y, si lo prefieres, tenemos <a href="/servicios/mantenimiento-web">planes de mantenimiento web</a> que cubren actualizaciones, copias de seguridad, monitorización y soporte. Sin permanencia obligatoria. </p></div>
           </details>
-
+        </div>
+        <div class="faq-pie" data-reveal>
+          <div>
+            <p class="faq-pie__titulo">¿Te queda alguna duda?</p>
+            <p class="faq-pie__texto">Escríbenos o llámanos al 679 55 15 18 y lo hablamos.</p>
+          </div>
+          <a href="/contacto/" class="btn btn--primary">Escríbenos</a>
         </div>
       </div>
     </section>
