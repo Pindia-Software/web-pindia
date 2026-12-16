@@ -21,3 +21,6 @@ MANUAL_pindia.pdf
 *.original.md
 _site
 .DS_Store
+
+# Prototipos de diseño locales
+prototipos

@@ -5009,15 +5009,63 @@ main > section:first-child .section__label { color: var(--turquesa); }
   position: fixed;
   inset: 0;
   z-index: calc(var(--z-toast) + 25);
-  background: rgba(3 37 59 / 0.88);
-  -webkit-backdrop-filter: blur(18px);
-          backdrop-filter: blur(18px);
+  background: transparent;
   color: #fff;
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.35s var(--ease), visibility 0s linear 0.35s;
   overflow-y: auto;
 }
+/* Esmerilado fuerte del menú (16-dic-2026). La capa de cristal es un
+   ::before con un agujero redondo que sigue al ratón; en ese agujero va
+   .pn-lupa, que aumenta lo que hay detrás (filtro SVG #pn-lupa-filtro,
+   main.js initLupa). Sin ratón o con movimiento reducido no hay agujero. */
+.pn-menu::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background: rgba(3 37 59 / 0.5);
+  -webkit-backdrop-filter: blur(34px) saturate(190%) brightness(0.85);
+          backdrop-filter: blur(34px) saturate(190%) brightness(0.85);
+  -webkit-mask: radial-gradient(circle var(--lupa-r, 0px) at var(--lupa-x, 50%) var(--lupa-y, 50%), transparent 97%, #000 100%);
+          mask: radial-gradient(circle var(--lupa-r, 0px) at var(--lupa-x, 50%) var(--lupa-y, 50%), transparent 97%, #000 100%);
+}
+.pn-menu__inner { position: relative; z-index: 2; }
+.pn-lupa {
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: calc(var(--lupa-r, 0px) * 2);
+  height: calc(var(--lupa-r, 0px) * 2);
+  border-radius: 50%;
+  border: 1px solid rgba(255 255 255 / 0.55);
+  transform: translate(calc(var(--lupa-x, -999px) - var(--lupa-r, 0px)), calc(var(--lupa-y, -999px) - var(--lupa-r, 0px)));
+  -webkit-backdrop-filter: saturate(130%);
+          backdrop-filter: url(#pn-lupa-filtro) saturate(130%);
+  pointer-events: none;
+}
+.pn-filtros { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* Cabecera de cristal al bajar (main.js añade .is-cristal) */
+.pn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(10 12 18 / 0.32);
+  -webkit-backdrop-filter: blur(24px) saturate(190%);
+          backdrop-filter: blur(24px) saturate(190%);
+  border-bottom: 1px solid rgba(255 255 255 / 0.16);
+  opacity: 0;
+  transition: opacity 0.3s var(--ease), background-color 0.3s var(--ease);
+  pointer-events: none;
+}
+.pn.is-cristal::before { opacity: 1; }
+.pn.is-cristal.es-claro::before { background: rgba(255 255 255 / 0.55); border-bottom-color: rgba(3 37 59 / 0.08); }
+.pn.is-abierto::before { opacity: 0; }
+.pn__bar { position: relative; }
+
 .pn-menu.is-abierto {
   opacity: 1;
   visibility: visible;

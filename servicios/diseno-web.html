@@ -33,7 +33,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261216h">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261216l">
 
   <!-- Schema: Service + FAQPage + BreadcrumbList -->
   <script type="application/ld+json">
@@ -209,10 +209,16 @@
 
   <!-- Menú a pantalla completa -->
   <div class="pn-menu" id="pn-menu" role="dialog" aria-modal="true" aria-label="Menú">
+    <span class="pn-lupa" aria-hidden="true"></span>
+    <svg class="pn-filtros" aria-hidden="true" focusable="false">
+      <filter id="pn-lupa-filtro" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="pn-lupa-mapa" x="0" y="0" width="100%" height="100%" preserveAspectRatio="none" result="mapa"/>
+        <feDisplacementMap in="SourceGraphic" in2="mapa" scale="64" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </svg>
     <div class="pn-menu__inner">
       <div class="pn-menu__info">
         <p class="pn-menu__frase">Estamos en <em>Cantabria</em> y trabajamos con empresas de toda España.</p>
-        <p class="pn-menu__hora"><span data-pn-hora>00:00:00</span><small>Hora en Santander</small></p>
         <div class="pn-menu__contacto">
           <a href="tel:+34679551518">679 55 15 18</a>
           <a href="mailto:info@pindia.es">info@pindia.es</a>
@@ -220,12 +226,10 @@
       </div>
       <div class="pn-menu__principal">
         <nav class="pn-menu__enlaces" aria-label="Navegación principal">
-          <a href="/" style="--i:0">Inicio</a>
-          <a href="/servicios/" style="--i:1" aria-current="page">Servicios</a>
-          <a href="/proyectos/" style="--i:2">Proyectos</a>
-          <a href="/trowelapp/" style="--i:3">TrowelApp</a>
-          <a href="/blog/" style="--i:4">Blog</a>
-          <a href="/contacto/" style="--i:5">Contacto</a>
+          <a href="/servicios/" style="--i:0" aria-current="page">Servicios</a>
+          <a href="/proyectos/" style="--i:1">Proyectos</a>
+          <a href="/blog/" style="--i:2">Blog</a>
+          <a href="/contacto/" style="--i:3">Contacto</a>
         </nav>
         <nav class="pn-menu__legal" aria-label="Legal">
           <a href="/aviso-legal/">Aviso legal</a>
@@ -1085,7 +1089,7 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261216h" defer></script>
+  <script src="/js/main.min.js?v=20261216l" defer></script>
 
 </body>
 </html>

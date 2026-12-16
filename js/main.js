@@ -132,6 +132,42 @@
   window.addEventListener('resize', alScroll);
   revisar();
 
+  /* Cabecera de cristal en cuanto se baja un poco */
+  const cristal = () => barra.classList.toggle('is-cristal', window.scrollY > 40);
+  window.addEventListener('scroll', cristal, { passive: true });
+  cristal();
+
+  /* Lupa del menú: un agujero redondo en el esmerilado que sigue al ratón
+     y aumenta lo que hay detrás. El mapa de desplazamiento se dibuja una
+     vez en un canvas (rojo = x, verde = y, 128 = sin mover). */
+  const lupa = menu.querySelector('.pn-lupa');
+  const mapa = document.getElementById('pn-lupa-mapa');
+  const conLupa = lupa && matchMedia('(hover: hover) and (pointer: fine)').matches &&
+                  !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (conLupa && mapa) {
+    const n = 128, cv = document.createElement('canvas');
+    cv.width = cv.height = n;
+    const cx = cv.getContext('2d'), img = cx.createImageData(n, n);
+    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
+      const dx = (x - n / 2) / (n / 2), dy = (y - n / 2) / (n / 2);
+      const d = Math.min(1, Math.hypot(dx, dy));
+      const k = d < 1 ? Math.pow(1 - d * d, 1.5) : 0; /* aumento suave, más en el centro */
+      const i = (y * n + x) * 4;
+      img.data[i] = 128 - dx * 127 * k;
+      img.data[i + 1] = 128 - dy * 127 * k;
+      img.data[i + 2] = 128;
+      img.data[i + 3] = 255;
+    }
+    cx.putImageData(img, 0, 0);
+    mapa.setAttribute('href', cv.toDataURL());
+    menu.addEventListener('pointermove', (e) => {
+      menu.style.setProperty('--lupa-x', e.clientX + 'px');
+      menu.style.setProperty('--lupa-y', e.clientY + 'px');
+      menu.style.setProperty('--lupa-r', '110px');
+    });
+    menu.addEventListener('pointerleave', () => menu.style.setProperty('--lupa-r', '0px'));
+  }
+
   function abrir() {
     barra.classList.add('is-abierto');
     menu.classList.add('is-abierto');
