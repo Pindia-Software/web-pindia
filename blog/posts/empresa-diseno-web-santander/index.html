@@ -36,7 +36,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261216p">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261216q">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -119,19 +119,6 @@
               Volver al blog
             </a>
 
-            <script>
-              (function() {
-                const params = new URLSearchParams(window.location.search);
-                const page = params.get('page');
-                const backLink = document.getElementById('post-back-link');
-                if (backLink && page) {
-                  const pageNum = parseInt(page, 10);
-                  if (pageNum > 1) {
-                    backLink.href = '/blog/page/' + pageNum + '/';
-                  }
-                }
-              })();
-            </script>
 
             <div class="post__meta">
               <span class="post__tag">Diseño &amp; Desarrollo Web</span><span class="post__tag">Negocio &amp; Estrategia Digital</span>
@@ -732,7 +719,7 @@
     </div>
   </div>
 
-  <script src="/js/main.min.js?v=20261216p" defer></script>
+  <script src="/js/main.min.js?v=20261216q" defer></script>
 
 </body>
 </html>

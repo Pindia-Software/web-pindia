@@ -1308,3 +1308,11 @@ document.querySelectorAll('.yt-facade').forEach(wrapper => {
   }, { passive: true });
   sec.addEventListener('pointerleave', () => { px = py = null; });
 })();
+
+/* Posts: «Volver al blog» vuelve a la página del listado de la que se vino
+   (?page=N). Antes era un script en línea que la CSP bloqueaba. */
+(() => {
+  const back = document.getElementById('post-back-link');
+  const n = parseInt(new URLSearchParams(location.search).get('page'), 10);
+  if (back && n > 1) back.href = '/blog/page/' + n + '/';
+})();
