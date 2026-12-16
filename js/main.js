@@ -1135,3 +1135,136 @@ document.querySelectorAll('.yt-facade').forEach(wrapper => {
     acabar();
   })();
 })();
+
+/* ── «¿Qué necesitas?»: humo de colores que sigue al ratón ──
+   Mismo coral y turquesa que la explosión del vídeo del hero, dibujado en un
+   canvas detrás de las tarjetas (el grano de papel de .necesidades::after
+   queda encima y le da textura de pigmento). Dos capas: nubes difusas que se
+   abren y suben, y motas de polvo que salen disparadas. Solo con ratón y sin
+   movimiento reducido; el bucle se para cuando no queda nada que pintar. */
+(function initHumoNecesidades() {
+  const sec = document.querySelector('.necesidades');
+  if (!sec) return;
+  if (!window.matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)').matches) return;
+
+  const canvas = document.createElement('canvas');
+  canvas.className = 'necesidades__humo';
+  canvas.setAttribute('aria-hidden', 'true');
+  sec.prepend(canvas);
+  const ctx = canvas.getContext('2d');
+
+  const COLORES = ['#E5563F', '#FC6F57', '#36D4CD', '#6EE4D4', '#E5563F', '#36D4CD', '#F2A65A'];
+  const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  // Nube muy difusa por color (caída casi gaussiana), pintada una vez
+  const nubes = COLORES.map(c => {
+    const [r, g, b] = rgb(c);
+    const s = document.createElement('canvas');
+    s.width = s.height = 128;
+    const x = s.getContext('2d');
+    const gr = x.createRadialGradient(64, 64, 0, 64, 64, 64);
+    [[0, 0.85], [0.25, 0.6], [0.5, 0.28], [0.75, 0.08], [1, 0]].forEach(([o, a]) =>
+      gr.addColorStop(o, `rgba(${r},${g},${b},${a})`));
+    x.fillStyle = gr;
+    x.fillRect(0, 0, 128, 128);
+    return s;
+  });
+
+  const MAX_NUBES = 360, MAX_MOTAS = 500;
+  const humo = [], motas = [];
+  let ancho = 0, alto = 0, dpr = 1, corriendo = false, ultimo = 0, reloj = 0;
+  let px = null, py = null;
+
+  function medir() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    ancho = sec.clientWidth;
+    alto = sec.clientHeight;
+    canvas.width = Math.round(ancho * dpr);
+    canvas.height = Math.round(alto * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  new ResizeObserver(medir).observe(sec);
+  medir();
+
+  const azar = (a, b) => a + Math.random() * (b - a);
+
+  function soltar(x, y, vx, vy) {
+    const ang = Math.random() * Math.PI * 2, fuerza = azar(30, 110);
+    if (humo.length >= MAX_NUBES) humo.shift();
+    humo.push({
+      x: x + azar(-14, 14), y: y + azar(-14, 14),
+      vx: vx * 0.1 + Math.cos(ang) * fuerza,
+      vy: vy * 0.1 + Math.sin(ang) * fuerza - 20,
+      r0: azar(8, 18), r1: azar(55, 150),
+      vida: azar(1.8, 3.4), edad: 0,
+      alfa: azar(0.35, 0.65),
+      img: nubes[(Math.random() * nubes.length) | 0],
+      fase: Math.random() * 100,
+    });
+    for (let i = 0; i < 3; i++) {
+      if (motas.length >= MAX_MOTAS) motas.shift();
+      const a2 = Math.random() * Math.PI * 2, f2 = azar(80, 260);
+      motas.push({
+        x, y,
+        vx: vx * 0.15 + Math.cos(a2) * f2,
+        vy: vy * 0.15 + Math.sin(a2) * f2,
+        r: azar(0.6, 2.2),
+        vida: azar(0.7, 1.6), edad: 0,
+        color: COLORES[(Math.random() * COLORES.length) | 0],
+      });
+    }
+  }
+
+  function cuadro(t) {
+    const dt = Math.min(0.05, (t - ultimo) / 1000 || 0.016);
+    ultimo = t;
+    reloj += dt;
+    ctx.clearRect(0, 0, ancho, alto);
+
+    for (let i = humo.length - 1; i >= 0; i--) {
+      const p = humo[i];
+      p.edad += dt;
+      if (p.edad >= p.vida) { humo.splice(i, 1); continue; }
+      const k = p.edad / p.vida;
+      // Remolino suave: el humo se curva en lugar de ir en línea recta
+      p.vx += Math.sin(p.y * 0.012 + reloj * 1.3 + p.fase) * 38 * dt;
+      p.vy += Math.cos(p.x * 0.012 + reloj * 1.1 + p.fase) * 30 * dt - 14 * dt;
+      p.vx *= 0.955; p.vy *= 0.955;
+      p.x += p.vx * dt; p.y += p.vy * dt;
+      const r = p.r0 + (p.r1 - p.r0) * (1 - Math.pow(1 - k, 2.4));
+      ctx.globalAlpha = p.alfa * Math.min(1, k * 8) * Math.pow(1 - k, 1.4);
+      ctx.drawImage(p.img, p.x - r, p.y - r * 0.9, r * 2, r * 1.8);
+    }
+
+    for (let i = motas.length - 1; i >= 0; i--) {
+      const m = motas[i];
+      m.edad += dt;
+      if (m.edad >= m.vida) { motas.splice(i, 1); continue; }
+      m.vx *= 0.93; m.vy = m.vy * 0.93 + 22 * dt;
+      m.x += m.vx * dt; m.y += m.vy * dt;
+      ctx.globalAlpha = 0.85 * (1 - m.edad / m.vida);
+      ctx.fillStyle = m.color;
+      ctx.fillRect(m.x, m.y, m.r, m.r);
+    }
+
+    ctx.globalAlpha = 1;
+    if (humo.length || motas.length) requestAnimationFrame(cuadro);
+    else corriendo = false;
+  }
+
+  sec.addEventListener('pointermove', (e) => {
+    const rect = sec.getBoundingClientRect();
+    const x = e.clientX - rect.left, y = e.clientY - rect.top;
+    if (px === null) { px = x; py = y; }
+    const dx = x - px, dy = y - py;
+    // Una bocanada cada ~7 px recorridos, repartidas por el trazo
+    const n = Math.min(8, Math.floor(Math.hypot(dx, dy) / 7));
+    for (let i = 1; i <= n; i++) soltar(px + dx * i / n, py + dy * i / n, dx * 50, dy * 50);
+    if (n) { px = x; py = y; }
+    if (!corriendo && humo.length) {
+      corriendo = true;
+      ultimo = performance.now();
+      requestAnimationFrame(cuadro);
+    }
+  }, { passive: true });
+  sec.addEventListener('pointerleave', () => { px = py = null; });
+})();
