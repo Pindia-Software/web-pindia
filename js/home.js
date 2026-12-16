@@ -112,12 +112,12 @@
   }
 
   /* Cifras: cada dígito es una rueda que gira hasta su número al entrar
-     en pantalla, como el contador del ejemplo. El texto real queda en
-     aria-label; las ruedas son decorativas. */
+     en pantalla, como el contador del ejemplo. El texto real queda en un
+     span solo para lectores de pantalla; las ruedas son decorativas. */
   const cifras = [...document.querySelectorAll('.ar-cifras dd, .ar-google__nota')];
   if (cifras.length && !reducido && 'IntersectionObserver' in window) {
     cifras.forEach(dd => {
-      dd.setAttribute('aria-label', dd.textContent.replace(/\s+/g, ' ').trim());
+      const texto = dd.textContent.replace(/\s+/g, ' ').trim();
       let n = 0;
       const nodos = [];
       const w = document.createTreeWalker(dd, NodeFilter.SHOW_TEXT);
@@ -141,6 +141,13 @@
         });
         t.replaceWith(frag);
       });
+      const visual = document.createElement('span');
+      visual.setAttribute('aria-hidden', 'true');
+      visual.append(...dd.childNodes);
+      const leido = document.createElement('span');
+      leido.className = 'sr-only';
+      leido.textContent = texto;
+      dd.append(visual, leido);
       dd.classList.add('ar-contador');
     });
     const ioCifras = new IntersectionObserver((entradas) => {

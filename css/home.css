@@ -28,6 +28,7 @@
   --coral: #E5563F;
   --coral-h: #FC6F57;
   --coral-d: #C14933;
+  --coral-btn: #CF432B; /* fondo coral con texto blanco: 4,7:1 */
   --beige: #EAE7E0;
   --roto: #F4F1EB;
   --gris: #F2F2F0;
@@ -134,7 +135,7 @@ ul { padding: 0; list-style: none; }
   transition: background-color .2s, color .2s, border-color .2s;
 }
 .ar-btn--sm { min-height: 40px; padding: .55rem 1.1rem; font-size: .88rem; }
-.ar-btn--coral { background: var(--coral); color: #fff; }
+.ar-btn--coral { background: var(--coral-btn); color: #fff; }
 .ar-btn--coral:hover { background: var(--coral-d); }
 .ar-btn--linea { border: 1px solid rgba(255 255 255 / .55); color: #fff; }
 .ar-btn--linea:hover { background: #fff; color: #000; }
@@ -445,7 +446,7 @@ ul { padding: 0; list-style: none; }
 .bx__pie { position: relative; margin: clamp(1rem, 1.5vw, 1.4rem); padding: clamp(1.25rem, 2vw, 1.8rem); background: #f1f1f0; border-radius: var(--r-sm); }
 
 /* Coral en «Nos vemos donde mejor te venga»: iconos y titular en blanco */
-.bx--coral-b { background: var(--coral); color: #fff; }
+.bx--coral-b { background: var(--coral-btn); color: #fff; }
 .bx--coral-b .bx__pildora { border-color: rgba(255 255 255 / .55); background: transparent; color: #fff; }
 .bx--coral-b .bx__iconos { color: #fff; }
 /* «Presupuesto cerrado» en gris claro con el logo de El Camino de Gaudí */

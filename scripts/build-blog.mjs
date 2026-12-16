@@ -44,7 +44,7 @@ const BLOG_OUT  = join(ROOT, 'blog');
 const PARTIALS  = join(ROOT, 'src', 'partials');
 const SITE_URL  = 'https://pindia.es';
 const PER_PAGE  = 6;
-const ASSET_VER = 'v=20261216l';
+const ASSET_VER = 'v=20261216p';
 
 // Autora de referencia del blog. Su perfil se enlaza desde el schema (Person.sameAs)
 // y desde la caja de autor al final de cada post: es señal de E-E-A-T, que Google
@@ -424,7 +424,7 @@ ${commonHead({
         <div class="container">
           <div class="post__header-inner">
 
-            <a href="/blog/" id="post-back-link" class="post__back" aria-label="Volver al listado del blog">
+            <a href="/blog/" id="post-back-link" class="post__back" aria-label="Volver al blog">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
               Volver al blog
             </a>
@@ -529,7 +529,7 @@ function renderBlogCard({ slug, data, content = '', hrefSuffix = '', headingLeve
               </${H}>
               <p class="blog-card__excerpt">${escapeHTML(d)}</p>
               ${tags.length ? `<div class="blog-card__tags">${tags.map(x => `<span class="post__tag">${escapeHTML(x)}</span>`).join('')}</div>` : ''}
-              <a href="${purl}" class="blog-card__more" aria-label="Leer ${escapeHTML(t)}">
+              <a href="${purl}" class="blog-card__more" aria-label="Leer artículo: ${escapeHTML(t)}">
                 Leer artículo
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>

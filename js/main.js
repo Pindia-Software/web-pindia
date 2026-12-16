@@ -102,8 +102,12 @@
     return (0.2126 * m[0] + 0.7152 * m[1] + 0.0722 * m[2]) / 255;
   }
   function fondoClaro() {
+    /* La altura sale del diseño y no de la posición en pantalla: en móvil
+       la barra se esconde hacia arriba al bajar y entonces el logo queda
+       fuera de la pantalla, pero hay que saber qué fondo tendrá al volver. */
     const r = logo.getBoundingClientRect();
-    const capas = document.elementsFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+    const y = logo.offsetTop + logo.offsetHeight / 2;
+    const capas = document.elementsFromPoint(r.left + r.width / 2, y);
     for (const capa of capas) {
       if (barra.contains(capa) || menu.contains(capa) || capa === toggle) continue;
       const forzado = capa.closest('[data-nav]');
