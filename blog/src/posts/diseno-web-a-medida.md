@@ -125,11 +125,11 @@ Y un aviso: compara el **coste a tres años**, no el precio inicial. Una plantil
 
 ## Cuánto se tarda
 
-Entre 4 y 10 semanas para una web a medida típica:
+De 4 a 8 semanas para una web corporativa a medida típica. Más si lleva tienda online, integraciones o varios idiomas:
 
 1. **Descubrimiento** (1 semana): qué necesita tu negocio.
 2. **Arquitectura y diseño** (1 a 2 semanas): estructura y aspecto, aprobados por ti antes de programar.
-3. **Desarrollo** (2 a 5 semanas).
+3. **Desarrollo** (2 a 4 semanas).
 4. **Contenidos** (en paralelo): **el cuello de botella real**.
 5. **Pruebas y lanzamiento** (1 semana): rendimiento, accesibilidad, SEO, dispositivos.
 
@@ -187,7 +187,7 @@ La plantilla es un diseño ya hecho que se personaliza: sale rápido y barato, p
 
 ### ¿Cuánto se tarda en hacer una web a medida?
 
-Entre 4 y 10 semanas según el alcance. El retraso más habitual no es técnico: son los contenidos (textos y fotos) del cliente.
+De 4 a 8 semanas para una web corporativa; más si hay tienda, integraciones o varios idiomas. El retraso más habitual no es técnico: son los contenidos (textos y fotos) del cliente.
 
 ### ¿Una web a medida posiciona mejor en Google?
 
@@ -246,7 +246,7 @@ Sí. Reduce el tiempo de las partes mecánicas del desarrollo, y eso baja precio
       "name": "¿Cuánto se tarda en hacer una web a medida?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Entre 4 y 10 semanas según el alcance. El retraso más habitual no es técnico: son los contenidos (textos y fotos) del cliente."
+        "text": "De 4 a 8 semanas para una web corporativa; más si hay tienda, integraciones o varios idiomas. El retraso más habitual no es técnico: son los contenidos (textos y fotos) del cliente."
       }
     },
     {

@@ -136,7 +136,7 @@ El estudio piensa en marca y experiencia y suele entregar el diseño más cuidad
 
 ### ¿Cuánto se tarda en hacer una web de empresa?
 
-Entre 4 y 10 semanas una web corporativa a medida. El retraso casi nunca es técnico: son los contenidos y las fotos.
+De 4 a 8 semanas una web corporativa a medida. El retraso casi nunca es técnico: son los contenidos y las fotos.
 
 ### ¿Puedo cambiar de empresa después si no me convence?
 
@@ -201,7 +201,7 @@ Si quieres una opinión sobre lo que te han presupuestado, aunque no sea nuestro
       "name": "¿Cuánto se tarda en hacer una web de empresa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Entre 4 y 10 semanas una web corporativa a medida. El retraso casi nunca es técnico: son los contenidos y las fotos."
+        "text": "De 4 a 8 semanas una web corporativa a medida. El retraso casi nunca es técnico: son los contenidos y las fotos."
       }
     },
     {

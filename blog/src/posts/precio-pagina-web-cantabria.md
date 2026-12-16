@@ -162,7 +162,7 @@ Sí en la parte mecánica, que es real y se nota en el precio final. No en la ar
 
 ### ¿Cuánto se tarda en hacer una página web?
 
-Entre 4 y 10 semanas para una web corporativa a medida. El cuello de botella casi nunca es técnico: son los contenidos. Si empiezas a preparar textos y fotos el primer día, el plazo se cumple.
+De 4 a 8 semanas para una web corporativa a medida. El cuello de botella casi nunca es técnico: son los contenidos. Si empiezas a preparar textos y fotos el primer día, el plazo se cumple.
 
 ### ¿Sale más barata una agencia fuera de Madrid o Barcelona?
 
@@ -235,7 +235,7 @@ Si estás valorando hacer o rehacer la web de tu empresa y quieres un presupuest
       "name": "¿Cuánto se tarda en hacer una página web?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Entre 4 y 10 semanas para una web corporativa a medida. El cuello de botella casi nunca es técnico: son los contenidos. Si empiezas a preparar textos y fotos el primer día, el plazo se cumple."
+        "text": "De 4 a 8 semanas para una web corporativa a medida. El cuello de botella casi nunca es técnico: son los contenidos. Si empiezas a preparar textos y fotos el primer día, el plazo se cumple."
       }
     },
     {
