@@ -22,11 +22,11 @@
   <meta name="twitter:image"       content="https://pindia.es/assets/img/og-home.webp">
 
   <!-- @include head-assets -->
-  <script src="/js/intro-gate.js?v=20261216e"></script>
+  <script src="/js/intro-gate.js?v=20261216g"></script>
 
-  <!-- Preload de la foto del hero (LCP) -->
-  <link rel="preload" as="image" href="/assets/img/hero/hero-pindia-movil.webp" media="(max-width: 767px)" fetchpriority="high">
-  <link rel="preload" as="image" imagesrcset="/assets/img/hero/hero-pindia-1400.webp 1400w, /assets/img/hero/hero-pindia-2400.webp 2400w" imagesizes="100vw" media="(min-width: 768px)" fetchpriority="high">
+  <!-- Preload de la imagen del hero (LCP): fotograma final en móvil, primer fotograma del vídeo en escritorio -->
+  <link rel="preload" as="image" href="/assets/img/hero/hero-video-final-movil.webp" media="(max-width: 767px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/assets/img/hero/hero-video-inicio.webp" media="(min-width: 768px)" fetchpriority="high">
 
   <!-- Schema: WebSite -->
   <script type="application/ld+json">
@@ -146,7 +146,7 @@
   <!-- ============================================================
        NAVEGACIÓN
   ============================================================ -->
-  <!-- @include navbar -->
+  <!-- @include navbar active="inicio" -->
 
   <!-- ============================================================
        MAIN
@@ -154,15 +154,20 @@
   <main id="main">
 
     <!-- ── HERO ─────────────────────────────────────────────── -->
-    <section class="hero hero--foto" id="hero" data-nav="claro" aria-label="Bienvenida">
+    <section class="hero hero--foto hero--video" id="hero" data-nav="oscuro" aria-label="Bienvenida">
       <div class="hero__sticky">
 
+        <!-- Escritorio: vídeo que avanza con el scroll (js/main.js, initHeroVideo
+             le pone el src solo en escritorio). Móvil y movimiento reducido:
+             la imagen fija del último fotograma. -->
         <div class="hero__bg" aria-hidden="true">
+          <video class="hero__foto hero__video" data-src="/assets/videos/hero-pindia.mp4"
+                 poster="/assets/img/hero/hero-video-inicio.webp" muted playsinline preload="none"
+                 width="1920" height="1080"></video>
           <picture>
-            <source media="(max-width: 767px)" srcset="/assets/img/hero/hero-pindia-movil.webp" width="849" height="1200">
-            <img class="hero__foto" src="/assets/img/hero/hero-pindia-2400.webp"
-                 srcset="/assets/img/hero/hero-pindia-1400.webp 1400w, /assets/img/hero/hero-pindia-2400.webp 2400w"
-                 sizes="100vw" width="2400" height="1120" alt="" fetchpriority="high">
+            <source media="(max-width: 767px)" srcset="/assets/img/hero/hero-video-final-movil.webp" width="1000" height="562">
+            <img class="hero__foto hero__final" src="/assets/img/hero/hero-video-final.webp"
+                 width="1920" height="1080" alt="" fetchpriority="high">
           </picture>
         </div>
         <div class="hero__grid" aria-hidden="true"></div>
@@ -170,9 +175,9 @@
         <div class="container">
           <div class="hero__inner">
             <div class="hero__content">
-              <div class="hero__eyebrow" aria-label="Diseño web a medida en Santander y Cantabria">
-                Diseño web a medida · Cantabria
-              </div>
+              <p class="hero__eyebrow">
+                Agencia de diseño web y desarrollo a medida en Cantabria
+              </p>
 
               <h1 class="hero__h1">
                 <span class="hero__h1-line is-active">Diseñamos <em>webs a medida</em>.</span>

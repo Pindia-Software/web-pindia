@@ -36,7 +36,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261216e">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261216g">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -48,45 +48,46 @@
 
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
 
-  <header class="nav" role="banner">
-    <div class="container">
-      <div class="nav__inner">
-
-        <a href="/" class="nav__logo" aria-label="Pindia Software, inicio">
-          <img class="nav__logo-claro" src="/assets/icons/logo-nav.svg" alt="Pindia Software" width="140" height="56" loading="eager">
-          <img class="nav__logo-oscuro" src="/assets/icons/logo-nav-oscuro.svg" alt="" width="140" height="56" loading="lazy" aria-hidden="true">
-        </a>
-
-        <nav class="nav__links" aria-label="Navegación principal">
-          <a href="/servicios/" class="nav__link">Servicios</a>
-          <a href="/proyectos/" class="nav__link">Proyectos</a>
-          <a href="/blog/" class="nav__link" aria-current="page">Blog</a>
-        </nav>
-
-        <div class="nav__actions">
-          <a href="/contacto/" class="btn btn--primary">Hablemos</a>
-          <button
-            class="nav__toggle"
-            aria-expanded="false"
-            aria-controls="nav-drawer"
-            aria-label="Abrir menú">
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-
-      </div>
+  <header class="pn" data-pn role="banner">
+    <div class="pn__bar">
+      <a class="pn__logo" href="/" aria-label="Pindia Software, inicio">
+        <img class="pn__logo-claro" src="/assets/icons/logo-nav.svg" alt="" width="140" height="56" loading="eager">
+        <img class="pn__logo-oscuro" src="/assets/icons/logo-nav-oscuro.svg" alt="" width="140" height="56" loading="eager">
+      </a>
     </div>
   </header>
+  <button class="pn__toggle" type="button" aria-expanded="false" aria-controls="pn-menu" aria-label="Abrir menú">
+    <span></span><span></span>
+  </button>
 
-  <!-- Mobile drawer -->
-  <nav id="nav-drawer" class="nav__drawer" aria-label="Menú móvil">
-    <a href="/servicios/" class="nav__link">Servicios</a>
-    <a href="/proyectos/" class="nav__link">Proyectos</a>
-    <a href="/blog/" class="nav__link" aria-current="page">Blog</a>
-    <a href="/contacto/" class="btn btn--primary btn--lg" style="width:100%;margin-top:auto;">Hablemos de tu proyecto</a>
-  </nav>
+  <!-- Menú a pantalla completa -->
+  <div class="pn-menu" id="pn-menu" role="dialog" aria-modal="true" aria-label="Menú">
+    <div class="pn-menu__inner">
+      <div class="pn-menu__info">
+        <p class="pn-menu__frase">Estamos en <em>Cantabria</em> y trabajamos con empresas de toda España.</p>
+        <p class="pn-menu__hora"><span data-pn-hora>00:00:00</span><small>Hora en Santander</small></p>
+        <div class="pn-menu__contacto">
+          <a href="tel:+34679551518">679 55 15 18</a>
+          <a href="mailto:info@pindia.es">info@pindia.es</a>
+        </div>
+      </div>
+      <div class="pn-menu__principal">
+        <nav class="pn-menu__enlaces" aria-label="Navegación principal">
+          <a href="/" style="--i:0">Inicio</a>
+          <a href="/servicios/" style="--i:1">Servicios</a>
+          <a href="/proyectos/" style="--i:2">Proyectos</a>
+          <a href="/trowelapp/" style="--i:3">TrowelApp</a>
+          <a href="/blog/" style="--i:4" aria-current="page">Blog</a>
+          <a href="/contacto/" style="--i:5">Contacto</a>
+        </nav>
+        <nav class="pn-menu__legal" aria-label="Legal">
+          <a href="/aviso-legal/">Aviso legal</a>
+          <a href="/politica-privacidad/">Privacidad</a>
+          <a href="/politica-cookies/">Cookies</a>
+        </nav>
+      </div>
+    </div>
+  </div>
 
   <main id="main">
 
@@ -726,7 +727,7 @@
     </div>
   </div>
 
-  <script src="/js/main.min.js?v=20261216e" defer></script>
+  <script src="/js/main.min.js?v=20261216g" defer></script>
 
 </body>
 </html>

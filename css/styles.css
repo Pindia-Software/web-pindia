@@ -285,26 +285,22 @@ ul, ol { list-style: none; }
   padding-top: env(safe-area-inset-top, 0px);
   display: flex;
   align-items: center;
-  /* Cristal esmerilado: deja ver el contenido desenfocado por debajo.
-     Tinte petróleo translúcido sobre fondos oscuros; tinte claro y texto
-     navy cuando pasa por encima de una sección clara (.is-claro, main.js). */
-  background: rgba(7 50 60 / 0.18);
+  /* Cristal esmerilado claro con texto navy, igual en toda la página.
+     Antes cambiaba de tono según la sección que pasaba por debajo y
+     se notaba demasiado al hacer scroll (feedback de Borja, 16-dic-2026).
+     La clase .is-claro la pone main.js siempre: lleva el texto navy,
+     el logo oscuro y el subrayado turquesa. */
+  background: rgba(244 241 235 / 0.72);
   -webkit-backdrop-filter: blur(18px) saturate(160%);
           backdrop-filter: blur(18px) saturate(160%);
-  border-bottom: 1px solid rgba(255 255 255 / 0.06);
-  transition: background-color var(--dur-base), border-color var(--dur-base);
+  border-bottom: 1px solid rgba(3 37 59 / 0.08);
+  transition: background-color var(--dur-base);
 }
 
 .nav.is-scrolled {
-  background: rgba(7 50 60 / 0.42);
-  border-bottom-color: rgba(255 255 255 / 0.10);
+  background: rgba(244 241 235 / 0.86);
 }
 
-.nav.is-claro {
-  background: rgba(244 241 235 / 0.66);
-  border-bottom-color: rgba(3 37 59 / 0.08);
-}
-.nav.is-claro:not(.is-scrolled) { background: rgba(255 255 255 / 0.18); }
 .nav.is-claro .nav__link { color: var(--navy-900); }
 .nav.is-claro .nav__toggle span { background: var(--navy-900); }
 .nav__logo-oscuro { display: none; }
@@ -549,14 +545,6 @@ ul, ol { list-style: none; }
   color: var(--accent);
   margin-bottom: var(--sp-6);
   background: rgba(229 86 63 / 0.08);
-}
-.hero__eyebrow::before {
-  content: '';
-  width: 6px;
-  height: 6px;
-  background: var(--accent);
-  border-radius: 50%;
-  animation: pulse 2s infinite;
 }
 
 @keyframes pulse {
@@ -3409,7 +3397,6 @@ ul, ol { list-style: none; }
   .hero__robot { animation: none; }
   .hero__glow  { animation: none; }
   .hero__scroll{ animation: none; }
-  .hero__eyebrow::before { animation: none; }
 }
 
 /* ============================================
@@ -4834,7 +4821,6 @@ ul, ol { list-style: none; }
   border-color: rgba(3 37 59 / 0.35);
   background: rgba(255 255 255 / 0.45);
 }
-.hero--foto .hero__eyebrow::before { background: var(--accent); }
 .hero--foto .hero__sub,
 .hero--foto .hero__valoracion,
 .hero--foto .hero__valoracion span,
@@ -4913,4 +4899,242 @@ main > section:first-child .section__label { color: var(--turquesa); }
 }
 .hero--foto .hero__inner { opacity: calc(1 - var(--hero-p, 0) * 1.4); }
 .hero--foto.is-tapado { visibility: hidden; }
+
+/* ── Hero con vídeo (16-dic-2026) ──
+   Escritorio: vídeo que avanza con el scroll (js/main.js, initHeroVideo).
+   Móvil y movimiento reducido: imagen fija con el último fotograma.
+   Fondo con el azul de los bordes del vídeo y texto en blanco: el navy
+   sobre este azul se queda en 2,5:1 y no se lee. */
+.hero--video { --hero-turquesa: #17508E; }
+.hero--video .hero__foto { object-position: 50% 50%; }
+.hero--video .hero__video { display: none; }
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  .hero--video .hero__video { display: block; }
+  .hero--video .hero__final { display: none; }
+}
+.hero--video .hero__h1,
+.hero--video .hero__sub,
+.hero--video .hero__valoracion,
+.hero--video .hero__valoracion span,
+.hero--video .hero__valoracion strong,
+.hero--video .cta-note { color: #fff; }
+.hero--video .hero__h1--animated .hero__h1-line::after { background: #fff; }
+.hero--video .hero__eyebrow {
+  color: #fff;
+  border-color: rgba(255 255 255 / 0.45);
+  background: rgba(255 255 255 / 0.12);
+}
+.hero--video .btn--secondary { color: #fff; border-color: #fff; }
+.hero--video .btn--secondary:hover { background: #fff; color: var(--navy-900); }
+@media (max-width: 767px) {
+  .hero--video .hero__bg { height: auto; aspect-ratio: 16 / 9; }
+  .hero--video .hero__foto { object-position: 62% 50%; }
+}
+
+/* ══ Menú (16-dic-2026) ══════════════════════════════════════════
+   Inspirado en el patrón de arpeggio.framer.website. Sin barra de fondo:
+   el logo cambia entre su versión clara y oscura según el fondo que pasa
+   por debajo (js/main.js, initMenu). La hamburguesa va siempre en coral y
+   abre un menú navy a pantalla completa. Sustituye al menú de cristal. */
+
+/* ── Barra ─────────────────────────────────────────── */
+/* Logo original en sus dos versiones (texto blanco y texto navy, icono
+   coral en ambas). menu.js mira el fondo que hay debajo y muestra la que
+   contrasta, con un fundido. La hamburguesa va aparte, siempre coral. */
+.pn {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: calc(var(--z-toast) + 30);
+  pointer-events: none;
+}
+.pn__bar {
+  display: flex;
+  align-items: center;
+  height: var(--nav-h);
+  padding: 0 clamp(16px, 3vw, 40px);
+}
+.pn__logo { position: relative; display: block; pointer-events: auto; }
+.pn__logo img {
+  display: block;
+  height: 76px;
+  width: auto;
+  transition: opacity 0.3s var(--ease);
+}
+.pn__logo .pn__logo-oscuro { position: absolute; inset: 0; opacity: 0; }
+.pn.es-claro .pn__logo-claro { opacity: 0; }
+.pn.es-claro .pn__logo-oscuro { opacity: 1; }
+/* Con el menú abierto el fondo es navy: logo de texto blanco */
+.pn.is-abierto .pn__logo-claro { opacity: 1; }
+.pn.is-abierto .pn__logo-oscuro { opacity: 0; }
+
+.pn__toggle {
+  position: fixed;
+  top: calc((var(--nav-h) - 80px) / 2);
+  right: clamp(8px, 2.5vw, 32px);
+  z-index: calc(var(--z-toast) + 31);
+  width: 80px;
+  height: 80px;
+  border: 0;
+  background: none;
+  color: var(--orange);
+  cursor: pointer;
+}
+.pn__toggle span {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  height: 5px;
+  border-radius: var(--r-full);
+  background: currentColor;
+  transition: transform 0.45s var(--ease);
+}
+.pn__toggle span:nth-child(1) { top: 30px; }
+.pn__toggle span:nth-child(2) { top: 45px; }
+.pn__toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+.pn__toggle[aria-expanded="true"] span:nth-child(2) { transform: translateY(-7.5px) rotate(-45deg); }
+
+/* ── Menú a pantalla completa ──────────────────────── */
+.pn-menu {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--z-toast) + 25);
+  background: rgba(3 37 59 / 0.88);
+  -webkit-backdrop-filter: blur(18px);
+          backdrop-filter: blur(18px);
+  color: #fff;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.35s var(--ease), visibility 0s linear 0.35s;
+  overflow-y: auto;
+}
+.pn-menu.is-abierto {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.35s var(--ease);
+}
+
+.pn-menu__inner {
+  min-height: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto 1fr;
+  column-gap: var(--sp-10);
+  row-gap: var(--sp-8);
+  padding: calc(var(--nav-h) + var(--sp-4)) clamp(16px, 3vw, 40px) var(--sp-10);
+}
+
+.pn-menu__info { grid-column: 1; grid-row: 1; max-width: 32rem; }
+.pn-menu__frase {
+  font-size: clamp(1.75rem, 3.2vw, 3rem);
+  font-weight: var(--w-xb);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 0 0 var(--sp-8);
+}
+.pn-menu__frase em { font-style: normal; color: var(--orange); }
+
+.pn-menu__hora {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  margin: 0 0 var(--sp-8);
+}
+.pn-menu__hora span {
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  font-weight: var(--w-med);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+.pn-menu__hora small {
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.pn-menu__contacto { display: flex; flex-direction: column; gap: var(--sp-2); }
+.pn-menu__contacto a { color: #fff; text-decoration: none; font-size: var(--text-lg); }
+.pn-menu__contacto a:hover,
+.pn-menu__contacto a:focus-visible { color: var(--orange); }
+
+.pn-menu__principal {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.pn-menu__enlaces a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  font-size: clamp(2.75rem, 6.5vw, 6rem);
+  font-weight: var(--w-xb);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  padding: 0.04em 0;
+  opacity: 0;
+  transform: translateY(45%);
+  transition:
+    color 0.2s,
+    opacity 0.5s var(--ease),
+    transform 0.7s var(--ease);
+}
+.pn-menu.is-abierto .pn-menu__enlaces a {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0s, calc(var(--i) * 55ms + 80ms), calc(var(--i) * 55ms + 80ms);
+}
+.pn-menu__enlaces a:hover,
+.pn-menu__enlaces a:focus-visible,
+.pn-menu__enlaces a[aria-current="page"] { color: var(--orange); }
+
+.pn-menu__enlaces {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.pn-menu__legal {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--sp-1);
+  margin-top: var(--sp-8);
+}
+.pn-menu__legal a { color: rgba(255 255 255 / 0.8); text-decoration: none; font-size: var(--text-base); }
+.pn-menu__legal a:hover,
+.pn-menu__legal a:focus-visible { color: #fff; text-decoration: underline; }
+
+/* La página no se mueve debajo con el menú abierto */
+html.pn-bloqueado { overflow: hidden; }
+
+/* ── Móvil ─────────────────────────────────────────── */
+@media (max-width: 767px) {
+  .pn__logo img { height: 56px; }
+  .pn__toggle { width: 68px; height: 68px; top: calc((var(--nav-h) - 68px) / 2); }
+  .pn__toggle span { left: 10px; right: 10px; height: 4px; }
+  .pn__toggle span:nth-child(1) { top: 26px; }
+  .pn__toggle span:nth-child(2) { top: 38px; }
+  .pn__toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  .pn__toggle[aria-expanded="true"] span:nth-child(2) { transform: translateY(-6px) rotate(-45deg); }
+
+  .pn-menu__inner {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    row-gap: var(--sp-10);
+  }
+  .pn-menu__principal { grid-column: 1; grid-row: 1; align-items: flex-start; }
+  .pn-menu__enlaces { align-items: flex-start; }
+  .pn-menu__enlaces a { font-size: clamp(2.5rem, 12vw, 3.5rem); }
+  .pn-menu__legal { align-items: flex-start; }
+  .pn-menu__info { grid-row: 2; }
+  .pn-menu__frase { font-size: 1.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pn-menu, .pn-menu__enlaces a, .pn__toggle span { transition: none !important; }
+  .pn-menu__enlaces a { transform: none; }
+}
+
 

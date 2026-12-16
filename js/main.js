@@ -73,97 +73,138 @@
   });
 })();
 
-/* ── Nav: scroll state + mobile drawer ── */
-(function initNav() {
-  const nav    = document.querySelector('.nav');
-  const toggle = document.querySelector('.nav__toggle');
-  const drawer = document.querySelector('.nav__drawer');
+/* ── Menú (16-dic-2026): logo que cambia según el fondo + menú a pantalla completa ──
+   El logo muestra su versión clara u oscura según el fondo que pasa por debajo
+   (una sección puede forzarlo con data-nav="claro" u "oscuro"). La hamburguesa
+   abre un menú navy: foco atrapado dentro, Esc cierra, la página no se mueve. */
+(function initMenu() {
+  const barra  = document.querySelector('[data-pn]');
+  const toggle = document.querySelector('.pn__toggle');
+  const menu   = document.getElementById('pn-menu');
+  const hora   = document.querySelector('[data-pn-hora]');
+  if (!barra || !toggle || !menu) return;
 
-  if (!nav) return;
+  const fmt = new Intl.DateTimeFormat('es-ES', {
+    timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+  });
+  let reloj = null;
+  const tic = () => { if (hora) hora.textContent = fmt.format(new Date()); };
 
-  let navTicking = false;
-  let lastScrolled = false;
-  /* ¿Lo que pasa por debajo del menú es claro? Busca el primer fondo
-     opaco (incluidos ::before/::after) bajo el borde inferior del menú. */
+  menu.inert = true;
+
+  /* ¿El fondo que hay debajo del logo es claro? Busca el primer fondo
+     opaco bajo el centro del logo, sin contar la propia barra. Una
+     sección puede forzarlo con data-nav="claro" u "oscuro". */
+  const logo = barra.querySelector('.pn__logo');
   function luz(c) {
     const m = c && c.match(/[\d.]+/g);
     if (!m || (m[3] !== undefined && +m[3] < 0.5)) return null;
     return (0.2126 * m[0] + 0.7152 * m[1] + 0.0722 * m[2]) / 255;
   }
   function fondoClaro() {
-    const y = nav.getBoundingClientRect().bottom + 2;
-    let el = document.elementFromPoint(window.innerWidth / 2, y);
-    while (el && el !== document.documentElement) {
-      if (el.dataset && el.dataset.nav) return el.dataset.nav === 'claro';
-      if (el.tagName === 'IMG' || el.tagName === 'PICTURE' || el.tagName === 'VIDEO') return false;
-      const cs = getComputedStyle(el);
-      const l = luz(cs.backgroundColor) ??
-                luz(getComputedStyle(el, '::after').backgroundColor) ??
-                luz(getComputedStyle(el, '::before').backgroundColor);
-      if (l !== null) return l > 0.6;
-      el = el.parentElement;
-    }
-    return false;
-  }
-  let lastClaro = null;
-  function applyScrollState() {
-    const scrolled = window.scrollY > 20;
-    if (scrolled !== lastScrolled) {
-      nav.classList.toggle('is-scrolled', scrolled);
-      lastScrolled = scrolled;
-    }
-    const claro = fondoClaro();
-    if (claro !== lastClaro) {
-      nav.classList.toggle('is-claro', claro);
-      lastClaro = claro;
-    }
-    navTicking = false;
-  }
-  function onScroll() {
-    if (!navTicking) {
-      requestAnimationFrame(applyScrollState);
-      navTicking = true;
-    }
-  }
-
-  window.addEventListener('scroll', onScroll, { passive: true });
-  applyScrollState();
-
-  if (toggle && drawer) {
-    toggle.addEventListener('click', () => {
-      const open = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!open));
-      drawer.classList.toggle('is-open', !open);
-      document.body.style.overflow = open ? '' : 'hidden';
-    });
-
-    // Close on Escape
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
-        toggle.setAttribute('aria-expanded', 'false');
-        drawer.classList.remove('is-open');
-        document.body.style.overflow = '';
-        toggle.focus();
+    const r = logo.getBoundingClientRect();
+    const capas = document.elementsFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+    for (const capa of capas) {
+      if (barra.contains(capa) || menu.contains(capa) || capa === toggle) continue;
+      const forzado = capa.closest('[data-nav]');
+      if (forzado) return forzado.dataset.nav === 'claro';
+      let el = capa;
+      while (el && el !== document.documentElement) {
+        if (el.dataset && el.dataset.nav) return el.dataset.nav === 'claro';
+        if (el.tagName === 'IMG' || el.tagName === 'VIDEO') return false;
+        const l = luz(getComputedStyle(el).backgroundColor) ??
+                  luz(getComputedStyle(el, '::after').backgroundColor) ??
+                  luz(getComputedStyle(el, '::before').backgroundColor);
+        if (l !== null) return l > 0.6;
+        el = el.parentElement;
       }
-    });
+      return true;
+    }
+    return true;
+  }
+  let pendiente = false;
+  function revisar() {
+    pendiente = false;
+    barra.classList.toggle('es-claro', fondoClaro());
+  }
+  const alScroll = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(revisar); } };
+  window.addEventListener('scroll', alScroll, { passive: true });
+  window.addEventListener('resize', alScroll);
+  revisar();
 
-    // Close on link click
-    drawer.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        toggle.setAttribute('aria-expanded', 'false');
-        drawer.classList.remove('is-open');
-        document.body.style.overflow = '';
-      });
-    });
+  function abrir() {
+    barra.classList.add('is-abierto');
+    menu.classList.add('is-abierto');
+    menu.inert = false;
+    document.documentElement.classList.add('pn-bloqueado');
+    toggle.setAttribute('aria-expanded', 'true');
+    toggle.setAttribute('aria-label', 'Cerrar menú');
+    tic();
+    reloj = setInterval(tic, 1000);
+    const primero = menu.querySelector('.pn-menu__principal a');
+    if (primero) setTimeout(() => primero.focus({ preventScroll: true }), 50);
   }
 
-  // Active link
-  const links = nav.querySelectorAll('.nav__link');
-  links.forEach(link => {
-    if (link.href === window.location.href) {
-      link.setAttribute('aria-current', 'page');
-    }
+  function cerrar(devolverFoco) {
+    barra.classList.remove('is-abierto');
+    menu.classList.remove('is-abierto');
+    menu.inert = true;
+    document.documentElement.classList.remove('pn-bloqueado');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Abrir menú');
+    clearInterval(reloj);
+    if (devolverFoco) toggle.focus();
+  }
+
+  const abierto = () => menu.classList.contains('is-abierto');
+
+  toggle.addEventListener('click', () => (abierto() ? cerrar(true) : abrir()));
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) cerrar(false); });
+
+  document.addEventListener('keydown', (e) => {
+    if (!abierto()) return;
+    if (e.key === 'Escape') { cerrar(true); return; }
+    if (e.key !== 'Tab') return;
+    // El foco no sale del menú mientras está abierto
+    const enfocables = [toggle, ...menu.querySelectorAll('a')];
+    const i = enfocables.indexOf(document.activeElement);
+    if (e.shiftKey && i <= 0) { e.preventDefault(); enfocables[enfocables.length - 1].focus(); }
+    else if (!e.shiftKey && i === enfocables.length - 1) { e.preventDefault(); enfocables[0].focus(); }
   });
+})();
+
+/* ── Hero con vídeo: avanza con el scroll ──
+   Solo en escritorio y sin movimiento reducido (si no, se ve la imagen fija
+   del último fotograma y el vídeo ni se descarga). Recorre las dos primeras
+   pantallas de scroll, las de las tres frases del titular. */
+(function initHeroVideo() {
+  const video = document.querySelector('.hero__video');
+  if (!video) return;
+  const mq = window.matchMedia('(min-width: 768px) and (prefers-reduced-motion: no-preference)');
+  let objetivo = 0, pedido = false, activo = false;
+
+  function pintar() {
+    pedido = false;
+    if (!mq.matches || !video.duration) return;
+    const p = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 2)));
+    objetivo = p * (video.duration - 0.05);
+    if (!video.seeking && Math.abs(video.currentTime - objetivo) > 0.02) video.currentTime = objetivo;
+  }
+  function pedir() { if (!pedido) { pedido = true; requestAnimationFrame(pintar); } }
+
+  function activar() {
+    if (activo || !mq.matches) return;
+    activo = true;
+    video.src = video.dataset.src;
+    video.preload = 'auto';
+    video.addEventListener('loadedmetadata', pintar);
+    // Si llega un scroll mientras busca un fotograma, al acabar va al último pedido
+    video.addEventListener('seeked', () => { if (Math.abs(video.currentTime - objetivo) > 0.02) pedir(); });
+    window.addEventListener('scroll', pedir, { passive: true });
+    window.addEventListener('resize', pedir);
+  }
+  activar();
+  mq.addEventListener('change', activar);
 })();
 
 /* ── Parallax: CSS variable scroll ── */
