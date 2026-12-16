@@ -727,6 +727,9 @@ ul { padding: 0; list-style: none; }
   .pn__logo img { height: 52px; }
   .pn__toggle { top: -8px; }
   .pn.is-oculta, .pn.is-oculta ~ .pn__toggle { transform: translateY(-110%); }
+  .wa { transition: transform .35s ease, opacity .35s ease; }
+  .wa.is-oculta { transform: translateY(140%); opacity: 0; pointer-events: none; }
+  .wa.is-oculta > * { pointer-events: none; }
   .ar-precio__grid { grid-template-columns: 1fr; }
   .ar-faq__grid { grid-template-columns: 1fr; }
   .ar-faq__tarjeta { position: static; }

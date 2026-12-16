@@ -220,6 +220,7 @@
    aparece al subir. Con el menú abierto no se toca. */
 (() => {
   const pn = document.querySelector('.pn');
+  const wa = document.querySelector('.wa');
   const mq = matchMedia('(max-width: 720px)');
   if (!pn) return;
   let ultimo = scrollY, pendiente = false;
@@ -227,13 +228,17 @@
     pendiente = false;
     const y = scrollY;
     if (!mq.matches || pn.classList.contains('is-abierto')) {
-      pn.classList.remove('is-oculta', 'is-fondo'); ultimo = y; return;
+      pn.classList.remove('is-oculta', 'is-fondo'); if (wa) wa.classList.remove('is-oculta'); ultimo = y; return;
     }
     const hero = document.getElementById('hero');
     const finHero = hero ? hero.offsetHeight - 80 : 400;
     pn.classList.toggle('is-fondo', y > finHero);
     if (Math.abs(y - ultimo) > 6) {
-      pn.classList.toggle('is-oculta', y > ultimo && y > finHero);
+      const bajando = y > ultimo && y > finHero;
+      pn.classList.toggle('is-oculta', bajando);
+      /* La burbuja de WhatsApp tapa texto al leer: se aparta al bajar
+         y vuelve al subir, salvo que su panel esté abierto. */
+      if (wa && !wa.classList.contains('is-open')) wa.classList.toggle('is-oculta', bajando);
       ultimo = y;
     }
   };
