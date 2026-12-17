@@ -621,16 +621,16 @@ ul { padding: 0; list-style: none; }
 .ar-res__ver:hover { color: var(--coral); }
 
 /* ── 11. Blog ───────────────────────────────────────────────── */
-.ar-blog { background: var(--blanco); color: var(--tinta); padding-top: 0; }
-.ar-blog__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: clamp(2.5rem, 5vw, 4rem); }
-.ar-post { position: relative; display: block; border-radius: var(--r-md); overflow: hidden; aspect-ratio: 16 / 9; text-decoration: none; color: #fff; }
-.ar-post--grande { grid-column: span 2; aspect-ratio: 21 / 9; }
-.ar-post img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
-.ar-post::after { content: ''; position: absolute; inset: 0; background: rgba(0 0 0 / .42); transition: background-color .3s; }
-.ar-post:hover img { transform: scale(1.04); }
-.ar-post:hover::after { background: rgba(0 0 0 / .55); }
-.ar-post__txt { position: absolute; z-index: 1; left: 1.6rem; right: 1.6rem; top: 1.6rem; }
-.ar-post__txt strong { font-size: clamp(1.2rem, 2vw, 1.7rem); letter-spacing: -.03em; line-height: 1.15; font-weight: 600; display: block; max-width: 24ch; }
+/* ── Llamada final ─────────────────────────────────────────── */
+.ar-cta { background: #000; color: #fff; text-align: center; position: relative; z-index: 3; }
+.ar-cta__h {
+  margin: 1.5rem auto 0; max-width: 18ch;
+  font-size: clamp(2.2rem, 5vw, 4.5rem); letter-spacing: -.045em; line-height: 1.02; font-weight: 600;
+}
+.ar-cta__sub { margin: 1.25rem auto 0; max-width: 44ch; font-size: clamp(1.05rem, 1.4vw, 1.25rem); opacity: .75; }
+.ar-cta__acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 2.25rem; }
+.ar-cta__otros { margin-top: 1.5rem; font-size: .95rem; opacity: .8; }
+.ar-cta__otros a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 
 /* ── 12. Footer ─────────────────────────────────────────────── */
 .ar-pie { background: var(--blanco); color: var(--tinta); padding: clamp(3rem, 6vw, 5rem) 0 0; overflow: hidden; }
@@ -750,8 +750,7 @@ ul { padding: 0; list-style: none; }
   .ar-faq__grid { grid-template-columns: 1fr; }
   .ar-faq__tarjeta { position: static; }
   .ar-faq__tarjeta img { aspect-ratio: 16 / 9; }
-  .ar-blog__grid { grid-template-columns: 1fr; }
-  .ar-post--grande { grid-column: auto; aspect-ratio: 16 / 9; }
+  .ar-cta__acciones { flex-direction: column; align-items: stretch; }
   .ar-pie__arriba { flex-direction: column; gap: 1rem; }
   .ar-pie__marca { font-size: 34vw; }
   .ar-pie__serif { font-size: 2.1rem; }
