@@ -4985,12 +4985,6 @@ main > section:first-child .section__label { color: var(--turquesa); }
   width: auto;
   transition: opacity 0.3s var(--ease);
 }
-.pn__logo .pn__logo-oscuro { position: absolute; inset: 0; opacity: 0; }
-.pn.es-claro .pn__logo-claro { opacity: 0; }
-.pn.es-claro .pn__logo-oscuro { opacity: 1; }
-/* Con el menú abierto el fondo es navy: logo de texto blanco */
-.pn.is-abierto .pn__logo-claro { opacity: 1; }
-.pn.is-abierto .pn__logo-oscuro { opacity: 0; }
 
 .pn__toggle {
   position: fixed;
@@ -5039,7 +5033,7 @@ main > section:first-child .section__label { color: var(--turquesa); }
   position: fixed;
   inset: 0;
   z-index: 0;
-  background: rgba(3 37 59 / 0.5);
+  background: rgba(3 37 59 / 0.9);
   -webkit-backdrop-filter: blur(34px) saturate(190%) brightness(0.85);
           backdrop-filter: blur(34px) saturate(190%) brightness(0.85);
   -webkit-mask: radial-gradient(circle var(--lupa-r, 0px) at var(--lupa-x, 50%) var(--lupa-y, 50%), transparent 97%, #000 100%);
@@ -5070,13 +5064,15 @@ main > section:first-child .section__label { color: var(--turquesa); }
   background: rgba(10 12 18 / 0.32);
   -webkit-backdrop-filter: blur(24px) saturate(190%);
           backdrop-filter: blur(24px) saturate(190%);
-  border-bottom: 1px solid rgba(255 255 255 / 0.16);
   opacity: 0;
   transition: opacity 0.3s var(--ease), background-color 0.3s var(--ease);
   pointer-events: none;
 }
 .pn.is-cristal::before { opacity: 1; }
-.pn.is-cristal.es-claro::before { background: rgba(255 255 255 / 0.55); border-bottom-color: rgba(3 37 59 / 0.08); }
+/* El logo va siempre en blanco: sobre fondo claro la barra se oscurece
+   (también antes de bajar) para que se lea. */
+.pn.es-claro::before { opacity: 1; background: rgba(20 22 28 / 0.82); }
+.pn.is-abierto.es-claro::before { opacity: 0; }
 .pn.is-abierto::before { opacity: 0; }
 .pn__bar { position: relative; }
 

@@ -136,8 +136,13 @@
   window.addEventListener('resize', alScroll);
   revisar();
 
-  /* Cabecera de cristal en cuanto se baja un poco */
-  const cristal = () => barra.classList.toggle('is-cristal', window.scrollY > 40);
+  /* Cabecera de cristal al bajar. En la home espera a que el vídeo del
+     hero termine de encogerse; en el resto, en cuanto se baja un poco. */
+  const heroHome = document.getElementById('hero');
+  const umbral = () => heroHome
+    ? Math.max(40, heroHome.offsetTop + heroHome.offsetHeight - window.innerHeight)
+    : 40;
+  const cristal = () => barra.classList.toggle('is-cristal', window.scrollY > umbral());
   window.addEventListener('scroll', cristal, { passive: true });
   cristal();
 
@@ -167,12 +172,12 @@
     menu.addEventListener('pointermove', (e) => {
       menu.style.setProperty('--lupa-x', e.clientX + 'px');
       menu.style.setProperty('--lupa-y', e.clientY + 'px');
-      menu.style.setProperty('--lupa-r', '110px');
+      menu.style.setProperty('--lupa-r', '110px'); /* 220 px: el tamaño del filtro en navbar.html */
     });
     menu.addEventListener('pointerleave', () => menu.style.setProperty('--lupa-r', '0px'));
   }
 
-  function abrir() {
+  function abrir(conTeclado) {
     barra.classList.add('is-abierto');
     menu.classList.add('is-abierto');
     menu.inert = false;
@@ -182,7 +187,9 @@
     tic();
     reloj = setInterval(tic, 1000);
     const primero = menu.querySelector('.pn-menu__principal a');
-    if (primero) setTimeout(() => primero.focus({ preventScroll: true }), 50);
+    /* Con teclado el foco entra en el menú; con ratón se queda en el botón
+       (si no, el primer enlace sale con el recuadro de foco). */
+    if (primero && conTeclado) setTimeout(() => primero.focus({ preventScroll: true }), 50);
   }
 
   function cerrar(devolverFoco) {
@@ -198,7 +205,7 @@
 
   const abierto = () => menu.classList.contains('is-abierto');
 
-  toggle.addEventListener('click', () => (abierto() ? cerrar(true) : abrir()));
+  toggle.addEventListener('click', (e) => (abierto() ? cerrar(true) : abrir(e.detail === 0)));
   menu.addEventListener('click', (e) => { if (e.target.closest('a')) cerrar(false); });
 
   document.addEventListener('keydown', (e) => {
