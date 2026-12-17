@@ -4951,9 +4951,12 @@ main > section:first-child .section__label { color: var(--turquesa); }
 }
 .hero--video .btn--secondary { color: #fff; border-color: #fff; }
 .hero--video .btn--secondary:hover { background: #fff; color: var(--navy-900); }
+/* En móvil, sin vídeo ni imagen: fondo sólido (pedido el 17-dic-2026).
+   La <source> de móvil apunta a un GIF vacío para que no se descargue. */
 @media (max-width: 767px) {
-  .hero--video .hero__bg { height: auto; aspect-ratio: 16 / 9; }
-  .hero--video .hero__foto { object-position: 62% 50%; }
+  .hero--video .hero__bg,
+  .hero--video .hero__grid { display: none; }
+  .hero.hero--video { background: #000; }
 }
 
 /* ══ Menú (16-dic-2026) ══════════════════════════════════════════

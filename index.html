@@ -33,14 +33,13 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261216u">
-  <script src="/js/intro-gate.js?v=20261216u"></script>
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261216v">
+  <script src="/js/intro-gate.js?v=20261216v"></script>
   <!-- Estilos propios de la home (rediseño de diciembre de 2026) y su tipografía -->
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
-  <link rel="stylesheet" href="/css/home.css?v=20261216u">
+  <link rel="stylesheet" href="/css/home.css?v=20261216v">
 
-  <!-- Preload de la imagen del hero (LCP): fotograma final en móvil, primer fotograma del vídeo en escritorio -->
-  <link rel="preload" as="image" href="/assets/img/hero/hero-video-final-movil.webp" media="(max-width: 767px)" fetchpriority="high">
+  <!-- Preload de la imagen del hero (LCP) en escritorio; en móvil el hero va a fondo sólido -->
   <link rel="preload" as="image" href="/assets/img/hero/hero-video-inicio.webp" media="(min-width: 768px)" fetchpriority="high">
 
   <!-- Schema: WebSite -->
@@ -241,7 +240,7 @@
                  poster="/assets/img/hero/hero-video-inicio.webp" muted playsinline preload="none"
                  width="1920" height="1080"></video>
           <picture>
-            <source media="(max-width: 767px)" srcset="/assets/img/hero/hero-video-final-movil.webp" width="1000" height="562">
+            <source media="(max-width: 767px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1" height="1">
             <img class="hero__foto hero__final" src="/assets/img/hero/hero-video-final.webp"
                  width="1920" height="1080" alt="" fetchpriority="high">
           </picture>
@@ -928,8 +927,8 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261216u" defer></script>
-  <script src="/js/home.js?v=20261216u" defer></script>
+  <script src="/js/main.min.js?v=20261216v" defer></script>
+  <script src="/js/home.js?v=20261216v" defer></script>
 
 </body>
 </html>
