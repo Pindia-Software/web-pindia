@@ -139,8 +139,11 @@
   /* Cabecera de cristal al bajar. En la home espera a que el vídeo del
      hero termine de encogerse; en el resto, en cuanto se baja un poco. */
   const heroHome = document.getElementById('hero');
-  const umbral = () => heroHome
-    ? Math.max(40, heroHome.offsetTop + heroHome.offsetHeight - window.innerHeight)
+  /* Se mide con la sección siguiente: en móvil el hero es sticky y su
+     offsetTop cambia al bajar. */
+  const trasHero = heroHome && heroHome.nextElementSibling;
+  const umbral = () => trasHero
+    ? Math.max(40, trasHero.offsetTop - window.innerHeight)
     : 40;
   const cristal = () => barra.classList.toggle('is-cristal', window.scrollY > umbral());
   window.addEventListener('scroll', cristal, { passive: true });

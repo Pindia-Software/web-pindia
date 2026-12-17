@@ -5056,24 +5056,41 @@ main > section:first-child .section__label { color: var(--turquesa); }
 }
 .pn-filtros { position: absolute; width: 0; height: 0; overflow: hidden; }
 
-/* Cabecera de cristal al bajar (main.js añade .is-cristal) */
-.pn::before {
+/* Cabecera como en el ejemplo (arpeggio): sin barra ni borde, solo un
+   desenfoque progresivo que se funde hacia abajo. Ocho capas con
+   backdrop-filter de 0,4 a 51,2 px, cada una visible en su franja (máscara),
+   la más fuerte arriba. Debajo, un velo oscuro que también se desvanece
+   (scrim de legibilidad: el logo es blanco y debe leerse sobre fondo claro).
+   main.js añade .is-cristal al bajar y .es-claro sobre fondo claro. */
+.pn-desenfoque {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: calc(var(--nav-h) + 24px);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s var(--ease);
+}
+.pn-desenfoque > i { position: absolute; inset: 0; }
+.pn-desenfoque > i:nth-child(1) { -webkit-backdrop-filter: blur(.4px);  backdrop-filter: blur(.4px);  -webkit-mask: linear-gradient(to top, transparent 0%, #000 12.5%, #000 25%, transparent 37.5%); mask: linear-gradient(to top, transparent 0%, #000 12.5%, #000 25%, transparent 37.5%); }
+.pn-desenfoque > i:nth-child(2) { -webkit-backdrop-filter: blur(.8px);  backdrop-filter: blur(.8px);  -webkit-mask: linear-gradient(to top, transparent 12.5%, #000 25%, #000 37.5%, transparent 50%); mask: linear-gradient(to top, transparent 12.5%, #000 25%, #000 37.5%, transparent 50%); }
+.pn-desenfoque > i:nth-child(3) { -webkit-backdrop-filter: blur(1.6px); backdrop-filter: blur(1.6px); -webkit-mask: linear-gradient(to top, transparent 25%, #000 37.5%, #000 50%, transparent 62.5%); mask: linear-gradient(to top, transparent 25%, #000 37.5%, #000 50%, transparent 62.5%); }
+.pn-desenfoque > i:nth-child(4) { -webkit-backdrop-filter: blur(3.2px); backdrop-filter: blur(3.2px); -webkit-mask: linear-gradient(to top, transparent 37.5%, #000 50%, #000 62.5%, transparent 75%); mask: linear-gradient(to top, transparent 37.5%, #000 50%, #000 62.5%, transparent 75%); }
+.pn-desenfoque > i:nth-child(5) { -webkit-backdrop-filter: blur(6.4px); backdrop-filter: blur(6.4px); -webkit-mask: linear-gradient(to top, transparent 50%, #000 62.5%, #000 75%, transparent 87.5%); mask: linear-gradient(to top, transparent 50%, #000 62.5%, #000 75%, transparent 87.5%); }
+.pn-desenfoque > i:nth-child(6) { -webkit-backdrop-filter: blur(12.8px); backdrop-filter: blur(12.8px); -webkit-mask: linear-gradient(to top, transparent 62.5%, #000 75%, #000 87.5%, transparent 100%); mask: linear-gradient(to top, transparent 62.5%, #000 75%, #000 87.5%, transparent 100%); }
+.pn-desenfoque > i:nth-child(7) { -webkit-backdrop-filter: blur(25.6px); backdrop-filter: blur(25.6px); -webkit-mask: linear-gradient(to top, transparent 75%, #000 87.5%, #000 100%); mask: linear-gradient(to top, transparent 75%, #000 87.5%, #000 100%); }
+.pn-desenfoque > i:nth-child(8) { -webkit-backdrop-filter: blur(51.2px); backdrop-filter: blur(51.2px); -webkit-mask: linear-gradient(to top, transparent 87.5%, #000 100%); mask: linear-gradient(to top, transparent 87.5%, #000 100%); }
+.pn-desenfoque::after {
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(10 12 18 / 0.32);
-  -webkit-backdrop-filter: blur(24px) saturate(190%);
-          backdrop-filter: blur(24px) saturate(190%);
+  background: linear-gradient(to bottom, rgba(10 12 18 / 0.85) 0%, rgba(10 12 18 / 0.6) 55%, rgba(10 12 18 / 0) 100%);
   opacity: 0;
-  transition: opacity 0.3s var(--ease), background-color 0.3s var(--ease);
-  pointer-events: none;
+  transition: opacity 0.4s var(--ease);
 }
-.pn.is-cristal::before { opacity: 1; }
-/* El logo va siempre en blanco: sobre fondo claro la barra se oscurece
-   (también antes de bajar) para que se lea. */
-.pn.es-claro::before { opacity: 1; background: rgba(20 22 28 / 0.82); }
-.pn.is-abierto.es-claro::before { opacity: 0; }
-.pn.is-abierto::before { opacity: 0; }
+.pn.is-cristal .pn-desenfoque,
+.pn.es-claro .pn-desenfoque { opacity: 1; }
+.pn.es-claro .pn-desenfoque::after { opacity: 1; }
+.pn.is-abierto .pn-desenfoque { opacity: 0; }
 .pn__bar { position: relative; }
 
 .pn-menu.is-abierto {
