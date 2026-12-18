@@ -248,8 +248,19 @@
   function activar() {
     if (activo || !mq.matches) return;
     activo = true;
-    video.src = video.dataset.src;
-    video.preload = 'auto';
+    /* Se descarga entero a memoria antes de enlazarlo: el servidor no atiende
+       peticiones por rangos, y sin ellas el navegador solo puede saltar a la
+       parte ya descargada, así que al hacer scroll se quedaba en el fondo
+       azul. Desde un blob local cada salto de fotograma es inmediato. */
+    const enlazar = (url) => { video.src = url; video.preload = 'auto'; };
+    if (window.fetch && window.URL && URL.createObjectURL) {
+      fetch(video.dataset.src, { priority: 'high' })
+        .then((r) => { if (!r.ok) throw new Error(r.status); return r.blob(); })
+        .then((b) => enlazar(URL.createObjectURL(b)))
+        .catch(() => enlazar(video.dataset.src));
+    } else {
+      enlazar(video.dataset.src);
+    }
     video.addEventListener('loadedmetadata', pintar);
     // Si llega un scroll mientras busca un fotograma, al acabar va al último pedido
     video.addEventListener('seeked', () => { if (Math.abs(video.currentTime - objetivo) > 0.02) pedir(); });
