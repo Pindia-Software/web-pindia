@@ -5027,10 +5027,8 @@ main > section:first-child .section__label { color: var(--turquesa); }
   transition: opacity 0.35s var(--ease), visibility 0s linear 0.35s;
   overflow-y: auto;
 }
-/* Esmerilado fuerte del menú (16-dic-2026). La capa de cristal es un
-   ::before con un agujero redondo que sigue al ratón; en ese agujero va
-   .pn-lupa, que aumenta lo que hay detrás (filtro SVG #pn-lupa-filtro,
-   main.js initLupa). Sin ratón o con movimiento reducido no hay agujero. */
+/* Esmerilado del menú (16-dic-2026): capa navy translúcida con desenfoque.
+   El cursor es el normal, sin lupa (quitada el 18-dic-2026). */
 .pn-menu::before {
   content: '';
   position: fixed;
@@ -5039,25 +5037,8 @@ main > section:first-child .section__label { color: var(--turquesa); }
   background: rgba(3 37 59 / 0.9);
   -webkit-backdrop-filter: blur(34px) saturate(190%) brightness(0.85);
           backdrop-filter: blur(34px) saturate(190%) brightness(0.85);
-  -webkit-mask: radial-gradient(circle var(--lupa-r, 0px) at var(--lupa-x, 50%) var(--lupa-y, 50%), transparent 97%, #000 100%);
-          mask: radial-gradient(circle var(--lupa-r, 0px) at var(--lupa-x, 50%) var(--lupa-y, 50%), transparent 97%, #000 100%);
 }
 .pn-menu__inner { position: relative; z-index: 2; }
-.pn-lupa {
-  position: fixed;
-  z-index: 1;
-  left: 0;
-  top: 0;
-  width: calc(var(--lupa-r, 0px) * 2);
-  height: calc(var(--lupa-r, 0px) * 2);
-  border-radius: 50%;
-  border: 1px solid rgba(255 255 255 / 0.55);
-  transform: translate(calc(var(--lupa-x, -999px) - var(--lupa-r, 0px)), calc(var(--lupa-y, -999px) - var(--lupa-r, 0px)));
-  -webkit-backdrop-filter: saturate(130%);
-          backdrop-filter: url(#pn-lupa-filtro) saturate(130%);
-  pointer-events: none;
-}
-.pn-filtros { position: absolute; width: 0; height: 0; overflow: hidden; }
 
 /* Cabecera como en el ejemplo (arpeggio): sin barra ni borde, solo un
    desenfoque progresivo que se funde hacia abajo. Ocho capas con
