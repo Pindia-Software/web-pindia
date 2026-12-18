@@ -4930,7 +4930,7 @@ main > section:first-child .section__label { color: var(--turquesa); }
    Móvil y movimiento reducido: imagen fija con el último fotograma.
    Fondo con el azul de los bordes del vídeo y texto en blanco: el navy
    sobre este azul se queda en 2,5:1 y no se lee. */
-.hero--video { --hero-turquesa: #17508E; }
+.hero--video { --hero-turquesa: #23779D; }
 .hero--video .hero__foto { object-position: 50% 50%; }
 .hero--video .hero__video { display: none; }
 @media (min-width: 768px) and (prefers-reduced-motion: no-preference) {

@@ -236,7 +236,10 @@
   function pintar() {
     pedido = false;
     if (!mq.matches || !video.duration) return;
-    const p = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 2)));
+    /* El vídeo termina a 1,6 pantallas de scroll; hasta las 2 pantallas, donde
+       empieza a encogerse el hero (js/home.js), se queda quieto en el último
+       fotograma para que el movimiento se vea completo. */
+    const p = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 1.6)));
     objetivo = p * (video.duration - 0.05);
     if (!video.seeking && Math.abs(video.currentTime - objetivo) > 0.02) video.currentTime = objetivo;
   }
