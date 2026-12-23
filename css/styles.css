@@ -4984,7 +4984,7 @@ main > section:first-child .section__label { color: var(--turquesa); }
 .pn__logo { position: relative; display: block; pointer-events: auto; }
 .pn__logo img {
   display: block;
-  height: 76px;
+  height: 84px;
   width: auto;
   transition: opacity 0.3s var(--ease);
 }
