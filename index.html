@@ -33,14 +33,12 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261218d">
-  <script src="/js/intro-gate.js?v=20261218d"></script>
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261223b">
+  <script src="/js/intro-gate.js?v=20261223b"></script>
   <!-- Estilos propios de la home (rediseño de diciembre de 2026) y su tipografía -->
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
-  <link rel="stylesheet" href="/css/home.css?v=20261218d">
+  <link rel="stylesheet" href="/css/home.css?v=20261223b">
 
-  <!-- Preload de la imagen del hero (LCP) en escritorio; en móvil el hero va a fondo sólido -->
-  <link rel="preload" as="image" href="/assets/img/hero/hero-video-inicio-2.webp" media="(min-width: 768px)" fetchpriority="high">
 
   <!-- Schema: WebSite -->
   <script type="application/ld+json">
@@ -225,66 +223,42 @@
 
   <main id="main">
 
-    <section class="hero hero--foto hero--video" id="hero" data-nav="oscuro" aria-label="Bienvenida">
-      <div class="hero__sticky">
-
-        <div class="hero__bg" aria-hidden="true">
-          <video class="hero__foto hero__video" data-src="/assets/videos/hero-pindia-3.mp4"
-                 poster="/assets/img/hero/hero-video-inicio-2.webp" muted playsinline preload="none"
-                 width="1920" height="1080"></video>
-          <picture>
-            <source media="(max-width: 767px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1" height="1">
-            <img class="hero__foto hero__final" src="/assets/img/hero/hero-video-final-2.webp"
-                 width="1920" height="1080" alt="" fetchpriority="high">
-          </picture>
+    <section class="ar-hero" id="hero" data-nav="oscuro" aria-label="Diseñamos tu historia">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <aside class="ar-hero__slab" aria-hidden="true">
+        <div class="hb" id="hb">
+          <div class="hb__hola" id="hb-word" aria-hidden="true">Hola</div>
+          <svg class="hb__iso" id="hb-iso" viewBox="0 0 425.2 425.2">
+            <g id="hb-fondo-g"><path id="hb-fondo" d="m 292.3,342.3 -147.1,0 c -23.2,0 -42,-18.9 -42,-42 l 0,-48.8 C 103.2,239.1 93.1,229.1 80.8,229.1 c -5.4,0 -9.8,-4.4 -9.8,-9.8 0,-5.4 4.4,-9.8 9.8,-9.8 12.4,0 22.4,-10.1 22.4,-22.4 l 0,-48.8 c 0,-23.2 18.8,-42 42,-42 l 147.1,0 c 23.2,0 42,18.9 42,42 l 0,48.8 c 0,12.4 10.1,22.4 22.4,22.4 5.4,0 9.8,4.4 9.8,9.8 0,5.4 -4.4,9.8 -9.8,9.8 -12.4,0 -22.4,10 -22.4,22.4 l 0,48.8 c 0,23.2 -18.9,42 -42,42 z"/></g>
+            <g class="hb-dw" id="hb-mouth"><path class="hb-ink" d="m 260.3,292 -80.6,0 c -5,0 -9,-4 -9,-9 0,-5 4,-9 9,-9 l 80.6,0 c 5,0 9,4 9,9 0,5 -4.1,9 -9,9 z"/></g>
+            <path id="hb-smile" class="hb-smile" d="M 172,276 Q 215,318 258,276"/>
+            <g class="hb-dw" id="hb-eye"><g id="hb-eyeLook"><path id="hb-eyep" class="hb-ink" d="m 220,243.3 c -27.2,0 -49.3,-22.1 -49.3,-49.3 0,-27.2 22.1,-49.3 49.3,-49.3 27.2,0 49.3,22.1 49.3,49.3 0,27.2 -22.2,49.3 -49.3,49.3 z m 0,-80.6 c -17.3,0 -31.3,14 -31.3,31.3 0,17.3 14,31.3 31.3,31.3 17.3,0 31.3,-14.1 31.3,-31.3 0,-17.3 -14.1,-31.3 -31.3,-31.3 z"/></g></g>
+            <g class="hb-dw" id="hb-braceL"><path class="hb-brace" d="M 90,150 C 68,150 68,172 68,196 C 68,214 60,225 46,228 C 60,231 68,242 68,260 C 68,284 68,306 90,306"/></g>
+            <g class="hb-dw" id="hb-braceR"><path class="hb-brace" d="M 350,150 C 372,150 372,172 372,196 C 372,214 380,225 394,228 C 380,231 372,242 372,260 C 372,284 372,306 350,306"/></g>
+          </svg>
         </div>
-        <div class="hero__grid" aria-hidden="true"></div>
+      </aside>
 
-        <div class="container">
-          <div class="hero__inner">
-            <div class="hero__content">
-              <p class="hero__eyebrow">
-                Agencia de diseño web y desarrollo a medida en Cantabria
-              </p>
+      <div class="container ar-hero__in">
+        <p class="ar-hero__kick">Una <s>web</s> la hace cualquiera.</p>
+        <h1 class="ar-hero__title">Diseñamos<span class="ar-hero__l2">tu <span class="ar-hero__rot"><span id="hero-kw">historia</span></span><span class="ar-hero__dot">.</span></span></h1>
+        <p class="ar-hero__sub">Nosotros diseñamos <b>quién eres</b>: tu negocio, tu marca, tu sitio. Sin plantillas y sin postureo, pensado al detalle desde el primer píxel.</p>
+        <div class="ar-hero__acts">
+          <a href="/contacto/?asunto=diseno-web" class="btn btn--primary btn--lg">
+            Pedir presupuesto
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver proyectos</a>
+        </div>
+        <div class="ar-hero__meta">
+          <a class="ar-hero__rating" href="#resenas" aria-label="5,0 de nota en Google. Ver las reseñas">
+            <span class="ar-hero__stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
+            <span><strong>5,0</strong> en Google</span>
+          </a>
+          <span class="ar-hero__loc">Estudio de diseño en Santander, Cantabria</span>
+        </div>
+      </div>
 
-              <h1 class="hero__h1">
-                <span class="hero__h1-line is-active">Diseñamos <em>webs a medida</em>.</span>
-                <span class="hero__h1-line">Construimos <em>software</em>.</span>
-                <span class="hero__h1-line">Digitalizamos <em>empresas</em>.</span>
-              </h1>
-
-              <div class="hero__sub-stack">
-                <p class="hero__sub hero__sub-line is-active">
-                  Para empresas de Santander y Cantabria que quieren que su web les traiga clientes. Sin plantillas y con el SEO trabajado desde el primer día.
-                </p>
-                <p class="hero__sub hero__sub-line">
-                  Aplicaciones a medida que ordenan tu empresa: ERP, áreas de cliente y apps. Llevamos más de 10 años haciéndolas.
-                </p>
-                <p class="hero__sub hero__sub-line">
-                  Conectamos la web con tu ERP y automatizamos lo que hoy se hace a mano. Un solo equipo, de principio a fin.
-                </p>
-              </div>
-
-              <div class="hero__actions">
-                <a href="/contacto/?asunto=diseno-web" class="btn btn--primary btn--lg">
-                  Pedir presupuesto
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-                <a href="/contacto/?asunto=reunion" class="btn btn--secondary btn--lg">Reservar una reunión</a>
-                <a class="hero__valoracion" href="#resenas" aria-label="5,0 de nota en Google. Ver las reseñas">
-                  <span class="hero__estrellas" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
-                  <span><strong>5,0</strong> de nota en Google</span>
-                </a>
-                <p class="cta-note">Presupuesto gratuito en 48 horas para páginas web.</p>
-              </div>
-
-            </div>
-          </div><!-- /.hero__inner -->
-        </div><!-- /.container -->
-
-
-
-      </div><!-- /.hero__sticky -->
     </section>
 
     <section class="ar-intro" data-nav="oscuro" aria-labelledby="intro-title">
@@ -915,8 +889,8 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261218d" defer></script>
-  <script src="/js/home.js?v=20261218d" defer></script>
+  <script src="/js/main.min.js?v=20261223b" defer></script>
+  <script src="/js/home.js?v=20261223b" defer></script>
 
 </body>
 </html>

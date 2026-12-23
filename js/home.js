@@ -303,3 +303,120 @@
   }, { threshold: [0, 0.5] });
   io.observe(logo);
 })();
+
+/* Hero: la palabra del titular gira sola (historia, marca, negocio, futuro,
+   identidad). Decorativo: se para con movimiento reducido. */
+(() => {
+  const kw = document.getElementById('hero-kw');
+  if (!kw || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const palabras = ['historia', 'marca', 'negocio', 'futuro', 'identidad'];
+  let i = 0;
+  setInterval(() => {
+    i = (i + 1) % palabras.length;
+    kw.classList.remove('go');
+    void kw.offsetWidth;        // reinicia la animación
+    kw.textContent = palabras[i];
+    kw.classList.add('go');
+  }, 2000);
+})();
+
+/* Hero: la banda coral construye el isotipo. Los corchetes { } caen por la
+   columna central, rebotan, suben y se abren a su sitio; aparece el fondo
+   navy (los corchetes se funden en el squircle), mira, guiña, gira y escribe
+   «pindia» = logo completo. Una vez al entrar en pantalla; se repite al volver
+   a verla. Con movimiento reducido queda el logo fijo. Solo escritorio (el
+   slab se oculta en móvil). */
+(() => {
+  const hb = document.getElementById('hb');
+  if (!hb) return;
+  const MOB = matchMedia('(max-width: 820px)').matches;   // móvil: monta solo el isotipo, sin girar ni escribir
+  const $ = (id) => document.getElementById(id);
+  const iso = $('hb-iso'), word = $('hb-word'), fondoG = $('hb-fondo-g');
+  const eyeLook = $('hb-eyeLook'), eyep = $('hb-eyep');
+  const braceL = $('hb-braceL'), braceR = $('hb-braceR');
+  const mouth = $('hb-mouth'), smile = $('hb-smile');
+  // sonrisa ∪ única: gira junto con la cara, igual que HOLA, lockup coherente
+  smile.setAttribute('d', 'M 170,276 Q 215,320 260,276');
+  const P = [
+    { el: braceL,       t0: 0.0,  xFall:  122, tilt: -6, m: [-70, -120, -35] },
+    { el: braceR,       t0: 0.45, xFall: -137, tilt:  6, m: [ 90,   70,  42] },
+    { el: $('hb-mouth'), t0: 0.9,  xFall:  -15, tilt: -8, m: [-40,  150, -58] },
+    { el: $('hb-eye'),   t0: 1.35, xFall:    2, tilt:  8, m: [ 60,  -80,  66] },
+  ];
+  // arranque proporcional a la altura del slab: así las piezas quedan SIEMPRE por encima
+  // del borde (ocultas) al inicio, en cualquier alto de pantalla, y caen sin verse.
+  const START_Y = (-Math.round(hb.getBoundingClientRect().height * 0.82)) || -900, FLOOR_Y = 285, FALL = 0.9;
+  const COMPOSE = [2.9, 3.8], PAINT = [3.8, 4.35],
+        LOOK_L = [4.55, 4.95], LOOK_R = [4.95, 5.4], LOOK_C = [5.4, 5.7],
+        WINK = [5.9, 6.2], ROT = [6.5, 7.4], WRITE = [7.6, 9.1], SMILE = [6.3, 6.8], LOOP = MOB ? 8 : 9.6;
+  const clamp = (k) => k < 0 ? 0 : k > 1 ? 1 : k;
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const eInOut = (k) => k < .5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+  const eOut = (k) => 1 - Math.pow(1 - k, 3);
+  const bounceY = (tl) => {
+    if (tl <= FALL) { const k = tl / FALL; return lerp(START_Y, FLOOR_Y, k * k); }
+    let t = tl - FALL; const hops = [[150, .42], [60, .30], [22, .20], [8, .13]];
+    for (const [h, d] of hops) { if (t <= d) { const k = t / d; return FLOOR_Y - h * 4 * k * (1 - k); } t -= d; }
+    return FLOOR_Y;
+  };
+  const pose = (p, t) => {
+    const tl = t - p.t0;
+    if (tl < 0) return [p.xFall, START_Y, 0];
+    if (t < COMPOSE[0]) return [p.xFall, bounceY(tl), p.tilt * clamp(tl / FALL)];
+    if (t < COMPOSE[1]) {
+      const k = eInOut(clamp((t - COMPOSE[0]) / (COMPOSE[1] - COMPOSE[0])));
+      return [lerp(p.xFall, 0, k), lerp(FLOOR_Y, 0, k), lerp(p.tilt, 0, k)];
+    }
+    return [0, 0, 0];
+  };
+  const poseM = (p, t) => {                       // móvil: entran desordenadas por la derecha y se ordenan
+    const tl = t - p.t0, sx = p.m[0], sy = p.m[1], sr = p.m[2];
+    if (tl < 0) return [sx + 920, sy, sr];        // fuera por la derecha (oculta)
+    if (t < COMPOSE[0]) { const k = eOut(clamp(tl / (COMPOSE[0] - p.t0))); return [lerp(sx + 920, sx, k), sy, sr]; }
+    if (t < COMPOSE[1]) { const k = eInOut(clamp((t - COMPOSE[0]) / (COMPOSE[1] - COMPOSE[0]))); return [lerp(sx, 0, k), lerp(sy, 0, k), lerp(sr, 0, k)]; }
+    return [0, 0, 0];
+  };
+  const frame = (t) => {
+    for (const p of P) { const [x, y, r] = MOB ? poseM(p, t) : pose(p, t); p.el.style.transform = `translate(${x}px,${y}px) rotate(${r}deg)`; }
+    const pk = eOut(t < PAINT[0] ? 0 : clamp((t - PAINT[0]) / (PAINT[1] - PAINT[0])));
+    fondoG.style.opacity = pk;
+    fondoG.style.transform = `scale(${0.94 + 0.06 * pk})`;
+    if (t >= PAINT[0]) { const bIn = pk * 34; braceL.style.transform = `translateX(${bIn}px)`; braceR.style.transform = `translateX(${-bIn}px)`; }
+    braceL.style.opacity = braceR.style.opacity = 1 - pk;
+    let ex = 0;
+    if (t >= LOOK_L[0] && t < LOOK_L[1]) ex = lerp(0, -26, eInOut(clamp((t - LOOK_L[0]) / (LOOK_L[1] - LOOK_L[0]))));
+    else if (t >= LOOK_L[1] && t < LOOK_R[1]) ex = lerp(-26, 26, eInOut(clamp((t - LOOK_L[1]) / (LOOK_R[1] - LOOK_L[1]))));
+    else if (t >= LOOK_R[1] && t < LOOK_C[1]) ex = lerp(26, 0, eInOut(clamp((t - LOOK_R[1]) / (LOOK_C[1] - LOOK_R[1]))));
+    eyeLook.style.transform = `translateX(${ex}px)`;
+    let sy = 1; const wm = (WINK[0] + WINK[1]) / 2;
+    if (t >= WINK[0] && t < wm) sy = lerp(1, .08, clamp((t - WINK[0]) / (wm - WINK[0])));
+    else if (t >= wm && t < WINK[1]) sy = lerp(.08, 1, clamp((t - wm) / (WINK[1] - wm)));
+    eyep.style.transform = `scaleY(${sy})`;
+    const sm = clamp((t - SMILE[0]) / (SMILE[1] - SMILE[0]));   // la boca se curva en sonrisa
+    mouth.style.opacity = 1 - sm; smile.style.opacity = sm;
+    if (!MOB) {                       // escritorio: gira a badge «01», escribe HOLA
+      const rk = eInOut(clamp((t - ROT[0]) / (ROT[1] - ROT[0])));
+      iso.style.top = lerp(58, 69, rk) + '%';
+      iso.style.height = lerp(44, 28, rk) + '%';
+      iso.style.transform = `translate(-50%,-50%) rotate(${lerp(0, -90, rk)}deg)`;
+      const wk = eOut(clamp((t - WRITE[0]) / (WRITE[1] - WRITE[0])));
+      word.style.clipPath = `inset(0 ${(1 - wk) * 100}% 0 0)`;
+    }
+  };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { frame(LOOP); return; }
+  const DELAY = 0.8;   // deja que el slab coral termine de entrar antes de construir
+  let t0 = null, raf = 0, playing = false;
+  const step = (ts) => {
+    if (t0 == null) t0 = ts;
+    const t = (ts - t0) / 1000 - DELAY;
+    frame(t < 0 ? 0 : Math.min(t, LOOP));
+    if (t < LOOP) raf = requestAnimationFrame(step); else playing = false;
+  };
+  const play = () => { if (playing) return; playing = true; t0 = null; cancelAnimationFrame(raf); raf = requestAnimationFrame(step); };
+  frame(0);
+  if (!('IntersectionObserver' in window)) { play(); return; }
+  const io = new IntersectionObserver((es) => {
+    if (es[0].isIntersecting) { io.disconnect(); play(); }   // una sola vez; no se repite al volver a subir
+  }, { threshold: .3 });
+  io.observe(hb);
+})();
