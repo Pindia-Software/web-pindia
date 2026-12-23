@@ -466,27 +466,24 @@ ul { padding: 0; list-style: none; }
 .bx--coral .bx__h2 { font-size: clamp(1.9rem, 3.2vw, 3rem); margin-top: .4rem; }
 .bx--coral .bx__p { color: rgba(255 255 255 / .92); max-width: 26ch; }
 .bx__logo { margin: auto; width: auto; height: 44%; max-height: 230px; padding-block: clamp(1.5rem, 3vw, 2.75rem) .5rem; box-sizing: content-box; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
-/* Logo de El Camino de Gaudí dibujándose (home.js añade .is-dibujando al
-   entrar en pantalla): primero las guías de construcción, luego el trazo
-   de cada pieza y al final el relleno. */
-.gd svg { height: 100%; width: auto; overflow: visible; color: rgba(3 37 59 / .22); }
-.gd path { stroke-width: 2.2; stroke-dasharray: 1; stroke-dashoffset: 1; fill-opacity: 0; }
-.gd__guias > * { stroke-dasharray: 1; stroke-dashoffset: 1; }
-.gd.is-dibujando .gd__guias > * { animation: gd-trazo 1.1s cubic-bezier(.6,0,.2,1) forwards, gd-guia-fuera .8s 3.6s forwards; }
-.gd.is-dibujando .gd__guias > :nth-child(2) { animation-delay: .15s, 3.6s; }
-.gd.is-dibujando .gd__guias > :nth-child(3) { animation-delay: .3s, 3.6s; }
-.gd.is-dibujando .gd__guias > :nth-child(4) { animation-delay: .45s, 3.6s; }
-.gd.is-dibujando path { animation: gd-trazo 1.3s cubic-bezier(.5,0,.2,1) forwards, gd-relleno .6s forwards; }
-.gd.is-dibujando .gd__rosa { animation-delay: .9s, 2.1s; }
-.gd.is-dibujando .gd__amarillo { animation-delay: 1.15s, 2.35s; }
-.gd.is-dibujando .gd__verde { animation-delay: 1.4s, 2.6s; }
-.gd.is-dibujando .gd__navy { animation-duration: 1.6s, .6s; animation-delay: 1.8s, 3.2s; }
-@keyframes gd-trazo { to { stroke-dashoffset: 0; } }
-@keyframes gd-relleno { to { fill-opacity: 1; stroke-width: 0; } }
-@keyframes gd-guia-fuera { to { opacity: 0; } }
+/* Isotipo de Pindia dibujándose (home.js añade .is-dibujando al entrar en
+   pantalla): se traza el cuerpo, luego el ojo y la boca, y la boca recta se
+   curva en sonrisa coral al final. Se repite cada vez que vuelve a entrar. */
+.pi-draw svg { height: 100%; width: auto; overflow: visible; }
+.pi-draw .ln { fill: none; stroke: var(--tinta); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.pi-draw .ln--smile { stroke: var(--coral); }
+.pi-draw .pi-smile { opacity: 0; }
+.pi-draw.is-dibujando .pi-fondo { animation: pi-trazo 1.4s cubic-bezier(.5,0,.2,1) forwards; }
+.pi-draw.is-dibujando .pi-eye   { animation: pi-trazo .7s cubic-bezier(.5,0,.2,1) 1s forwards; }
+.pi-draw.is-dibujando .pi-mouth { animation: pi-trazo .55s cubic-bezier(.5,0,.2,1) 1.7s forwards, pi-fuera .2s 2.45s forwards; }
+.pi-draw.is-dibujando .pi-smile { animation: pi-trazo .6s cubic-bezier(.5,0,.2,1) 2.45s forwards, pi-dentro .2s 2.45s forwards; }
+@keyframes pi-trazo { to { stroke-dashoffset: 0; } }
+@keyframes pi-fuera { to { opacity: 0; } }
+@keyframes pi-dentro { to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
-  .gd path { stroke-dashoffset: 0; fill-opacity: 1; stroke-width: 0; }
-  .gd__guias { display: none; }
+  .pi-draw .ln { stroke-dashoffset: 0; animation: none !important; }
+  .pi-draw .pi-mouth { opacity: 0; }
+  .pi-draw .pi-smile { opacity: 1; }
 }
 .bx__ventana--asoma { width: 84%; transform: translateY(18%); border: 0; margin-top: auto; }
 
