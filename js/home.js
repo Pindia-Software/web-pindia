@@ -396,7 +396,7 @@
     mouth.style.opacity = 1 - sm; smile.style.opacity = sm;
     if (!MOB) {                       // escritorio: gira a badge «01», escribe HOLA
       const rk = eInOut(clamp((t - ROT[0]) / (ROT[1] - ROT[0])));
-      iso.style.top = lerp(58, 69, rk) + '%';
+      iso.style.top = lerp(58, 80, rk) + '%';
       iso.style.height = lerp(44, 28, rk) + '%';
       iso.style.transform = `translate(-50%,-50%) rotate(${lerp(0, -90, rk)}deg)`;
       const wk = eOut(clamp((t - WRITE[0]) / (WRITE[1] - WRITE[0])));
