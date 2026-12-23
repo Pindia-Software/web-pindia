@@ -36,7 +36,7 @@
     if (r.bottom < 0 || r.top > vh) return;
     /* El bloque de color crece en el primer quinto del recorrido */
     const recorrido = -r.top;
-    if (crece) crece.style.setProperty('--p', clamp(recorrido / (r.height * 0.2)).toFixed(3));
+    intro.style.setProperty('--p', clamp(recorrido / (r.height * 0.2)).toFixed(3));
     /* Movimiento del ejemplo: cada pareja entra por abajo (la derecha un
        poco después), sube a la misma velocidad que el scroll y, en sus
        primeros 0,63 vh de subida, se abre desde el centro hasta el borde. */
