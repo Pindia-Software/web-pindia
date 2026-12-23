@@ -5014,6 +5014,8 @@ main > section:first-child .section__label { color: var(--turquesa); }
 .pn__toggle span:nth-child(2) { top: 45px; }
 .pn__toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
 .pn__toggle[aria-expanded="true"] span:nth-child(2) { transform: translateY(-7.5px) rotate(-45deg); }
+/* Sobre la banda coral del hero el naranja no contrasta: main.js la pinta blanca. */
+.pn__toggle--blanco { color: #fff; }
 
 /* ── Menú a pantalla completa ──────────────────────── */
 .pn-menu {

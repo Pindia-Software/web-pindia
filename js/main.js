@@ -127,9 +127,21 @@
     return true;
   }
   let pendiente = false;
+  /* El toggle es naranja; sobre la banda coral del hero no se ve. Mientras el
+     toggle caiga sobre el slab (coral en escritorio, transparente en móvil), blanco. */
+  function sobreBandaCoral() {
+    const slab = document.querySelector('.ar-hero__slab');
+    if (!slab || getComputedStyle(slab).backgroundColor === 'rgba(0, 0, 0, 0)') return false;
+    const hero = slab.closest('.ar-hero') || slab.parentElement;
+    const hr = hero.getBoundingClientRect();
+    const tr = toggle.getBoundingClientRect();
+    const cy = tr.top + tr.height / 2;
+    return cy >= hr.top && cy <= hr.bottom;
+  }
   function revisar() {
     pendiente = false;
     barra.classList.toggle('es-claro', fondoClaro());
+    toggle.classList.toggle('pn__toggle--blanco', sobreBandaCoral());
   }
   const alScroll = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(revisar); } };
   window.addEventListener('scroll', alScroll, { passive: true });
