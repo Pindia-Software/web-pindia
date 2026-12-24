@@ -224,6 +224,8 @@ La sección siguiente (`.ar-intro--lema`) dice «Amamos las marcas con CARÁCTER
 
 **Safari de iPhone** (24-dic-2026, probado en iOS 26.5): la zona de la barra de estado se tiñe con el elemento fijo que toca el borde superior, no con `theme-color`. `tenirSafari()` (`js/main.js`) crea en táctil la tira `.pn-tinte` (12px, no bajarla) con el color de la sección que hay arriba, y pone en el `<body>` el de la sección de abajo (tiñe la zona de los botones). No dejar otro elemento fijo por encima de ella en el borde superior. En táctil, sobre fondo claro, el logo va en negro y sin velo. Solo se ve por https y en Safari: ni en Chrome ni en su emulador.
 
+**Cierre de los proyectos** (24-dic-2026): tras los tres destacados, un cuarto panel coral, «Y muchos más» (`.ar-proy__panel--mas`), con un muro de capturas cuyas filas se cruzan con el scroll, lleva a `/proyectos/`. El texto del cursor sale de `data-cursor` («Ver más»; por defecto, «Ver caso»); en táctil lo sustituye un botón.
+
 **«qué hacemos»** (24-dic-2026): el círculo blanco que sube sobre las cifras es el borde curvo de la propia sección (`.ar-serv::before`, `--c` lo aplana desde `js/home.js`). No volver a hacerlo con una capa fija aparte: en iPhone se desincronizaba y el texto quedaba sobre el negro.
 
 **Aviso de cookies** (24-dic-2026): panel negro con la voz de la home, sin mascota ni emoji. Rechazar y Aceptar pesan lo mismo; Configurar va como enlace. En los ajustes, las categorías son filas con línea.

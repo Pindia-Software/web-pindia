@@ -25,13 +25,16 @@
   const crece = document.querySelector('[data-crece]');
   const intro = document.querySelector('.ar-intro');
   const caracter = document.getElementById('lema-caracter');
+  const muro = document.querySelector('.ar-proy__muro');
   const clamp = (v) => Math.min(1, Math.max(0, v));
 
   let pendiente = false;
   const pintar = () => {
     pendiente = false;
-    if (reducido || !intro) return;
+    if (reducido) return;
     const vh = innerHeight;
+    if (muro) muro.style.setProperty('--p', Math.max(-1, Math.min(1, muro.parentElement.getBoundingClientRect().top / vh)).toFixed(3));
+    if (!intro) return;
     const r = intro.getBoundingClientRect();
     if (r.bottom < 0 || r.top > vh) return;
     /* El bloque de color crece en el primer quinto del recorrido */
@@ -89,6 +92,7 @@
   const cursor = document.querySelector('.ar-cursor');
   const conRaton = matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (cursor && conRaton && !reducido) {
+    const texto = cursor.textContent.trim();
     let x = -200, y = -200, cx = x, cy = y, activo = false;
     const mover = () => {
       cx += (x - cx) * 0.18; cy += (y - cy) * 0.18;
@@ -99,6 +103,7 @@
     document.querySelectorAll('.ar-proy__panel, .in-galeria__fila a').forEach(panel => {
       panel.addEventListener('pointerenter', (e) => {
         x = cx = e.clientX; y = cy = e.clientY;
+        cursor.firstElementChild.textContent = panel.dataset.cursor || texto;
         activo = true; cursor.classList.add('is-on'); requestAnimationFrame(mover);
       });
       panel.addEventListener('pointermove', (e) => { x = e.clientX; y = e.clientY; });

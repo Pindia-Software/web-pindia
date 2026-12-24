@@ -205,6 +205,20 @@ ul { padding: 0; list-style: none; }
   grid-column: 1 / -1; font-size: clamp(1.15rem, 1.95vw, 2.25rem); letter-spacing: -.04em; line-height: 1.2;
   font-weight: 500; max-width: 40ch;
 }
+/* Cierre: «Y muchos más». Muro de capturas sobre coral; las dos filas se
+   cruzan con el scroll (--p, de 1 a -1, en home.js). */
+.ar-proy__panel--mas { background: var(--coral); color: #000; display: flex; flex-direction: column; gap: clamp(2rem, 5vh, 4rem); }
+.ar-proy__panel.ar-proy__panel--mas::after { content: none; }
+.ar-proy__panel--mas .ar-proy__linea { background: #000; }
+.ar-proy__panel--mas .ar-proy__desc { text-wrap: balance; }
+.ar-proy__muro { flex: 1; min-height: 0; display: grid; align-content: start; gap: clamp(.6rem, 1.2vw, 1.25rem); }
+.ar-proy__muro > span { display: flex; gap: inherit; width: max-content; margin-left: -8vw; transform: translate3d(calc(var(--p, 0) * 7vw), 0, 0); }
+.ar-proy__muro > span + span { margin-left: -26vw; transform: translate3d(calc(var(--p, 0) * -7vw), 0, 0); }
+.ar-proy__muro img { width: 44vw; height: auto; display: block; }
+.ar-proy__mas { display: none; }
+@media (hover: none), (pointer: coarse) {
+  .ar-proy__mas { display: block; order: 4; grid-column: 1 / -1; justify-self: start; margin-top: 1rem; padding: .8rem 1.6rem; border-radius: 999px; background: #000; color: #fff; font-weight: 500; }
+}
 .ar-proy__panel:focus-visible { outline-offset: -6px; }
 
 /* Cursor con texto sobre los proyectos (solo con ratón) */
@@ -668,6 +682,7 @@ ul { padding: 0; list-style: none; }
   .ar-proy__linea { order: 2; margin-top: 1.25rem; }
   .ar-proy__sector { order: 3; margin-top: 1.25rem; }
   .ar-proy__video { object-position: var(--x, 50%) 50%; }
+  .ar-proy__muro img { width: max(78vw, 45vh); }
   /* Scrim de legibilidad: aquí el texto cae sobre el cielo */
   .ar-proy__panel::after { background: linear-gradient(rgba(0 0 0 / .62), rgba(0 0 0 / .45) 40%, rgba(0 0 0 / .12) 65%); }
   .ar-google { grid-template-columns: 1fr; }
