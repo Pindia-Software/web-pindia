@@ -25,10 +25,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225f">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225g">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225f">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225f">
+  <link rel="stylesheet" href="/css/home.css?v=20261225g">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225g">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
     {"@type":"ListItem","position":1,"name":"Inicio","item":"https://pindia.es/"},
@@ -37,7 +37,7 @@
   ]}
   </script>
 </head>
-<body class="in">
+<body class="in in--serv">
 
 <a href="#main" class="skip-link">Saltar al contenido principal</a>
 
@@ -113,12 +113,11 @@
       <div class="ar-intro__texto"><p id="intro-title" class="ar-lema" style="--f:13.6"><i>Tu negocio,</i> <span>en el</span> <strong id="lema-caracter">bolsillo</strong></p></div>
     </section>
 
-  <section class="section diseno-web" aria-labelledby="enfoque-apps-title">
+  <section class="section in-tinta in-cartel" data-nav="tinta" style="--papel:#F8F5EF;--letra:#000" aria-labelledby="enfoque-apps-title">
     <div class="container">
       <div class="diseno-web__split">
 
         <div data-reveal="left">
-          <div class="diseno-web__badge">Nuestro enfoque</div>
           <h2 id="enfoque-apps-title" class="section__headline">Apps que tus clientes<br><span class="text-accent">usan cada día</span></h2>
           <p class="section__sub" style="margin-bottom: var(--sp-8)">
             Una sola app para iOS, Android y Windows, en lugar de tres desarrollos. Multiplataforma con .NET MAUI: una sola base de código, rendimiento nativo y presencia en las tiendas.
@@ -126,27 +125,18 @@
 
           <div class="diseno-web__features">
             <div class="diseno-web__feature">
-              <div class="diseno-web__feature-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-              </div>
               <div>
                 <h3>Una app, todas las plataformas</h3>
                 <p>iOS, Android y Windows con una única base de código y rendimiento nativo.</p>
               </div>
             </div>
             <div class="diseno-web__feature">
-              <div class="diseno-web__feature-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19a4.5 4.5 0 0 0 0-9h-.5A6 6 0 0 0 6 8a5 5 0 0 0-1 9.9"/></svg>
-              </div>
               <div>
                 <h3>Conectada a tu software</h3>
                 <p>Sincronización en la nube e integración con tu web, tu ERP o tus APIs.</p>
               </div>
             </div>
             <div class="diseno-web__feature">
-              <div class="diseno-web__feature-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
-              </div>
               <div>
                 <h3>Pensada para usarse</h3>
                 <p>Diseño intuitivo para equipos de campo, gestión y de cara al cliente.</p>
@@ -167,32 +157,22 @@
     </div>
   </section>
 
-  <section class="section" aria-labelledby="apps-title">
+  <section class="section in-tinta tinta-turquesa" data-nav="tinta" style="--t:6.8" aria-labelledby="apps-title">
     <div class="container">
       <div data-reveal>
-        <span class="in-linea" aria-hidden="true"></span>
         <h2 id="apps-title" class="section__headline">Tu negocio en cualquier dispositivo</h2>
         <p class="section__sub">Desarrollamos aplicaciones nativas y multiplataforma para iOS, Android y Windows. Diseño intuitivo, sincronización en la nube y rendimiento en campo.</p>
       </div>
       <div class="especialidades__grid especialidades__grid--3" style="margin-top:var(--sp-10)" data-reveal-group>
         <article class="service-card">
-          <div class="service-card__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-          </div>
           <h3 class="service-card__title">Apps iOS y Android</h3>
           <p class="service-card__desc">Aplicaciones multiplataforma con .NET MAUI o nativas. Diseño mobile-first, notificaciones push, acceso a cámara, GPS y sensores del dispositivo.</p>
         </article>
         <article class="service-card">
-          <div class="service-card__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-          </div>
           <h3 class="service-card__title">Apps de escritorio Windows</h3>
           <p class="service-card__desc">Aplicaciones Windows con .NET y WPF o WinUI. Integración con sistemas internos, impresoras, lectores y hardware industrial.</p>
         </article>
         <article class="service-card">
-          <div class="service-card__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
           <h3 class="service-card__title">Sincronización offline-first</h3>
           <p class="service-card__desc">Apps que funcionan sin conexión y sincronizan en cuanto hay red. Ideal para equipos de campo, obras y almacenes.</p>
         </article>
@@ -200,32 +180,22 @@
     </div>
   </section>
 
-  <section class="section section--alt" aria-labelledby="api-title">
+  <section class="section in-tinta tinta-negro" style="--t:8.2" aria-labelledby="api-title">
     <div class="container">
       <div data-reveal>
-        <span class="in-linea" aria-hidden="true"></span>
         <h2 id="api-title" class="section__headline">Conectamos todos tus sistemas</h2>
         <p class="section__sub">REST APIs, webhooks e integraciones con ERP, CRM, pasarelas de pago y servicios de terceros. Todos tus sistemas trabajando juntos.</p>
       </div>
       <div class="especialidades__grid especialidades__grid--3" style="margin-top:var(--sp-10)" data-reveal-group>
         <article class="service-card">
-          <div class="service-card__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-          </div>
           <h3 class="service-card__title">REST APIs</h3>
           <p class="service-card__desc">APIs documentadas (Swagger/OpenAPI), versionadas, seguras con JWT/OAuth2 y preparadas para escalar en Azure.</p>
         </article>
         <article class="service-card">
-          <div class="service-card__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-          </div>
           <h3 class="service-card__title">Integraciones ERP/CRM</h3>
           <p class="service-card__desc">Conectamos tu software a medida con SAP, Dynamics, Salesforce, HubSpot y cualquier sistema que tenga API.</p>
         </article>
         <article class="service-card">
-          <div class="service-card__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
-          </div>
           <h3 class="service-card__title">Pasarelas de pago</h3>
           <p class="service-card__desc">Integración con Stripe, Redsys, PayPal y otras pasarelas. Pagos recurrentes, suscripciones y facturación automática.</p>
         </article>
@@ -234,22 +204,23 @@
   </section>
 
   <!-- ── MÁS EN EL BLOG ───────────────────────────────────── -->
-  <section class="section" aria-labelledby="am-blog-title">
-    <div class="container container--sm">
-      <div class="text-center" data-reveal>
-        <span class="in-linea" aria-hidden="true"></span>
-        <h2 id="am-blog-title" class="section__headline">Más sobre apps y APIs en el blog</h2>
+  <section class="in-lecturas" data-nav="tinta" aria-labelledby="am-blog-title">
+      <h2 id="am-blog-title" class="in-lecturas__h">Más sobre apps y APIs en el blog</h2>
+      <div class="in-lecturas__fila">
+        <article class="blog-card tinta-arena">
+          <a href="/blog/posts/app-nativa-hibrida-web/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/app-nativa-hibrida-web/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <h3 class="blog-card__title"><a href="/blog/posts/app-nativa-hibrida-web/">App nativa, híbrida o web: cuál elegir para tu empresa</a></h3>
+        </article>
+        <article class="blog-card tinta-coral">
+          <a href="/blog/posts/cuanto-cuesta-hacer-una-app/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/cuanto-cuesta-hacer-una-app/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <h3 class="blog-card__title"><a href="/blog/posts/cuanto-cuesta-hacer-una-app/">¿Cuánto cuesta hacer una app? Precios y factores en 2026</a></h3>
+        </article>
+        <article class="blog-card tinta-arena">
+          <a href="/blog/posts/integracion-erp-web-empresa/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/integracion-erp-web-empresa/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <h3 class="blog-card__title"><a href="/blog/posts/integracion-erp-web-empresa/">Integrar tu ERP con la web: lo que sí merece la pena automatizar</a></h3>
+        </article>
       </div>
-      <ul class="blog-links" data-reveal-group>
-        <li><a href="/blog/posts/app-nativa-hibrida-web/">App nativa, híbrida o web: cuál elegir para tu empresa
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
-        <li><a href="/blog/posts/cuanto-cuesta-hacer-una-app/">¿Cuánto cuesta hacer una app? Precios y factores en 2026
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
-        <li><a href="/blog/posts/integracion-erp-web-empresa/">Integrar tu ERP con la web: lo que sí merece la pena automatizar
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
-      </ul>
-    </div>
-  </section>
+    </section>
 
   <section class="cta-final" aria-labelledby="cta-apps-title">
     <div class="container" style="position:relative;z-index:1;text-align:center">
@@ -527,8 +498,8 @@
 </div>
 
 <!-- JS (minified) -->
-<script src="/js/main.min.js?v=20261225f" defer></script>
-<script src="/js/home.js?v=20261225f" defer></script>
-<script src="/js/internas.js?v=20261225f" defer></script>
+<script src="/js/main.min.js?v=20261225g" defer></script>
+<script src="/js/home.js?v=20261225g" defer></script>
+<script src="/js/internas.js?v=20261225g" defer></script>
 </body>
 </html>

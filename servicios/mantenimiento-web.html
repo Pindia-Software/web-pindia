@@ -33,10 +33,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225f">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225g">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225f">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225f">
+  <link rel="stylesheet" href="/css/home.css?v=20261225g">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225g">
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -89,7 +89,7 @@
   </script>
 </head>
 
-<body class="in">
+<body class="in in--serv">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -175,11 +175,10 @@
     </section>
 
     <!-- ── ¿QUÉ INCLUYE? ─────────────────────────────────────── -->
-    <section class="section section--alt" aria-labelledby="incluye-title">
+    <section class="section in-tinta tinta-crema" data-nav="tinta" style="--t:6.8" aria-labelledby="incluye-title">
       <div class="container">
 
         <div data-reveal>
-          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="incluye-title" class="section__headline">¿Qué incluye un buen mantenimiento web?</h2>
           <p class="section__sub">Cuatro cosas que no pueden faltar, más las mejoras del día a día. Si tu plan no toca ninguna, no es mantenimiento: es solo una factura.</p>
         </div>
@@ -187,49 +186,31 @@
         <div class="especialidades__grid especialidades__grid--3" data-reveal-group>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 2v6h-6"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 22v-6h6"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/></svg>
-            </div>
             <h3 class="service-card__title">Actualizaciones</h3>
             <p class="service-card__desc">Del CMS, los plugins, PHP o Node y los certificados SSL. Las aplicamos con cuidado y las probamos antes en un entorno de pruebas (staging), para que nada se rompa en la web real.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
-            </div>
             <h3 class="service-card__title">Copias de seguridad</h3>
             <p class="service-card__desc">Diarias y guardadas fuera del servidor. Y comprobamos periódicamente que se pueden restaurar: una copia que nunca se ha probado no sirve de mucho.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-            </div>
             <h3 class="service-card__title">Monitorización</h3>
             <p class="service-card__desc">Te avisamos si la web se cae, va lenta, da un error 500 o un certificado está a punto de caducar. Lo ideal es que nos enteremos nosotros antes que tus clientes.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            </div>
             <h3 class="service-card__title">Soporte con persona real</h3>
             <p class="service-card__desc">Una persona que conoce tu web y a la que puedes llamar cuando algo va mal. Parece obvio, pero es lo que más falla en el mercado: nada de tickets a un correo genérico.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
-            </div>
             <h3 class="service-card__title">Mejoras continuas</h3>
             <p class="service-card__desc">Cambiar un texto, subir una nota de prensa o actualizar un teléfono. Ninguna pyme quiere pedir presupuesto por cada coma, así que cada plan incluye horas al mes para estos cambios.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
-            </div>
             <h3 class="service-card__title">Informe mensual legible</h3>
             <p class="service-card__desc">Cada mes te contamos qué hemos hecho, con un lenguaje que se entiende sin ser técnico.</p>
           </article>
@@ -239,12 +220,11 @@
     </section>
 
     <!-- ── ENFOQUE (bloque destacado) ─────────────────────────── -->
-    <section class="section diseno-web" aria-labelledby="enfoque-mnt-title">
+    <section class="section in-tinta in-cartel" style="--papel:#132C46;--letra:#fff" aria-labelledby="enfoque-mnt-title">
       <div class="container">
         <div class="diseno-web__split">
 
           <div data-reveal="left">
-            <div class="diseno-web__badge">Nuestro enfoque</div>
             <h2 id="enfoque-mnt-title" class="section__headline">Tu web cuidada<br><span class="text-accent">y siempre a punto</span></h2>
             <p class="section__sub" style="margin-bottom: var(--sp-8)">
               Una web no se lanza y se olvida. Actualizamos, hacemos copias que se prueban, vigilamos que esté online y te atiende una persona real, para que nunca se quede sin cuidados.
@@ -252,27 +232,18 @@
 
             <div class="diseno-web__features">
               <div class="diseno-web__feature">
-                <div class="diseno-web__feature-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"/><path d="M1 20v-6h6"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
-                </div>
                 <div>
                   <h3>Actualizada y segura</h3>
                   <p>Todo al día, para que tu web no sea un blanco fácil.</p>
                 </div>
               </div>
               <div class="diseno-web__feature">
-                <div class="diseno-web__feature-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-                </div>
                 <div>
                   <h3>Vigilada y respaldada</h3>
                   <p>Monitorización de uptime y copias de seguridad que sí se restauran.</p>
                 </div>
               </div>
               <div class="diseno-web__feature">
-                <div class="diseno-web__feature-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
-                </div>
                 <div>
                   <h3>Soporte de verdad</h3>
                   <p>Una persona real que responde cuando algo falla. Planes desde 99 €/mes.</p>
@@ -294,10 +265,9 @@
     </section>
 
     <!-- ── RESEÑAS EN GOOGLE ─────────────────────────────────── -->
-    <section class="section section--alt testimonios" aria-labelledby="mw-resenas-title">
+    <section class="section testimonios in-tinta tinta-crema" data-nav="tinta" style="--t:10.4" aria-labelledby="mw-resenas-title">
       <div class="container">
         <div class="text-center" data-reveal>
-          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="mw-resenas-title" class="section__headline">5,0 de 5 en Google</h2>
           <!-- Cinco estrellas de Google con destello (ver .google-estrellas en
                styles.css). Va bajo el título de los bloques de reseñas. -->
@@ -403,11 +373,10 @@
         · Avanzado sin precio → CTA "Solicitar presupuesto" a formulario de contacto
       Posicionamiento premium: no competimos por precio.
     -->
-    <section class="section" id="planes" aria-labelledby="planes-title">
+    <section class="section in-tinta tinta-blanco" id="planes" data-nav="tinta" style="--t:6.8" aria-labelledby="planes-title">
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="planes-title" class="section__headline">Cuánto cuesta el mantenimiento web</h2>
           <p class="section__sub" style="margin-inline:auto">
             Precios claros y cerrados, sin sorpresas. No somos los más baratos: somos los que responden cuando algo se rompe. Elige tu plan y ajustamos los detalles a tu web.
@@ -472,11 +441,10 @@
     </section>
 
     <!-- ── POR QUÉ PINDIA ────────────────────────────────────── -->
-    <section class="section section--alt" aria-labelledby="porq-title">
+    <section class="section in-tinta tinta-turquesa" data-nav="tinta" style="--t:8.2" aria-labelledby="porq-title">
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="porq-title" class="section__headline">Por qué confiarnos tu web</h2>
           <p class="section__sub" style="margin-inline:auto">Mantenemos webs de pymes y empresas industriales en Cantabria, Asturias y País Vasco y tenemos producto propio en marcha.<br><strong>La misma gente que sostiene eso cuida tu web.</strong></p>
         </div>
@@ -484,25 +452,16 @@
         <div class="especialidades__grid especialidades__grid--3" data-reveal-group>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
-            </div>
             <h3 class="service-card__title">Copias que se prueban</h3>
             <p class="service-card__desc">No basta con hacer copias: hay que comprobar que restauran. Lo hacemos de forma periódica, no el día que hay una emergencia.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
             <h3 class="service-card__title">Tu persona de contacto</h3>
             <p class="service-card__desc">Cada cliente tiene alguien que conoce su web. Nada de escalar tickets a un buzón anónimo cuando la tienda está caída un sábado.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            </div>
             <h3 class="service-card__title">Empresa de desarrollo</h3>
             <p class="service-card__desc">No revendemos hosting con otro nombre. Entendemos el código de tu web porque nos dedicamos a escribirlo, también en <a href="/proyectos/trowelapp" style="color:var(--accent)">nuestro propio SaaS</a>.</p>
           </article>
@@ -512,20 +471,21 @@
     </section>
 
     <!-- ── MÁS EN EL BLOG ───────────────────────────────────── -->
-    <section class="section" aria-labelledby="mw-blog-title">
-      <div class="container container--sm">
-        <div class="text-center" data-reveal>
-          <span class="in-linea" aria-hidden="true"></span>
-          <h2 id="mw-blog-title" class="section__headline">Más sobre mantenimiento y rendimiento en el blog</h2>
-        </div>
-        <ul class="blog-links" data-reveal-group>
-          <li><a href="/blog/posts/mantenimiento-web-empresas-cantabria/">Mantenimiento web para empresas: qué incluye y cuánto cuesta de verdad
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
-          <li><a href="/blog/posts/core-web-vitals-que-son/">Core Web Vitals: qué son y por qué una web lenta pierde clientes
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
-          <li><a href="/blog/posts/precio-pagina-web-cantabria/">Cuánto cuesta una página web: precios reales en 2026
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
-        </ul>
+    <section class="in-lecturas" data-nav="tinta" aria-labelledby="mw-blog-title">
+      <h2 id="mw-blog-title" class="in-lecturas__h">Más sobre mantenimiento y rendimiento en el blog</h2>
+      <div class="in-lecturas__fila">
+        <article class="blog-card tinta-coral">
+          <a href="/blog/posts/mantenimiento-web-empresas-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/mantenimiento-web-empresas-cantabria/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <h3 class="blog-card__title"><a href="/blog/posts/mantenimiento-web-empresas-cantabria/">Mantenimiento web para empresas: qué incluye y cuánto cuesta de verdad</a></h3>
+        </article>
+        <article class="blog-card tinta-navy">
+          <a href="/blog/posts/core-web-vitals-que-son/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/core-web-vitals-que-son/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <h3 class="blog-card__title"><a href="/blog/posts/core-web-vitals-que-son/">Core Web Vitals: qué son y por qué una web lenta pierde clientes</a></h3>
+        </article>
+        <article class="blog-card tinta-navy">
+          <a href="/blog/posts/precio-pagina-web-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/precio-pagina-web-cantabria/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <h3 class="blog-card__title"><a href="/blog/posts/precio-pagina-web-cantabria/">Cuánto cuesta una página web: precios reales en 2026</a></h3>
+        </article>
       </div>
     </section>
 
@@ -817,9 +777,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225f" defer></script>
-  <script src="/js/home.js?v=20261225f" defer></script>
-  <script src="/js/internas.js?v=20261225f" defer></script>
+  <script src="/js/main.min.js?v=20261225g" defer></script>
+  <script src="/js/home.js?v=20261225g" defer></script>
+  <script src="/js/internas.js?v=20261225g" defer></script>
 
 </body>
 </html>

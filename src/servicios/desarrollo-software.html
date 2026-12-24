@@ -126,7 +126,7 @@
   </script>
 </head>
 
-<body class="in">
+<body class="in in--serv">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -172,12 +172,11 @@
     <!-- @include in-intro a="Que el programa" b="se adapte a tu" c="empresa" f="14.6" -->
 
     <!-- ── ENFOQUE (bloque destacado) ─────────────────────────── -->
-    <section class="section diseno-web" aria-labelledby="enfoque-sw-title">
+    <section class="section in-tinta in-cartel" data-nav="tinta" style="--papel:#F4F4EF;--letra:#000" aria-labelledby="enfoque-sw-title">
       <div class="container">
         <div class="diseno-web__split">
 
           <div data-reveal="left">
-            <div class="diseno-web__badge">Nuestro enfoque</div>
             <h2 id="enfoque-sw-title" class="section__headline">Software que<br><span class="text-accent">encaja con tu negocio</span></h2>
             <p class="section__sub" style="margin-bottom: var(--sp-8)">
               No adaptamos tu empresa a un programa genérico. Construimos el software que hace exactamente lo que necesitas, sobre .NET y Azure: robusto, escalable y mantenible.
@@ -185,27 +184,18 @@
 
             <div class="diseno-web__features">
               <div class="diseno-web__feature">
-                <div class="diseno-web__feature-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-                </div>
                 <div>
                   <h3>Arquitectura sólida</h3>
                   <p>Código documentado y tuyo, preparado para crecer.</p>
                 </div>
               </div>
               <div class="diseno-web__feature">
-                <div class="diseno-web__feature-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-                </div>
                 <div>
                   <h3>Se integra con todo</h3>
                   <p>Conecta con tu ERP, CRM, pasarelas de pago y los sistemas que ya usas.</p>
                 </div>
               </div>
               <div class="diseno-web__feature">
-                <div class="diseno-web__feature-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-                </div>
                 <div>
                   <h3>Más rentable a medio plazo</h3>
                   <p>Sin licencias por usuario que se disparan. Pagas el desarrollo una vez y el software evoluciona contigo.</p>
@@ -228,77 +218,34 @@
     </section>
 
     <!-- ── TECNOLOGÍAS ───────────────────────────────────────── -->
-    <section class="section section--alt" aria-labelledby="tech-title">
+    <section class="section in-tinta tinta-negro" style="--t:8.2" aria-labelledby="tech-title">
       <div class="container">
 
         <div data-reveal>
-          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="tech-title" class="section__headline">Tecnologías que dominamos</h2>
           <p class="section__sub">Trabajamos con el ecosistema Microsoft de forma nativa. Sin venderte lo que no conocemos.</p>
         </div>
 
-        <div style="display:flex;flex-wrap:wrap;gap:var(--sp-3);margin-top:var(--sp-10)" data-reveal-group aria-label="Tecnologías utilizadas">
-
-          <span style="display:inline-flex;align-items:center;gap:var(--sp-2);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-full);padding:var(--sp-2) var(--sp-5);font-size:var(--text-sm);font-weight:var(--w-md);color:var(--text-1);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            .NET / .NET Core
-          </span>
-
-          <span style="display:inline-flex;align-items:center;gap:var(--sp-2);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-full);padding:var(--sp-2) var(--sp-5);font-size:var(--text-sm);font-weight:var(--w-md);color:var(--text-1);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            C#
-          </span>
-
-          <span style="display:inline-flex;align-items:center;gap:var(--sp-2);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-full);padding:var(--sp-2) var(--sp-5);font-size:var(--text-sm);font-weight:var(--w-md);color:var(--text-1);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            Azure
-          </span>
-
-          <span style="display:inline-flex;align-items:center;gap:var(--sp-2);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-full);padding:var(--sp-2) var(--sp-5);font-size:var(--text-sm);font-weight:var(--w-md);color:var(--text-1);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            SQL Server
-          </span>
-
-          <span style="display:inline-flex;align-items:center;gap:var(--sp-2);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-full);padding:var(--sp-2) var(--sp-5);font-size:var(--text-sm);font-weight:var(--w-md);color:var(--text-1);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            REST APIs
-          </span>
-
-          <span style="display:inline-flex;align-items:center;gap:var(--sp-2);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-full);padding:var(--sp-2) var(--sp-5);font-size:var(--text-sm);font-weight:var(--w-md);color:var(--text-1);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            Blazor
-          </span>
-
-          <span style="display:inline-flex;align-items:center;gap:var(--sp-2);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-full);padding:var(--sp-2) var(--sp-5);font-size:var(--text-sm);font-weight:var(--w-md);color:var(--text-1);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            .NET MAUI
-          </span>
-
-          <span style="display:inline-flex;align-items:center;gap:var(--sp-2);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-full);padding:var(--sp-2) var(--sp-5);font-size:var(--text-sm);font-weight:var(--w-md);color:var(--text-1);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            Entity Framework
-          </span>
-
-          <span style="display:inline-flex;align-items:center;gap:var(--sp-2);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-full);padding:var(--sp-2) var(--sp-5);font-size:var(--text-sm);font-weight:var(--w-md);color:var(--text-1);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            SignalR
-          </span>
-
-          <span style="display:inline-flex;align-items:center;gap:var(--sp-2);background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-full);padding:var(--sp-2) var(--sp-5);font-size:var(--text-sm);font-weight:var(--w-md);color:var(--text-1);">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            Azure DevOps
-          </span>
-
-        </div>
+        <ul class="in-tecs" data-reveal>
+          <li>.NET / .NET Core</li>
+          <li>C#</li>
+          <li>Azure</li>
+          <li>SQL Server</li>
+          <li>REST APIs</li>
+          <li>Blazor</li>
+          <li>.NET MAUI</li>
+          <li>Entity Framework</li>
+          <li>SignalR</li>
+          <li>Azure DevOps</li>
+        </ul>
       </div>
     </section>
 
     <!-- ── TIPOS DE PROYECTO ─────────────────────────────────── -->
-    <section class="section" aria-labelledby="tipos-title">
+    <section class="section in-tinta tinta-turquesa" data-nav="tinta" style="--t:10.4" aria-labelledby="tipos-title">
       <div class="container">
 
         <div data-reveal>
-          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="tipos-title" class="section__headline">Tipos de proyecto</h2>
           <p class="section__sub">Cada empresa tiene necesidades distintas. Estos son los tipos de aplicaciones a medida que más frecuentemente desarrollamos.</p>
         </div>
@@ -306,49 +253,31 @@
         <div class="especialidades__grid especialidades__grid--3" data-reveal-group>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-            </div>
             <h3 class="service-card__title">Aplicaciones desktop</h3>
             <p class="service-card__desc">Software de gestión para Windows con WPF, WinForms o .NET MAUI. ERPs sectoriales, herramientas de producción, paneles de control y aplicaciones de oficina a medida.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            </div>
             <h3 class="service-card__title">Aplicaciones web</h3>
             <p class="service-card__desc">Plataformas web con ASP.NET Core, Blazor o MVC. Portales de cliente, intranets, dashboards de analítica, SaaS y cualquier aplicación que funcione desde el navegador.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-            </div>
             <h3 class="service-card__title">Servicios y APIs</h3>
             <p class="service-card__desc">Microservicios, APIs REST y servicios en background con .NET. Arquitecturas ordenadas, documentadas con Swagger y preparadas para crecer sin romper lo que ya funciona.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
-            </div>
             <h3 class="service-card__title">Integraciones</h3>
             <p class="service-card__desc">Conectamos tu software con ERP, CRM, pasarelas de pago, plataformas de facturación, servicios de terceros y cualquier sistema que ya uses en tu empresa.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
-            </div>
             <h3 class="service-card__title">Cloud Azure</h3>
             <p class="service-card__desc">Migraciones a Azure, arquitecturas serverless, Azure Functions, almacenamiento, bases de datos en la nube y CI/CD con Azure DevOps. Infraestructura que escala contigo.</p>
           </article>
 
           <article class="service-card">
-            <div class="service-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-            </div>
             <h3 class="service-card__title">Apps móviles</h3>
             <p class="service-card__desc">Aplicaciones iOS, Android y Windows con .NET MAUI. Una sola base de código, rendimiento nativo. Ideales para equipos de campo, gestión remota y trabajo en movilidad.</p>
           </article>
@@ -358,11 +287,10 @@
     </section>
 
     <!-- ── TESTIMONIOS ───────────────────────────────────────── -->
-    <section class="section section--alt testimonios" aria-labelledby="test-title">
+    <section class="section testimonios in-tinta tinta-crema" data-nav="tinta" style="--t:10.4" aria-labelledby="test-title">
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="test-title" class="section__headline">Reseñas de clientes</h2>
         </div>
 
@@ -370,7 +298,7 @@
 
           <blockquote class="testimonial-card">
             <p class="testimonial-card__text">
-              "Gran talento técnico y un compromiso diferenciador. Pindia entendió nuestras necesidades desde el primer día y entregó más de lo que esperábamos."
+              «Gran talento técnico y un compromiso diferenciador. Pindia entendió nuestras necesidades desde el primer día y entregó más de lo que esperábamos.»
             </p>
             <footer class="testimonial-card__author">
               <div class="testimonial-card__avatar" aria-hidden="true">JM</div>
@@ -383,7 +311,7 @@
 
           <blockquote class="testimonial-card">
             <p class="testimonial-card__text">
-              "Profesionalidad, capacidad de entrega y talento. El equipo de Pindia ha sido un socio tecnológico de confianza para nosotros."
+              «Profesionalidad, capacidad de entrega y talento. El equipo de Pindia ha sido un socio tecnológico de confianza para nosotros.»
             </p>
             <footer class="testimonial-card__author">
               <div class="testimonial-card__avatar" aria-hidden="true">IC</div>
@@ -396,7 +324,7 @@
 
           <blockquote class="testimonial-card">
             <p class="testimonial-card__text">
-              "Superaron nuestras expectativas con su conocimiento tecnológico y su comunicación clara. Un placer trabajar con un equipo tan comprometido."
+              «Superaron nuestras expectativas con su conocimiento tecnológico y su comunicación clara. Un placer trabajar con un equipo tan comprometido.»
             </p>
             <footer class="testimonial-card__author">
               <div class="testimonial-card__avatar" aria-hidden="true">OG</div>
@@ -412,11 +340,10 @@
     </section>
 
     <!-- ── FAQ ───────────────────────────────────────────────── -->
-    <section class="section" aria-labelledby="faq-title">
+    <section class="section in-tinta tinta-blanco" data-nav="tinta" style="--t:6.8" aria-labelledby="faq-title">
       <div class="container">
 
         <div data-reveal>
-          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="faq-title" class="section__headline">Software a medida: dudas habituales</h2>
           <p class="section__sub">Lo que más nos preguntan antes de arrancar un proyecto de desarrollo a medida.</p>
         </div>
@@ -458,20 +385,21 @@
     </section>
 
     <!-- ── MÁS EN EL BLOG ───────────────────────────────────── -->
-    <section class="section" aria-labelledby="ds-blog-title">
-      <div class="container container--sm">
-        <div class="text-center" data-reveal>
-          <span class="in-linea" aria-hidden="true"></span>
-          <h2 id="ds-blog-title" class="section__headline">Más sobre software a medida en el blog</h2>
-        </div>
-        <ul class="blog-links" data-reveal-group>
-          <li><a href="/blog/posts/software-a-medida/">Software a medida: qué es, para qué sirve y cuánto cuesta
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
-          <li><a href="/blog/posts/erp-a-medida/">ERP a medida: cuándo compensa frente a uno estándar y cuánto cuesta
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
-          <li><a href="/blog/posts/integracion-erp-web-empresa/">Integrar tu ERP con la web: lo que sí merece la pena automatizar
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
-        </ul>
+    <section class="in-lecturas" data-nav="tinta" aria-labelledby="ds-blog-title">
+      <h2 id="ds-blog-title" class="in-lecturas__h">Más sobre software a medida en el blog</h2>
+      <div class="in-lecturas__fila">
+        <article class="blog-card tinta-navy">
+          <a href="/blog/posts/software-a-medida/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/software-a-medida/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <h3 class="blog-card__title"><a href="/blog/posts/software-a-medida/">Software a medida: qué es, para qué sirve y cuánto cuesta</a></h3>
+        </article>
+        <article class="blog-card tinta-turquesa">
+          <a href="/blog/posts/erp-a-medida/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/erp-a-medida/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <h3 class="blog-card__title"><a href="/blog/posts/erp-a-medida/">ERP a medida: cuándo compensa frente a uno estándar y cuánto cuesta</a></h3>
+        </article>
+        <article class="blog-card tinta-arena">
+          <a href="/blog/posts/integracion-erp-web-empresa/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/integracion-erp-web-empresa/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <h3 class="blog-card__title"><a href="/blog/posts/integracion-erp-web-empresa/">Integrar tu ERP con la web: lo que sí merece la pena automatizar</a></h3>
+        </article>
       </div>
     </section>
 

@@ -102,7 +102,8 @@ body.in { background: #fff; color: var(--tinta); }
 
 /* ── Círculo coral con frase ────────────────────────────────── */
 @media (min-width: 721px) and (prefers-reduced-motion: no-preference) {
-  .in-intro + section { margin-top: -100vh; position: relative; z-index: 3; }
+  /* min-height: si fuera más baja que la ventana asomaría por debajo la palabra gigante */
+  .in-intro + section { margin-top: -100vh; min-height: 100vh; position: relative; z-index: 3; }
 }
 
 /* ── Captura que crece hasta ocupar la pantalla ─────────────── */
@@ -172,11 +173,11 @@ body.in { background: #fff; color: var(--tinta); }
 .in .service-card__title { text-wrap: balance; font-size: clamp(1.5rem, 2.3vw, 2.1rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.06; color: var(--tinta); margin: 0; }
 .in .service-card :is(.service-card__desc, h3 + p) { margin-top: .9rem; font-size: clamp(1rem, 1.2vw, 1.12rem); letter-spacing: -.025em; line-height: 1.4; color: #55555a; }
 /* Una coral y una navy por mosaico: el ritmo de color de la home */
-.in .especialidades__grid > .service-card:first-child { background: var(--coral-btn); }
-.in .especialidades__grid > .service-card:nth-child(4):not(:only-child) { background: var(--navy); }
-.in .especialidades__grid > .service-card:is(:first-child, :nth-child(4)) :is(.service-card__title, .service-card__icon svg) { color: #fff; }
-.in .especialidades__grid > .service-card:is(:first-child, :nth-child(4)) p,
-.in .especialidades__grid > .service-card:is(:first-child, :nth-child(4)) p a { color: #fff !important; }
+.in:not(.in--serv) .especialidades__grid > .service-card:first-child { background: var(--coral-btn); }
+.in:not(.in--serv) .especialidades__grid > .service-card:nth-child(4):not(:only-child) { background: var(--navy); }
+.in:not(.in--serv) .especialidades__grid > .service-card:is(:first-child, :nth-child(4)) :is(.service-card__title, .service-card__icon svg) { color: #fff; }
+.in:not(.in--serv) .especialidades__grid > .service-card:is(:first-child, :nth-child(4)) p,
+.in:not(.in--serv) .especialidades__grid > .service-card:is(:first-child, :nth-child(4)) p a { color: #fff !important; }
 
 /* Bloque partido: foto alta a sangre */
 .in .diseno-web__split { gap: clamp(2rem, 6vw, 6rem); align-items: stretch; }
@@ -576,3 +577,92 @@ body.in { background: #fff; color: var(--tinta); }
 
 /* Casilla del formulario: cómoda para el dedo */
 .field__check input[type="checkbox"] { flex: none; width: 1.35rem; height: 1.35rem; accent-color: var(--coral-btn); }
+
+/* ══ Landings de servicio: carteles a una tinta ════════════════════
+   El lenguaje del índice de servicios (in-panel, in-razones): cada sección a
+   sangre con su color, titular gigante negro y filas en serif. Sin tarjetas,
+   iconos ni rayas entre secciones. En el HTML: in-tinta + tinta-* da el color
+   (--papel, --letra) y --t el cuerpo del titular en vw. */
+.in :is(.tinta-blanco, .tinta-crema, .tinta-negro) { --papel: #fff; --letra: #000; }
+.in .tinta-crema { --papel: #EFEEEA; }
+.in .tinta-negro { --papel: #000; --letra: #fff; }
+.in--serv .in-tinta.in-tinta.in-tinta { margin: 0; padding-block: clamp(5rem, 10vw, 10rem) clamp(4rem, 8vw, 8rem) !important; background: var(--papel); color: var(--letra); --tinta: var(--letra); --text-1: var(--letra); --text-2: var(--letra); --text-3: var(--letra); }
+.in--serv .in-tinta .container { max-width: none; }
+.in--serv .in-tinta .section__headline { max-width: none; font-size: calc(var(--t, 6) * 1vw); letter-spacing: -.065em; line-height: .86; color: inherit; }
+.in--serv .in-tinta .section__headline ~ p, .in--serv .in-tinta p { color: inherit !important; }
+.in--serv .in-tinta .section__sub { width: 50%; max-width: none !important; margin: clamp(1.75rem, 4vw, 3.5rem) 0 0 auto !important; font-size: clamp(1.25rem, 2vw, 1.9rem); letter-spacing: -.035em; line-height: 1.2; }
+.in--serv .in-tinta p a:not(.btn) { color: inherit !important; text-decoration: underline; text-underline-offset: .15em; }
+/* Texto corrido: a dos columnas grandes */
+.in--serv .in-tinta:not(.in-cartel) [data-reveal] > .section__headline ~ p:not(.section__sub) { max-width: none !important; font-size: clamp(1.1rem, 1.45vw, 1.4rem) !important; line-height: 1.42 !important; letter-spacing: -.02em; }
+@media (min-width: 900px) {
+  .in.in--serv .in-tinta:not(.in-cartel) [data-reveal]:has(> .section__headline ~ p:not(.section__sub)) { columns: 2; column-gap: clamp(2rem, 5vw, 5rem); }
+  .in.in--serv .in-tinta:not(.in-cartel) [data-reveal]:has(> .section__headline ~ p:not(.section__sub)) > .section__headline { column-span: all; margin-bottom: clamp(2.5rem, 6vw, 6rem); }
+  .in.in--serv .in-tinta:not(.in-cartel) [data-reveal] > .section__headline ~ p:not(.section__sub) { break-inside: avoid; margin-top: 0 !important; padding-bottom: 1.5rem; }
+}
+.in--serv .in-lecturas { color: #000; }
+.in--serv .in-lecturas__h { max-width: 17ch; text-wrap: balance; }
+/* De tarjetas a filas */
+.in--serv .especialidades__grid:has(> .service-card) { display: block; margin-top: clamp(3.5rem, 8vw, 8rem) !important; }
+.in.in--serv .especialidades__grid > .service-card.service-card:nth-child(n) { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; align-items: start; min-height: 0; padding: clamp(1.5rem, 2.6vw, 2.5rem) 0; border-top: 2px solid; background: none; color: inherit; }
+.in--serv .service-card .service-card__title { font-family: var(--serif); font-weight: 400; font-size: clamp(2.1rem, 4.4vw, 4.6rem); letter-spacing: -.045em; line-height: .92; color: inherit !important; }
+.in--serv .service-card.service-card > p { margin: 0 !important; max-width: 46ch; font-size: clamp(1.05rem, 1.25vw, 1.2rem) !important; line-height: 1.45; }
+/* Foto a sangre: ocupa media pantalla y la sección toma su color */
+.in--serv .in-cartel.in-cartel.in-cartel.in-cartel { padding: 0 !important; overflow: clip; /* la foto entra desde la derecha */ }
+.in--serv .in-cartel .container { padding: 0; }
+.in--serv .in-cartel .diseno-web__split { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+.in--serv .in-cartel .diseno-web__split > :first-child { display: flex; flex-direction: column; justify-content: center; min-height: 100vh; padding: 7rem clamp(1.5rem, 3vw, 3.5rem) clamp(3rem, 6vh, 5rem) var(--pad); }
+.in--serv .in-cartel .diseno-web__split > :last-child { position: relative; }
+.in--serv .in-cartel .in-foto { position: absolute; inset: 0; min-height: 0; -webkit-mask: linear-gradient(to right, transparent, #000 22%); mask: linear-gradient(to right, transparent, #000 22%); }
+.in--serv .in-cartel .section__headline { font-size: clamp(2.6rem, 5vw, 6rem); line-height: .9; }
+.in--serv .in-cartel .section__sub { width: auto; margin: 1.5rem 0 1.75rem !important; font-size: clamp(1.1rem, 1.4vw, 1.4rem); line-height: 1.32; max-width: 36ch !important; }
+.in--serv .in-cartel .diseno-web__features { gap: 0; }
+.in--serv .in-cartel .diseno-web__feature { padding-block: .85rem; border-top: 2px solid; }
+.in--serv .in-cartel .diseno-web__feature h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.6rem, 2.1vw, 2.2rem); letter-spacing: -.035em; line-height: 1; color: inherit; }
+.in--serv .in-cartel .diseno-web__feature p { margin-top: .4rem; }
+.in--serv .in-cartel .cta-note { margin: .9rem 0 0; }
+.in--serv .in-cartel .diseno-web__features + div { margin-top: 1.5rem !important; }
+.in--serv .in-tinta .btn--secondary { border-color: currentColor; background: none; color: inherit; }
+.in--serv .project-card .project-card__tag { padding: 0; background: none; border: 0; color: #000; }
+.in--serv .project-card .project-card__tags { gap: 1rem; }
+/* Tecnologías: la lista es el cartel */
+.in-tecs { display: flex; flex-wrap: wrap; gap: .1em .42em; margin: clamp(3rem, 6vw, 6rem) 0 0; padding: 0; list-style: none; font-family: var(--serif); font-size: clamp(2.3rem, 6.4vw, 7rem); letter-spacing: -.045em; line-height: 1; }
+.in-tecs li:nth-child(4n+1) { color: var(--coral); }
+/* Opiniones sin tarjeta: la cita en grande */
+.in--serv .testimonios__grid { display: block; margin-top: clamp(3rem, 6vw, 6rem); }
+.in--serv .testimonial-card { display: grid; grid-template-columns: 1fr 2fr; gap: 1.5rem 2rem; margin: 0; padding: clamp(1.75rem, 3vw, 3rem) 0; background: none; border: 0; border-top: 2px solid; border-radius: 0; transform: none !important; }
+.in--serv .testimonial-card::before { display: none; }
+.in--serv .testimonial-card__text { order: 1; margin: 0; font-family: var(--serif); font-style: normal; font-size: clamp(1.5rem, 2.7vw, 2.9rem); letter-spacing: -.03em; line-height: 1.08; text-wrap: pretty; }
+.in--serv .testimonial-card__author { align-items: flex-start; }
+.in--serv .testimonial-card__name { font-style: normal; }
+/* Precios: tres columnas y la cifra de cartel */
+.in--serv .price-card.price-card { background: #EFEEEA; }
+.in--serv .price-card.is-featured.is-featured { background: #000; --text-1: #fff; --text-2: #fff; --text-3: #fff; color: #fff; }
+.in--serv .price-card .price-card__price { font-size: clamp(4rem, 8vw, 8.5rem); font-weight: 800; letter-spacing: -.07em; line-height: .9; }
+/* Dudas */
+.in--serv .faq-accordion { margin-top: clamp(3rem, 6vw, 6rem); }
+.in--serv .faq-item.faq-item.faq-item { border: 0; border-top: 2px solid #000; }
+.in--serv .faq-item .faq-item__q { font-family: var(--serif); font-weight: 400; font-size: clamp(1.6rem, 3vw, 3.1rem); letter-spacing: -.035em; line-height: 1; color: inherit; }
+.in--serv .faq-item .faq-item__a p { margin-left: 50%; max-width: 46ch; }
+.in--serv .faq-pie.faq-pie { margin-top: 0; padding: clamp(1.75rem, 3vw, 3rem) 0 0; background: none; border-top: 2px solid #000; }
+/* Proceso */
+.in.in--serv .proceso.proceso { margin: 0; }
+.in--serv .proceso .container { max-width: none; }
+.in--serv .proceso .section__headline { max-width: none; font-size: 8.2vw; letter-spacing: -.065em; line-height: .86; }
+.in--serv .proceso .section__sub { width: 50%; max-width: none; margin: clamp(1.75rem, 4vw, 3.5rem) 0 0 auto !important; color: #fff; }
+.in--serv .proceso__steps, .in--serv .proceso .step-card { border-color: #fff; border-width: 2px; }
+.in--serv .step-card .step-card__body h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.1rem, 4.4vw, 4.6rem); line-height: .92; }
+@media (max-width: 899px) {
+  .in--serv .in-tinta .section__headline { font-size: calc(clamp(8.6, var(--t, 6) * 1.35, 12.5) * 1vw); line-height: .9; }
+  .in--serv :is(.in-tinta, .proceso) .section__sub { width: auto; }
+  .in--serv .in-cartel .diseno-web__split { grid-template-columns: 1fr; }
+  .in--serv .in-cartel .diseno-web__split > :first-child { min-height: 0; padding: 5.5rem var(--pad) 1rem; }
+  .in--serv .in-cartel .section__headline { font-size: 11.5vw; }
+  .in--serv .in-cartel .in-foto { position: static; display: block; height: auto; aspect-ratio: 1; -webkit-mask: linear-gradient(transparent, #000 14%); mask: linear-gradient(transparent, #000 14%); }
+  .in--serv .proceso .section__headline { font-size: 11vw; }
+}
+@media (max-width: 720px) {
+  .in.in--serv .especialidades__grid > .service-card.service-card:nth-child(n), .in--serv .testimonial-card { grid-template-columns: 1fr; row-gap: .9rem; }
+  .in--serv .faq-item .faq-item__a p { margin-left: 0; }
+}
+/* La fila de reseñas sale justo hasta el borde: su margen es el relleno de la página */
+@media (max-width: 1023px) { .in .spread { margin-inline: calc(var(--pad) * -1); padding-inline: var(--pad); scroll-padding-inline: var(--pad); } }
