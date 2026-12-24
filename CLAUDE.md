@@ -218,6 +218,8 @@ Fondo crema, línea pequeña del titular en negro, el resto de la letra navy y e
 
 La sección siguiente (`.ar-intro--lema`) dice «Amamos las marcas con CARÁCTER» sobre el círculo coral; CARÁCTER crece con el scroll al salir (`js/home.js`). Las landings de servicios usan lo mismo con `in-intro`: `a` cursiva, `b` línea, `c` palabra gigante y `f` su cuerpo (más grande cuanto más corta la palabra; una sola palabra, porque al crecer un espacio deja la pantalla vacía). Sin fotos.
 
+**En móvil, las mismas animaciones que en escritorio** (24-dic-2026): el círculo coral se abre, los proyectos se apilan a pantalla completa (no volver al carrusel horizontal) y los carteles de `/servicios/` se quedan fijos con su pausa. Los vídeos de proyectos tienen versión vertical para móvil (`caso-*-movil.mp4`, 480x720, recorte del original); si se cambia un vídeo, regenerarla. `--x` encuadra el póster.
+
 ## Páginas interiores (24-dic-2026)
 
 Todas menos la home llevan `<body class="in">` y siguen su lenguaje: `css/home.css` + `css/internas.css`, `js/home.js` + `js/internas.js` (se sirven sin minificar).

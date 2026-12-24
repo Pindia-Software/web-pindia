@@ -37,12 +37,11 @@
     /* El bloque de color crece en el primer quinto del recorrido */
     const recorrido = -r.top;
     intro.style.setProperty('--p', clamp(recorrido / (r.height * 0.2)).toFixed(3));
-    /* El fondo es crema hasta que el círculo tapa el logo; en móvil no hay círculo */
-    const nav = innerWidth > 720 && recorrido / (r.height * 0.2) < 0.75 ? 'tinta' : 'oscuro';
+    /* El fondo es crema hasta que el círculo tapa el logo; también en móvil */
+    const nav = recorrido / (r.height * 0.2) < 0.75 ? 'tinta' : 'oscuro';
     if (intro.dataset.nav !== nav) { intro.dataset.nav = nav; dispatchEvent(new Event('scroll')); }
     /* La palabra gigante crece al salir de la sección hasta desbordar la
-       pantalla, y de paso se va al centro. En móvil no hay proyectos
-       subiendo por encima, así que termina antes de soltarse. */
+       pantalla, y de paso se va al centro. */
     if (caracter) {
       const fin = r.height - vh, ini = vh * 0.8;
       const q = clamp((recorrido - ini) / (fin - ini));
@@ -58,14 +57,19 @@
   pintar();
 
   /* Vídeos de los proyectos: se cargan al acercarse y solo corren en
-     pantalla. En móvil y con movimiento reducido se queda el fotograma. */
+     pantalla. En móvil, la versión vertical (…-movil.mp4), que pesa mucho
+     menos. Con movimiento reducido o ahorro de datos queda el fotograma. */
   const videosProy = [...document.querySelectorAll('.ar-proy__video')];
   const movil = matchMedia('(max-width: 767px)').matches;
-  if (videosProy.length && !reducido && !movil && 'IntersectionObserver' in window) {
+  if (videosProy.length && !reducido && !(navigator.connection && navigator.connection.saveData) && 'IntersectionObserver' in window) {
     const io = new IntersectionObserver((entradas) => {
       entradas.forEach(({ target: v, isIntersecting }) => {
         if (isIntersecting) {
-          if (!v.src) v.src = v.dataset.src;
+          if (!v.src) {
+            v.src = movil ? v.dataset.src.replace('.mp4', '-movil.mp4') : v.dataset.src;
+            /* El vertical ya viene encuadrado; --x solo coloca el fotograma */
+            if (movil) v.addEventListener('loadeddata', () => v.style.setProperty('--x', '50%'), { once: true });
+          }
           v.play().catch(() => {});
         } else {
           v.pause();

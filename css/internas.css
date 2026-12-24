@@ -101,7 +101,7 @@ body.in { background: #fff; color: var(--tinta); }
 .in-asoma.is-visto { opacity: 1; transform: none; }
 
 /* ── Círculo coral con frase ────────────────────────────────── */
-@media (min-width: 721px) and (prefers-reduced-motion: no-preference) {
+@media (prefers-reduced-motion: no-preference) {
   /* min-height: si fuera más baja que la ventana asomaría por debajo la palabra gigante */
   .in-intro + section { margin-top: -100vh; min-height: 100vh; position: relative; z-index: 3; }
 }
@@ -258,7 +258,7 @@ body.in { background: #fff; color: var(--tinta); }
 .in-panel--todo .in-panel__h { font-size: min(var(--t) * 1vw, 17vh); }
 /* Pausa de lectura: cada cartel se queda quieto este tramo de scroll antes de
    que suba el siguiente. Subir el valor alarga la pausa. */
-@media (min-width: 721px) and (prefers-reduced-motion: no-preference) {
+@media (prefers-reduced-motion: no-preference) {
   .in-panel + .in-panel { margin-top: 90vh; }
   .in-paneles::after { content: ''; display: block; height: 30vh; } /* el último sale despacio de por sí */
 }
@@ -412,8 +412,18 @@ body.in { background: #fff; color: var(--tinta); }
   .in .pagination__page { min-width: 1.75rem; padding-inline: .2rem; }
   .in-escena { height: auto; padding-top: 2.5rem; }
   .in-escena__fijo { position: static; height: auto; }
-  .in-escena__img { height: auto; transform: scale(calc(.88 + .12 * var(--p))); }
+  .in-escena__img { height: auto; transform: scale(calc(.62 + .38 * var(--p))); }
 }
+@media (max-width: 720px), (max-width: 1024px) and (orientation: portrait) {
+  /* Se apilan igual que en escritorio; la foto llena lo que deja el texto */
+  .in-panel { justify-content: flex-start; padding: 6rem var(--pad) 0; }
+  .in-panel__h { font-size: calc(var(--t) * 1.02vw); }
+  .in-panel .in-panel__pie { align-self: flex-start; margin-top: 1.5rem; }
+  .in-panel .in-panel__img { order: 1; flex: 1; position: relative; inset: auto; width: calc(100% + 2 * var(--pad)); height: 0; min-height: 0; object-fit: cover; object-position: 50% 100%; margin: 0 calc(var(--pad) * -1); transform: translateY(calc((1 - var(--p, 1)) * 20%)); -webkit-mask: linear-gradient(transparent, #000 15%); mask: linear-gradient(transparent, #000 15%); }
+  .in-panel .in-panel__img:is(.in-panel__img--seo-2, .in-panel__img--software-3) { align-self: center; width: auto; max-width: 100%; margin: 0; -webkit-mask: linear-gradient(transparent, #000 4%), linear-gradient(to right, transparent, #000 18%, #000 82%, transparent); mask: linear-gradient(transparent, #000 4%), linear-gradient(to right, transparent, #000 18%, #000 82%, transparent); -webkit-mask-composite: source-in; mask-composite: intersect; }
+}
+/* Móvil apaisado: que el botón no se corte */
+@media (max-width: 1024px) and (max-height: 480px) { .in-panel { padding-top: 3rem; } }
 @media (max-width: 720px) {
   .in .proyectos__grid { grid-template-columns: 1fr; }
   .in .proyectos__grid > :first-child .project-card__thumb { aspect-ratio: 16 / 10 !important; }
@@ -425,11 +435,6 @@ body.in { background: #fff; color: var(--tinta); }
   .in .especialidades__grid > :last-child:nth-child(odd) { grid-column: auto; }
   .in .service-card { min-height: 220px; }
   .in .step-card__body, .in .step-card:has(.step-card__num) { grid-template-columns: 1fr; gap: .75rem; }
-  .in-panel { position: relative; height: auto; min-height: 0; padding: 4rem var(--pad) 0; }
-  .in-panel__h { font-size: calc(var(--t) * 1.02vw); }
-  .in-panel .in-panel__pie { align-self: flex-start; margin-top: 1.5rem; }
-  .in-panel .in-panel__img { order: 1; position: relative; inset: auto; width: calc(100% + 2 * var(--pad)); height: 105vw; object-fit: cover; object-position: 50% 100%; margin: 0 calc(var(--pad) * -1); transform: none; -webkit-mask: linear-gradient(transparent, #000 15%); mask: linear-gradient(transparent, #000 15%); }
-  .in-panel .in-panel__img:is(.in-panel__img--seo-2, .in-panel__img--software-3) { height: 124vw; -webkit-mask-image: linear-gradient(transparent, #000 4%); mask-image: linear-gradient(transparent, #000 4%); }
   .in-razones__sub { width: auto; }
   .in-razones__fila { grid-template-columns: 1fr; gap: 1rem; }
   .in-lecturas__fila { grid-template-columns: 1fr; }
@@ -447,6 +452,8 @@ body.in { background: #fff; color: var(--tinta); }
   .in-escena__fijo { position: relative; }
   .in-panel { position: relative; }
 }
+
+@media (max-width: 720px) and (prefers-reduced-motion: no-preference) { .in-panel + .in-panel { margin-top: 55vh; } }
 
 /* Coral de relleno con texto blanco encima: el tono de los botones */
 .in :is(.blog-filter.is-active, .pagination__page--current) { background: var(--coral-btn); color: #fff; }

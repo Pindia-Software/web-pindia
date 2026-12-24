@@ -5174,7 +5174,7 @@ html.pn-bloqueado { overflow: hidden; }
 
 /* ── Móvil ─────────────────────────────────────────── */
 @media (max-width: 767px) {
-  .pn__logo img { height: 56px; }
+  .pn__logo img { height: 78px; }
   .pn__toggle { width: 68px; height: 68px; top: calc((var(--nav-h) - 68px) / 2); }
   .pn__toggle span { left: 10px; right: 10px; height: 4px; }
   .pn__toggle span:nth-child(1) { top: 26px; }

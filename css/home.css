@@ -471,7 +471,7 @@ ul { padding: 0; list-style: none; }
 }
 .bx__ventana--asoma { width: 84%; transform: translateY(18%); border: 0; margin-top: auto; }
 
-.bx--e { justify-content: space-between; }
+.bx--e { justify-content: space-between; gap: 2rem; }
 .bx__panel { background: #fff; border: 1px solid #e2e2e2; border-radius: var(--r-md); padding: clamp(1rem, 1.6vw, 1.5rem); }
 .bx__cajas { display: flex; align-items: center; gap: .6rem; margin-bottom: 1rem; }
 .bx__cajas span { width: 46px; height: 46px; display: grid; place-items: center; background: #5f5f64; color: #fff; border-radius: var(--r-sm); }
@@ -651,6 +651,7 @@ ul { padding: 0; list-style: none; }
 
 /* ── Responsive ─────────────────────────────────────────────── */
 @media (max-width: 1024px) {
+  .ar-proy__txt { padding-top: 7.5rem; }
   .ar-resenas__fila { grid-template-columns: 1fr 1fr; }
   .ar-res--foto { grid-row: auto; grid-column: 1 / -1; min-height: 420px; }
   .ar-serv__fila { grid-template-columns: 1fr 1fr; }
@@ -663,33 +664,16 @@ ul { padding: 0; list-style: none; }
 
 @media (max-width: 720px) {
   .ar-gigante { white-space: normal; }
-  .ar-intro { height: 260vh; }
-  .ar-intro__img { width: calc(80vw + 20vw * var(--p)); height: calc(50vh + 50vh * var(--p)); }
-  .ar-intro__img, .ar-intro__texto { clip-path: none; }
-  /* En móvil el texto del proyecto va abajo, sobre un scrim de legibilidad
-     (excepción funcional, como .vcard__label), y no choca con el logo. */
-  /* En móvil los proyectos son un carrusel horizontal: cada tarjeta ocupa
-     casi toda la pantalla con la imagen a sangre, y asoma la siguiente
-     para que se vea que hay más. El texto va abajo, sobre un scrim de
-     legibilidad (excepción funcional, como .vcard__label). */
-  .ar-proy {
-    margin-top: 0; background: #000;
-    display: flex; gap: 10px; overflow-x: auto; overscroll-behavior-x: contain;
-    scroll-snap-type: x mandatory; scroll-padding-inline: 1.25rem;
-    padding: 4.5rem 1.25rem 2.5rem; scrollbar-width: none;
-  }
-  .ar-proy::-webkit-scrollbar { display: none; }
-  .ar-proy__panel {
-    position: relative; flex: 0 0 88vw; height: min(78svh, 680px);
-    scroll-snap-align: start; border-radius: var(--r-md);
-    display: flex; flex-direction: column; justify-content: flex-end;
-  }
-  .ar-proy__panel::after { background: linear-gradient(to top, rgba(0 0 0 / .78) 0%, rgba(0 0 0 / .35) 38%, rgba(0 0 0 / 0) 60%); }
-  .ar-proy__txt { grid-template-columns: 1fr; row-gap: .4rem; padding: 0 1.25rem 1.5rem; }
-  .ar-proy__nombre { font-size: clamp(2.1rem, 10vw, 3rem); line-height: 1; }
-  .ar-proy__sector { order: -1; font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
-  .ar-proy__desc { font-size: 1.05rem; max-width: 26ch; }
-  .ar-proy__linea { display: none; }
+  /* Proyectos: apilados a pantalla completa, como en escritorio. El sector
+     baja a la segunda línea, con su raya. */
+  .ar-proy__txt { grid-template-columns: 1fr auto; row-gap: .6rem; padding: 6.5rem 1.25rem 0; }
+  .ar-proy__nombre { grid-column: 1 / -1; font-size: clamp(2.6rem, 12.5vw, 4rem); line-height: .98; text-wrap: balance; }
+  .ar-proy__desc { order: 1; max-width: 22ch; font-size: 1.3rem; }
+  .ar-proy__linea { order: 2; margin-top: 1.25rem; }
+  .ar-proy__sector { order: 3; margin-top: 1.25rem; }
+  .ar-proy__video { object-position: var(--x, 50%) 50%; }
+  /* Scrim de legibilidad: aquí el texto cae sobre el cielo */
+  .ar-proy__panel::after { background: linear-gradient(rgba(0 0 0 / .62), rgba(0 0 0 / .45) 40%, rgba(0 0 0 / .12) 65%); }
   .ar-revela { margin-top: -80vh; }
   .ar-logros { padding-bottom: 2rem; }
   .ar-google { grid-template-columns: 1fr; }
@@ -703,6 +687,10 @@ ul { padding: 0; list-style: none; }
   .bx--b { min-height: 300px; }
   .bx--d { min-height: 560px; }
   .bx__logo { height: 210px; }
+  .bx--e { padding-block: 1.5rem 2.25rem; }
+  .bx--e .bx__panel { padding: 1.5rem; }
+  .bx--e .bx__cajas { flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .bx--e .bx__cajas b { flex-basis: 100%; margin: .5rem 0 0; }
   .bx--dato { min-height: 230px; padding-inline: .75rem; }
   .bx--h { padding-top: 2rem; }
   .bx__h { font-size: 2rem; }
@@ -720,10 +708,11 @@ ul { padding: 0; list-style: none; }
   /* Cabecera en móvil: se esconde al bajar y vuelve al subir, con fondo
      para que el logo no quede encima del texto. */
   .pn, .pn__toggle { transition: transform .35s var(--ease), background-color .3s; }
-  .pn__bar { height: 64px; }
-  .pn__logo img { height: 52px; }
-  .pn__toggle { top: -8px; }
-  .pn.is-oculta, .pn.is-oculta ~ .pn__toggle { transform: translateY(-110%); }
+  .pn__bar { height: 84px; }
+  .pn__logo { margin-left: -4px; }
+  .pn__logo img { height: 78px; }
+  .pn__toggle { top: 4px; }
+  .pn.is-oculta, .pn.is-oculta ~ .pn__toggle { transform: translateY(-130%); }
   .wa { transition: transform .35s ease, opacity .35s ease; }
   .wa.is-oculta { transform: translateY(140%); opacity: 0; pointer-events: none; }
   .wa.is-oculta > * { pointer-events: none; }
@@ -812,10 +801,6 @@ ul { padding: 0; list-style: none; }
   .ar-res { flex: 0 0 84%; scroll-snap-align: start; min-height: 420px; }
   .ar-res--foto { min-height: 420px; }
 
-  .ar-intro { height: 380svh; }
-  .ar-intro__fijo, .ar-intro__texto { height: 100svh; }
-  .ar-intro__texto { margin-top: -100svh; }
-  .ar-intro__img { width: 100vw; height: 100svh; border-radius: 0; }
 }
 
 /* ===========================================================================
@@ -907,7 +892,7 @@ ul { padding: 0; list-style: none; }
 .ar-lema span{justify-self:end;font-size:calc(var(--u)*6.6);margin-top:calc(var(--u)*1.4)}
 .ar-lema strong{font-weight:inherit;color:#000;font-size:calc(var(--u)*var(--f,13.4));margin-top:calc(var(--u)*4)}
 @media(max-width:720px){
-  .ar-intro--lema{--u:1.26vw;height:300svh}
+  .ar-intro--lema{--u:1.26vw}
   .ar-intro--lema .ar-intro__texto{place-items:center;padding-top:0}
 }
 /* Va al final: las reglas de móvil de .ar-intro sacaban la frase de la pantalla */
