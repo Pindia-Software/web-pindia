@@ -18,7 +18,7 @@ El **desarrollo ecommerce** no es montar una web con carrito. Es construir el si
 
 Esa es la razón por la que los proyectos de tienda online se tuercen más que los de web corporativa. Una web corporativa que falla da mala imagen. Un ecommerce que falla pierde pedidos, y a veces los pierde sin que nadie se entere hasta que cuadras el mes.
 
-Somos una empresa de [desarrollo web a medida](https://pindia.es/servicios/diseno-web), así que vamos a contar cómo es el proyecto por dentro: qué se decide en cada fase, dónde se rompen, y qué separa a un equipo que ha montado tiendas de uno que ha montado webs.
+Somos una empresa de [desarrollo de tiendas online](https://pindia.es/servicios/tienda-online), así que vamos a contar cómo es el proyecto por dentro: qué se decide en cada fase, dónde se rompen, y qué separa a un equipo que ha montado tiendas de uno que ha montado webs.
 
 ## Los tres caminos del desarrollo ecommerce
 

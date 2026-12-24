@@ -16,7 +16,7 @@ draft: false
 
 Montar una tienda online cuesta **desde unos 1.500 € sobre una plataforma estándar** y **desde unos 6.000 € a medida**. Pero ese número es el que menos importa, y es justo el único que casi todo el mundo compara.
 
-Un ecommerce no se paga una vez: se paga cada mes y en cada venta, y ese reparto cambia mucho según vayas con una plataforma cerrada o con [desarrollo a medida](https://pindia.es/servicios/diseno-web). Comisión de la pasarela, cuota de la plataforma, aplicaciones de pago, transporte, devoluciones y un mantenimiento más caro que el de una web normal. Este artículo pone números a las dos partes, porque la decisión sensata sale de sumarlas.
+Un ecommerce no se paga una vez: se paga cada mes y en cada venta, y ese reparto cambia mucho según vayas con una plataforma cerrada o con una [tienda online a medida](https://pindia.es/servicios/tienda-online). Comisión de la pasarela, cuota de la plataforma, aplicaciones de pago, transporte, devoluciones y un mantenimiento más caro que el de una web normal. Este artículo pone números a las dos partes, porque la decisión sensata sale de sumarlas.
 
 ## Cuánto cuesta desarrollar una tienda online
 

@@ -33,10 +33,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225m">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225n">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225m">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225m">
+  <link rel="stylesheet" href="/css/home.css?v=20261225n">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225n">
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -85,6 +85,64 @@
         "lowPrice": "99",
         "offerCount": "3"
       }
+  }
+  </script>
+
+  <!-- Schema: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Cuánto cuesta el mantenimiento de una página web?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nuestro plan Básico cuesta 99 € al mes y el Estándar, 199 € al mes. Si tienes una tienda online o una web con integraciones, preparamos un presupuesto a medida."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Podéis mantener una web que no habéis hecho vosotros?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Antes revisamos en qué estado está: qué versión usa, qué extensiones lleva y si hay copias que funcionen. Si hay algo que arreglar antes de empezar, te lo decimos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Es obligatorio contratar mantenimiento?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Pero una web hecha con un gestor de contenidos necesita actualizaciones, y alguien tiene que hacerlas. Si lo vas a llevar tú, te contamos qué revisar y cada cuánto."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué diferencia hay entre mantenimiento y hosting?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El hosting es el sitio donde está alojada la web. El mantenimiento es el trabajo de tenerla actualizada, vigilada y con copias. Muchas cuotas muy baratas solo cubren lo primero."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Los cambios de textos y fotos están incluidos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El plan Estándar incluye 4 horas de cambios al mes. Cuéntanos cuántos sueles hacer y te decimos qué plan te encaja."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Y si mi web ya no da más de sí?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Te lo diremos antes de cobrarte por cuidarla. A veces compensa más un rediseño web que seguir parcheando."
+        }
+      }
+    ]
   }
   </script>
 </head>
@@ -155,8 +213,8 @@
           </ol>
         </nav>
         <div>
-          <span class="ar-hero__kick">Mantenimiento web · Empresas</span>
-          <h1 id="page-hero-title" class="ar-hero__title in-titular"><span class="in-gigante">Mantenimiento</span> <span class="in-titular__linea in-titular__cola">web que no te deja tirado</span></h1>
+          <h1 id="page-hero-title" class="ar-hero__kick">Mantenimiento web para empresas</h1>
+          <p class="ar-hero__title in-titular"><span class="in-gigante">Mantenimiento</span> <span class="in-titular__linea in-titular__cola">web que no te deja tirado</span></p>
           <p class="ar-hero__sub">
             Tu web es software, y como cualquier software se rompe si nadie la cuida. Nosotros la mantenemos actualizada, segura y rápida, con copias que se prueban de verdad y una persona a la que llamar cuando algo va mal. Somos una empresa de desarrollo, no un revendedor de hosting.
           </p>
@@ -225,28 +283,28 @@
         <div class="diseno-web__split">
 
           <div data-reveal="left">
-            <h2 id="enfoque-mnt-title" class="section__headline">Tu web cuidada<br><span class="text-accent">y siempre a punto</span></h2>
+            <h2 id="enfoque-mnt-title" class="section__headline">Qué pasa si nadie<br><span class="text-accent">cuida tu web</span></h2>
             <p class="section__sub" style="margin-bottom: var(--sp-8)">
-              Una web no se lanza y se olvida. Actualizamos, hacemos copias que se prueban, vigilamos que esté online y te atiende una persona real, para que nunca se quede sin cuidados.
+              Al principio, nada. La web sigue ahí y parece que todo va bien, hasta el día en que deja de ir. Estos son los tres problemas que más nos encontramos.
             </p>
 
             <div class="diseno-web__features">
               <div class="diseno-web__feature">
                 <div>
-                  <h3>Actualizada y segura</h3>
-                  <p>Todo al día, para que tu web no sea un blanco fácil.</p>
+                  <h3>Se vuelve vulnerable</h3>
+                  <p>Un plugin sin actualizar es la puerta de entrada más habitual en una web hackeada.</p>
                 </div>
               </div>
               <div class="diseno-web__feature">
                 <div>
-                  <h3>Vigilada y respaldada</h3>
-                  <p>Monitorización de uptime y copias de seguridad que sí se restauran.</p>
+                  <h3>Se cae y te enteras tarde</h3>
+                  <p>Sin nadie vigilando, quien te avisa de la caída es un cliente.</p>
                 </div>
               </div>
               <div class="diseno-web__feature">
                 <div>
-                  <h3>Soporte de verdad</h3>
-                  <p>Una persona real que responde cuando algo falla. Planes desde 99 €/mes.</p>
+                  <h3>No hay copia que restaurar</h3>
+                  <p>O la hay, pero nadie ha comprobado nunca que funcione.</p>
                 </div>
               </div>
             </div>
@@ -470,6 +528,49 @@
       </div>
     </section>
 
+    <!-- ── FAQ ───────────────────────────────────────────────── -->
+    <section class="section in-tinta tinta-crema" data-nav="tinta" style="--t:6.8" aria-labelledby="faq-title">
+      <div class="container">
+        <div data-reveal>
+          <h2 id="faq-title" class="section__headline">Mantenimiento web: dudas habituales</h2>
+          <p class="section__sub">Lo que más nos preguntan antes de dejarnos su web.</p>
+        </div>
+        <div class="faq-accordion" data-reveal-group>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Cuánto cuesta el mantenimiento de una página web?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Nuestro plan Básico cuesta 99 € al mes y el Estándar, 199 € al mes. Si tienes una tienda online o una web con integraciones, preparamos un presupuesto a medida.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Podéis mantener una web que no habéis hecho vosotros?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Sí. Antes revisamos en qué estado está: qué versión usa, qué extensiones lleva y si hay copias que funcionen. Si hay algo que arreglar antes de empezar, te lo decimos.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Es obligatorio contratar mantenimiento?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>No. Pero una web hecha con un gestor de contenidos necesita actualizaciones, y alguien tiene que hacerlas. Si lo vas a llevar tú, te contamos qué revisar y cada cuánto.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Qué diferencia hay entre mantenimiento y hosting?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>El hosting es el sitio donde está alojada la web. El mantenimiento es el trabajo de tenerla actualizada, vigilada y con copias. Muchas cuotas muy baratas solo cubren lo primero.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Los cambios de textos y fotos están incluidos?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>El plan Estándar incluye 4 horas de cambios al mes. Cuéntanos cuántos sueles hacer y te decimos qué plan te encaja.</p></div>
+          </details>
+          <details class="faq-item" name="faq">
+            <summary class="faq-item__q">¿Y si mi web ya no da más de sí?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+            <div class="faq-item__a"><p>Te lo diremos antes de cobrarte por cuidarla. A veces compensa más un <a href="/servicios/rediseno-web">rediseño web</a> que seguir parcheando.</p></div>
+          </details>
+        </div>
+        <div class="faq-pie" data-reveal>
+          <div>
+            <p class="faq-pie__titulo">¿Te queda alguna duda?</p>
+            <p class="faq-pie__texto">Escríbenos o llámanos al 679 55 15 18 y lo hablamos.</p>
+          </div>
+          <a href="/contacto/" class="btn btn--primary">Escríbenos</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ── MÁS EN EL BLOG ───────────────────────────────────── -->
     <section class="in-lecturas" data-nav="tinta" aria-labelledby="mw-blog-title">
       <h2 id="mw-blog-title" class="in-lecturas__h">Más sobre mantenimiento y rendimiento en el blog</h2>
@@ -532,6 +633,7 @@
           <li><a href="/servicios/diseno-web">Diseño web</a></li>
           <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
           <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+          <li><a href="/servicios/tienda-online">Tiendas online</a></li>
           <li><a href="/servicios/posicionamiento-web">Posicionamiento web</a></li>
           <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
           <li><a href="/servicios/desarrollo-software">Desarrollo de software</a></li>
@@ -753,9 +855,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225m" defer></script>
-  <script src="/js/home.js?v=20261225m" defer></script>
-  <script src="/js/internas.js?v=20261225m" defer></script>
+  <script src="/js/main.min.js?v=20261225n" defer></script>
+  <script src="/js/home.js?v=20261225n" defer></script>
+  <script src="/js/internas.js?v=20261225n" defer></script>
 
 </body>
 </html>

@@ -4013,6 +4013,7 @@ ul, ol { list-style: none; }
   margin-inline-end: var(--sp-2);
   transition: color var(--dur-base);
 }
+.prose .prose__anchor::before { content: "#"; }
 .prose .prose__anchor:hover { color: var(--accent); text-decoration: none; }
 .prose .prose__anchor:focus-visible {
   outline: 2px solid var(--accent);

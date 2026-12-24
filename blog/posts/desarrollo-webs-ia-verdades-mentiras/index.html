@@ -36,10 +36,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225m">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225n">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225m">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225m">
+  <link rel="stylesheet" href="/css/home.css?v=20261225n">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225n">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -156,7 +156,7 @@
         </aside>
         <div class="post__body prose" itemprop="articleBody">
           <p>Hace un año, ChatGPT escribía código que no funcionaba y había que reescribir todo. Hoy, GitHub Copilot predice líneas de código tan bien que muchos desarrolladores confían en él como si fuera un colega. La IA en desarrollo web ha mejorado. Pero sigue habiendo mito y mucho marketing alrededor. Vamos a separarlos, desde la experiencia de quien hace <a href="https://pindia.es/servicios/diseno-web">diseño y desarrollo web a medida</a> todos los días.</p>
-<h2 id="la-verdad-sobre-ia-generativa-y-codigo"><a href="#la-verdad-sobre-ia-generativa-y-codigo" class="prose__anchor" aria-label="Enlace a esta sección">#</a>La verdad sobre IA generativa y código</h2><p>ChatGPT y herramientas parecidas (Claude, Copilot) son <strong>autocomplete sofisticado</strong>. Muy sofisticado. Leen patrones de gigabytes de código, entienden estructura, lógica básica. Pueden escribir:</p>
+<h2 id="la-verdad-sobre-ia-generativa-y-codigo"><a href="#la-verdad-sobre-ia-generativa-y-codigo" class="prose__anchor" aria-label="Enlace a esta sección"></a>La verdad sobre IA generativa y código</h2><p>ChatGPT y herramientas parecidas (Claude, Copilot) son <strong>autocomplete sofisticado</strong>. Muy sofisticado. Leen patrones de gigabytes de código, entienden estructura, lógica básica. Pueden escribir:</p>
 <ul>
 <li>Funciones comunes (loops, búsquedas, ordenamientos).</li>
 <li>Scaffolding (estructuras de proyecto, plantillas boilerplate).</li>
@@ -165,7 +165,7 @@
 <li>Refactoring repetitivo.</li>
 </ul>
 <p>Eso ahorra tiempo. Un desarrollador que antes escribía 50 líneas de boilerplate en 30 minutos, ahora lo hace en 3 minutos. El problema empieza cuando piensas que eso es desarrollo.</p>
-<h2 id="la-mentira-ia-reemplaza-desarrolladores"><a href="#la-mentira-ia-reemplaza-desarrolladores" class="prose__anchor" aria-label="Enlace a esta sección">#</a>La mentira: &quot;IA reemplaza desarrolladores&quot;</h2><p>No. Aquí está el quid: <strong>el 80% del tiempo de desarrollo no es escribir código, es pensar.</strong></p>
+<h2 id="la-mentira-ia-reemplaza-desarrolladores"><a href="#la-mentira-ia-reemplaza-desarrolladores" class="prose__anchor" aria-label="Enlace a esta sección"></a>La mentira: &quot;IA reemplaza desarrolladores&quot;</h2><p>No. Aquí está el quid: <strong>el 80% del tiempo de desarrollo no es escribir código, es pensar.</strong></p>
 <p>Pensar en arquitectura. ¿Cómo se comunican estos módulos? ¿Dónde va la lógica de negocio? ¿Qué puede fallar?</p>
 <p>Pensar en datos. ¿Qué información necesita la web? ¿Cómo se estructura? ¿Qué pasa si el usuario está offline?</p>
 <p>Pensar en seguridad. ¿Dónde entra la entrada del usuario? ¿Podría injectar SQL? ¿Qué rutas protejo?</p>
@@ -173,19 +173,19 @@
 <p>ChatGPT puede escribir código que haría lo anterior. Pero si tú no entiendes qué debería hacer, no sabes ni pedírselo bien. Y si ChatGPT genera código inseguro, lenguaje de consultores.</p>
 <p>Ejemplo de la vida real: pedimos a ChatGPT que generara un endpoint de login. Escribió código sin sanitización de entrada, sin rate limiting, sin hashing de contraseña correcto. Parecía funcional. Un desarrollador junior sin experiencia hubiera puesto eso en producción.</p>
 <p>Una IA no piensa en &quot;¿y si alguien intenta romper esto?&quot; Una IA no conoce tu negocio. Una IA no sabe que en tu web &quot;offline-first&quot; es un requisito fundamental.</p>
-<h2 id="donde-la-ia-si-funciona"><a href="#donde-la-ia-si-funciona" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Dónde la IA sí funciona</h2><p><strong>Scaffolding y boilerplate.</strong> &quot;Genera una estructura Next.js con TypeScript, ESLint y Testing Library.&quot; 2 minutos, no 30.</p>
+<h2 id="donde-la-ia-si-funciona"><a href="#donde-la-ia-si-funciona" class="prose__anchor" aria-label="Enlace a esta sección"></a>Dónde la IA sí funciona</h2><p><strong>Scaffolding y boilerplate.</strong> &quot;Genera una estructura Next.js con TypeScript, ESLint y Testing Library.&quot; 2 minutos, no 30.</p>
 <p><strong>Autocomplete en IDE.</strong> GitHub Copilot dentro de VS Code. Escribis una función, predice el resto con precisión del 70-80%. Aceptás o rechazás. Fluyente.</p>
 <p><strong>Traducción entre lenguajes.</strong> &quot;Convierte este código Python a JavaScript.&quot; Funciona bien para lógica común.</p>
 <p><strong>Generación de tests.</strong> &quot;Escribe tests para esta función.&quot; Los tests generados suelen necesitar ajustes, pero ahorran el 60% del tiempo.</p>
 <p><strong>Búsqueda en código.</strong> &quot;Dónde en mi proyecto se valida un email?&quot; La IA busca y encuentra con contexto, mejor que grep.</p>
 <p><strong>Refactoring tedioso.</strong> &quot;Renombra todas las variables de camelCase a snake_case.&quot; Hecho.</p>
 <p><strong>Documentación.</strong> &quot;Documenta esta API en formato OpenAPI.&quot; Genera un 80% usable.</p>
-<h2 id="donde-la-ia-falla"><a href="#donde-la-ia-falla" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Dónde la IA falla</h2><p><strong>Lógica compleja.</strong> Un algoritmo que requiere pensar varios pasos adelante (ej: planeamiento, backtracking, optimización combinatoria). La IA da una respuesta que parece correcta pero no lo es. Confías, debugueas, pierdes 4 horas.</p>
+<h2 id="donde-la-ia-falla"><a href="#donde-la-ia-falla" class="prose__anchor" aria-label="Enlace a esta sección"></a>Dónde la IA falla</h2><p><strong>Lógica compleja.</strong> Un algoritmo que requiere pensar varios pasos adelante (ej: planeamiento, backtracking, optimización combinatoria). La IA da una respuesta que parece correcta pero no lo es. Confías, debugueas, pierdes 4 horas.</p>
 <p><strong>Decisiones arquitectónicas.</strong> &quot;¿Uso monolito o microservicios para mi app?&quot; ChatGPT da una respuesta genérica. No conoce tu equipo, tu escala, tu presupuesto. Es un riesgo.</p>
 <p><strong>Seguridad.</strong> &quot;Escribe un endpoint de pago.&quot; La IA lo hace, pero sin validación, sin checksums, sin encriptación de datos sensibles. Confía en la IA, pierdes dinero de clientes.</p>
 <p><strong>Performance en producción.</strong> &quot;Optimiza esta query SQL lenta.&quot; La IA la optimiza... pero no conoce tu schema real, tus índices, tu volumen de datos. Entrega una solución que es más lenta.</p>
 <p><strong>Casos edge.</strong> &quot;¿Qué pasa si entra una URL con caracteres especiales?&quot; &quot;¿Y si el usuario tiene 500.000 contactos?&quot; La IA da una respuesta para el caso feliz. Los edge cases no.</p>
-<h2 id="ejemplos-que-hemos-visto"><a href="#ejemplos-que-hemos-visto" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Ejemplos que hemos visto</h2><p><strong>Un e-commerce generado con IA.</strong> Cliente pidió a ChatGPT que generara una web de tienda. ChatGPT hizo un carrito funcional, checkout, procesamiento de pagos... Todo parecía funcionar. En producción, descubrimos:</p>
+<h2 id="ejemplos-que-hemos-visto"><a href="#ejemplos-que-hemos-visto" class="prose__anchor" aria-label="Enlace a esta sección"></a>Ejemplos que hemos visto</h2><p><strong>Un e-commerce generado con IA.</strong> Cliente pidió a ChatGPT que generara una web de tienda. ChatGPT hizo un carrito funcional, checkout, procesamiento de pagos... Todo parecía funcionar. En producción, descubrimos:</p>
 <ul>
 <li>Las transacciones no estaban protegidas contra duplicados.</li>
 <li>El formulario de envío aceptaba cualquier cosa, sin validación.</li>
@@ -193,7 +193,7 @@
 </ul>
 <p><strong>Un formulario dinámico con IA.</strong> &quot;Crea un formulario que valide email, teléfono y postcode en tiempo real.&quot; La IA lo hizo. Validación regex básica. Un usuario español con postcode &quot;28001&quot; lo rellena, la IA lo rechaza (regex USA). Falla.</p>
 <p><strong>Un componente React generado con IA.</strong> Parecía correcto. Pero tenía un memory leak (event listeners no se removían). El cliente se dio cuenta cuando la app se ralentizaba tras 10 minutos de uso.</p>
-<h2 id="el-flujo-real-ia-humano"><a href="#el-flujo-real-ia-humano" class="prose__anchor" aria-label="Enlace a esta sección">#</a>El flujo real: IA + humano</h2><p>Aquí es donde funciona:</p>
+<h2 id="el-flujo-real-ia-humano"><a href="#el-flujo-real-ia-humano" class="prose__anchor" aria-label="Enlace a esta sección"></a>El flujo real: IA + humano</h2><p>Aquí es donde funciona:</p>
 <ol>
 <li><strong>Tú describes el problema.</strong> &quot;Necesito un endpoint que devuelva el top 10 de posts por engagement, cachéados 1 hora, con paginación.&quot;</li>
 <li><strong>IA genera un primer borrador.</strong> 10 minutos en vez de 1 hora.</li>
@@ -203,17 +203,17 @@
 <li><strong>Sale a producción.</strong></li>
 </ol>
 <p>Eso es desarrollo moderno con IA. No es &quot;ChatGPT escribe todo&quot;. Es &quot;IA acelera lo tedioso, yo pienso en lo importante&quot;.</p>
-<h2 id="cuando-contratar-una-agencia-no-ia"><a href="#cuando-contratar-una-agencia-no-ia" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuándo contratar una agencia (no IA)</h2><p>Un startup llamó diciendo: &quot;Queremos una web, que sea rápida, que escale a 1M de usuarios, y que ChatGPT la haga para ahorrar.&quot; Tenían presupuesto para 2 webs decentes.</p>
+<h2 id="cuando-contratar-una-agencia-no-ia"><a href="#cuando-contratar-una-agencia-no-ia" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuándo contratar una agencia (no IA)</h2><p>Un startup llamó diciendo: &quot;Queremos una web, que sea rápida, que escale a 1M de usuarios, y que ChatGPT la haga para ahorrar.&quot; Tenían presupuesto para 2 webs decentes.</p>
 <p>La respuesta honesta: si quieres que escale a un millón de usuarios sin caerse, necesitas arquitectura, pruebas, monitorización e iteración. IA te da código. Un equipo senior te da un sistema.</p>
 <p>No es &quot;IA o desarrolladores&quot;. Es &quot;IA para lo mecánico, desarrolladores para lo inteligente&quot;.</p>
-<h2 id="el-mercado-hoy"><a href="#el-mercado-hoy" class="prose__anchor" aria-label="Enlace a esta sección">#</a>El mercado hoy</h2><p>Hay un boom de &quot;agencias IA&quot; que venden &quot;webs en 24 horas con ChatGPT&quot;. Entregan: Webflow + ChatGPT autofill. Bonito, rápido, frágil. Al primer cambio se rompe, y el cliente acaba en una agencia de verdad. Coste real: el doble.</p>
+<h2 id="el-mercado-hoy"><a href="#el-mercado-hoy" class="prose__anchor" aria-label="Enlace a esta sección"></a>El mercado hoy</h2><p>Hay un boom de &quot;agencias IA&quot; que venden &quot;webs en 24 horas con ChatGPT&quot;. Entregan: Webflow + ChatGPT autofill. Bonito, rápido, frágil. Al primer cambio se rompe, y el cliente acaba en una agencia de verdad. Coste real: el doble.</p>
 <p>Al mismo tiempo, hay desarrolladores que han integrado IA en su flujo y entregan más rápido, mejor, sin sacrificar calidad. Esos son los que crecen.</p>
-<h2 id="tecnologias-que-si-funcionan-con-ia-hoy"><a href="#tecnologias-que-si-funcionan-con-ia-hoy" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Tecnologías que sí funcionan con IA hoy</h2><p><strong>Next.js + Vercel.</strong> Cursor (IDE basado en Claude) + Copilot generan scaffolding. El boilerplate lleva 10 minutos. Lógica, que haga el humano.</p>
+<h2 id="tecnologias-que-si-funcionan-con-ia-hoy"><a href="#tecnologias-que-si-funcionan-con-ia-hoy" class="prose__anchor" aria-label="Enlace a esta sección"></a>Tecnologías que sí funcionan con IA hoy</h2><p><strong>Next.js + Vercel.</strong> Cursor (IDE basado en Claude) + Copilot generan scaffolding. El boilerplate lleva 10 minutos. Lógica, que haga el humano.</p>
 <p><strong>Astro para webs estáticas.</strong> &quot;Genera una landing con componentes.&quot; IA lo hace bien. Es JSX + props, no hay sorpresas de runtime.</p>
 <p><strong>APIs con Hono.</strong> Pequeño, agresivo. Copilot predice bien las rutas.</p>
 <p><strong>Testing con Vitest.</strong> IA genera tests decentes. Vitest es rápido para iterar.</p>
 <p><strong>Documentación con Mintlify.</strong> IA genera esqueletos. Tú los editas para que sean precisos.</p>
-<h2 id="que-no-dejar-a-ia"><a href="#que-no-dejar-a-ia" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Qué NO dejar a IA</h2><ul>
+<h2 id="que-no-dejar-a-ia"><a href="#que-no-dejar-a-ia" class="prose__anchor" aria-label="Enlace a esta sección"></a>Qué NO dejar a IA</h2><ul>
 <li>Decisiones de arquitectura.</li>
 <li>Validación y seguridad.</li>
 <li>Naming (variables, funciones, clases).</li>
@@ -221,15 +221,15 @@
 <li>Casos edge y error handling.</li>
 <li>Performance optimization (sin medir antes).</li>
 </ul>
-<h2 id="el-futuro"><a href="#el-futuro" class="prose__anchor" aria-label="Enlace a esta sección">#</a>El futuro</h2><p>IA mejora cada 6 meses. Hace un año, generar 100 líneas funcionales de JavaScript era raro. Hoy, es lo común. En 18 meses, quizás genere arquitecturas coherentes.</p>
+<h2 id="el-futuro"><a href="#el-futuro" class="prose__anchor" aria-label="Enlace a esta sección"></a>El futuro</h2><p>IA mejora cada 6 meses. Hace un año, generar 100 líneas funcionales de JavaScript era raro. Hoy, es lo común. En 18 meses, quizás genere arquitecturas coherentes.</p>
 <p>Pero <strong>arquitectura y decisión no desaparecerán.</strong> Alguien debe pensar qué la IA debería generar. Alguien debe revisar. Alguien debe monitorear en producción.</p>
 <p>Los desarrolladores que integren IA como herramienta van a ir más rápido. Los que piensen que la IA reemplaza el pensar, van a entregar bugs caros.</p>
-<h2 id="mas-en-el-blog"><a href="#mas-en-el-blog" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Más en el blog</h2><ul>
+<h2 id="mas-en-el-blog"><a href="#mas-en-el-blog" class="prose__anchor" aria-label="Enlace a esta sección"></a>Más en el blog</h2><ul>
 <li><a href="../wordpress-vs-desarrollo-medida-cantabria/">WordPress vs desarrollo a medida en Cantabria</a>, Elegir entre soluciones prefabricadas e IA vs código custom.</li>
 <li><a href="../precio-pagina-web-cantabria/">Precio de una página web en Cantabria</a>, Cuánto cuesta realmente una web (con IA o sin).</li>
 <li><a href="../core-web-vitals-que-son/">Core Web Vitals: qué son y por qué importan</a>, Una web rápida requiere más que solo código: requiere arquitectura.</li>
 </ul>
-<h2 id="si-necesitas-una-web"><a href="#si-necesitas-una-web" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Si necesitas una web</h2><p>Si viniste buscando &quot;¿puedo hacer una web con ChatGPT?&quot;: técnicamente, sí. Será mediocre. Tendrá bugs de seguridad. Costará el doble reescribirla cuando falle.</p>
+<h2 id="si-necesitas-una-web"><a href="#si-necesitas-una-web" class="prose__anchor" aria-label="Enlace a esta sección"></a>Si necesitas una web</h2><p>Si viniste buscando &quot;¿puedo hacer una web con ChatGPT?&quot;: técnicamente, sí. Será mediocre. Tendrá bugs de seguridad. Costará el doble reescribirla cuando falle.</p>
 <p>Si viniste buscando &quot;¿pueden hacerla en 2 días?&quot;: no. Una <a href="https://pindia.es/servicios/diseno-web">web profesional a medida</a> necesita diseño, lógica, pruebas, despliegue y monitorización. Una agencia que usa IA bien puede ser más rápida. Una que depende de IA es más lenta, porque se le va el tiempo en depurar.</p>
 <p>Si quieres que hablemos sobre cuál es el mejor enfoque para tu proyecto (IA, autónomo o agencia), <a href="/contacto/">escríbenos</a>.</p>
 
@@ -365,6 +365,7 @@
           <li><a href="/servicios/diseno-web">Diseño web</a></li>
           <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
           <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+          <li><a href="/servicios/tienda-online">Tiendas online</a></li>
           <li><a href="/servicios/posicionamiento-web">Posicionamiento web</a></li>
           <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
           <li><a href="/servicios/desarrollo-software">Desarrollo de software</a></li>
@@ -583,9 +584,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225m" defer></script>
-  <script src="/js/home.js?v=20261225m" defer></script>
-  <script src="/js/internas.js?v=20261225m" defer></script>
+  <script src="/js/main.min.js?v=20261225n" defer></script>
+  <script src="/js/home.js?v=20261225n" defer></script>
+  <script src="/js/internas.js?v=20261225n" defer></script>
 
 </body>
 </html>

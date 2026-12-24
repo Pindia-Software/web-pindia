@@ -82,7 +82,7 @@ La respuesta honesta: importa menos de lo que se dice, y no en la dirección que
 
 Una agencia grande de Madrid o Barcelona te da procesos rodados y un porfolio con marcas conocidas. A cambio, es fácil que seas un cliente pequeño en su lista y que tu interlocutor cambie un par de veces antes de lanzar.
 
-Una empresa local te da cercanía y contexto: que quien construye la web entienda a qué se dedica el polígono de al lado ahorra reuniones. Y poder sentarse en la misma mesa durante la fase de diseño se nota, sobre todo en proyectos industriales donde hay que entender un producto físico.
+Una empresa local te da cercanía y contexto: que quien construye la web entienda a qué se dedica el polígono de al lado ahorra reuniones. Y poder sentarse en la misma mesa durante la fase de diseño se nota, sobre todo en proyectos industriales donde hay que entender un producto físico. Es como planteamos el [diseño web en Torrelavega](https://pindia.es/servicios/diseno-web-torrelavega) para las empresas del Besaya.
 
 Pero que nadie te venda la proximidad como el argumento principal. El trabajo se entrega igual en remoto, y nosotros trabajamos así con clientes de fuera de Cantabria. Lo que de verdad decide es si el equipo sabe hacer lo que tú necesitas.
 

@@ -36,10 +36,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225m">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225n">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225m">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225m">
+  <link rel="stylesheet" href="/css/home.css?v=20261225n">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225n">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -155,75 +155,75 @@
         </aside>
         <div class="post__body prose" itemprop="articleBody">
           <p>Hay un momento de pánico que se repite: la empresa lanza la web nueva, y a las dos o tres semanas el tráfico orgánico se ha hundido. La web es más bonita, más rápida y mejor en todo. Pero ya no aparece donde aparecía, y lo que antes traía clientes ahora no trae nada.</p>
-<p>Casi siempre es lo mismo: <strong>una migración mal hecha</strong>. Es el riesgo que más vigilamos cuando alguien nos encarga un <a href="https://pindia.es/servicios/diseno-web">rediseño web a medida</a>, porque destruye en dos semanas lo que costó años. Y lo peor es que no se nota el día del lanzamiento, cuando aún se podría corregir barato, sino semanas después, cuando ya has celebrado la web nueva.</p>
-<h2 id="lo-que-suele-pasar"><a href="#lo-que-suele-pasar" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Lo que suele pasar</h2><p>El patrón se repite: la web nueva estrena URLs y nadie redirige las viejas. Las páginas que llevaban años posicionando por los servicios principales dejan de existir, y todos los enlaces externos que apuntaban a ellas acaban en un error.</p>
+<p>Casi siempre es lo mismo: <strong>una migración mal hecha</strong>. Es el riesgo que más vigilamos cuando alguien nos encarga un <a href="https://pindia.es/servicios/rediseno-web">rediseño web</a>, porque destruye en dos semanas lo que costó años. Y lo peor es que no se nota el día del lanzamiento, cuando aún se podría corregir barato, sino semanas después, cuando ya has celebrado la web nueva.</p>
+<h2 id="lo-que-suele-pasar"><a href="#lo-que-suele-pasar" class="prose__anchor" aria-label="Enlace a esta sección"></a>Lo que suele pasar</h2><p>El patrón se repite: la web nueva estrena URLs y nadie redirige las viejas. Las páginas que llevaban años posicionando por los servicios principales dejan de existir, y todos los enlaces externos que apuntaban a ellas acaban en un error.</p>
 <p>Arreglarlo después se puede, pero es lento: rehacer el mapa de URLs, montar las redirecciones que faltan, recuperar el contenido perdido y reescribir las páginas clave. Son meses de tráfico bajo y pagar el trabajo dos veces. Hacer la migración bien desde el principio sale bastante más barato que rescatarla.</p>
-<h2 id="que-se-pierde-exactamente-cuando-migras"><a href="#que-se-pierde-exactamente-cuando-migras" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Qué se pierde exactamente cuando migras</h2><p>Conviene entender por qué esto es delicado, porque desde fuera parece que solo estás cambiando el aspecto de la web.</p>
+<h2 id="que-se-pierde-exactamente-cuando-migras"><a href="#que-se-pierde-exactamente-cuando-migras" class="prose__anchor" aria-label="Enlace a esta sección"></a>Qué se pierde exactamente cuando migras</h2><p>Conviene entender por qué esto es delicado, porque desde fuera parece que solo estás cambiando el aspecto de la web.</p>
 <p>Google no indexa &quot;tu empresa&quot;. Indexa <strong>páginas</strong>, una a una. Cada página tiene una dirección concreta, un contenido, un peso ganado con el tiempo y, con suerte, enlaces de otras webs apuntando hacia ella. Todo eso está asociado a esa dirección.</p>
 <p>Cuando lanzas una web nueva, cambian las direcciones, cambia la estructura, desaparecen páginas y se reorganiza el contenido. Si no se le explica a Google qué se ha convertido en qué, lo que ve es un montón de páginas que han desaparecido y otras nuevas que no conoce y que tienen que empezar de cero.</p>
 <p>Ese &quot;empezar de cero&quot; es lo que llevaba años construido.</p>
-<h2 id="por-que-salen-mal"><a href="#por-que-salen-mal" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Por qué salen mal</h2><p>De las migraciones fallidas que hemos rescatado, las causas se repiten:</p>
+<h2 id="por-que-salen-mal"><a href="#por-que-salen-mal" class="prose__anchor" aria-label="Enlace a esta sección"></a>Por qué salen mal</h2><p>De las migraciones fallidas que hemos rescatado, las causas se repiten:</p>
 <p><strong>No hubo mapa de redirecciones</strong>, o se hizo a medias con las páginas que alguien recordaba. Es la causa número uno con diferencia.</p>
 <p><strong>Todo redirigido a la home.</strong> Se hace pensando que así no hay errores. Google lo interpreta como que esas páginas ya no existen y no traslada nada.</p>
 <p><strong>Se cambiaron direcciones sin necesidad.</strong> Si una página ya posicionaba, cambiar su dirección por criterio estético es regalar posiciones a cambio de nada.</p>
 <p><strong>Se borró contenido que &quot;no parecía importante&quot;.</strong> Esa página de hace cinco años que nadie mira puede ser justo la que tiene enlaces externos que sostienen el resto del dominio.</p>
 <p><strong>Se lanzó sin probar</strong>, con la web nueva bloqueada a los buscadores porque nadie quitó la instrucción que se puso durante el desarrollo. Es un fallo tonto, es más frecuente de lo que parece, y cuesta semanas.</p>
-<h2 id="el-mapa-de-redirecciones-es-el-proyecto"><a href="#el-mapa-de-redirecciones-es-el-proyecto" class="prose__anchor" aria-label="Enlace a esta sección">#</a>El mapa de redirecciones es el proyecto</h2><p>Si hay una sola cosa que separa una migración buena de un desastre, es esta.</p>
+<h2 id="el-mapa-de-redirecciones-es-el-proyecto"><a href="#el-mapa-de-redirecciones-es-el-proyecto" class="prose__anchor" aria-label="Enlace a esta sección"></a>El mapa de redirecciones es el proyecto</h2><p>Si hay una sola cosa que separa una migración buena de un desastre, es esta.</p>
 <p>Cada dirección antigua tiene que llegar a la nueva página equivalente, en un solo salto, y equivalente de verdad: si la página vieja hablaba de un servicio concreto, tiene que llegar a la página de ese servicio, no a la portada.</p>
 <p>En una web corporativa son unas decenas de reglas. En una tienda online con catálogo, son miles, y ahí ya no es un trabajo que se hace la víspera del lanzamiento con una hoja de cálculo improvisada.</p>
 <p>Cuando pidas presupuesto para un rediseño, esta es la pregunta que más información te va a dar: <strong>cómo van a hacer el mapa de redirecciones y quién lo va a verificar después</strong>. Si la respuesta es que lo verán al final, ya sabes qué va a pasar.</p>
-<h2 id="lo-que-casi-nadie-migra-y-luego-se-echa-de-menos"><a href="#lo-que-casi-nadie-migra-y-luego-se-echa-de-menos" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Lo que casi nadie migra y luego se echa de menos</h2><p>Más allá de las páginas, hay cuatro cosas que suelen quedarse por el camino:</p>
+<h2 id="lo-que-casi-nadie-migra-y-luego-se-echa-de-menos"><a href="#lo-que-casi-nadie-migra-y-luego-se-echa-de-menos" class="prose__anchor" aria-label="Enlace a esta sección"></a>Lo que casi nadie migra y luego se echa de menos</h2><p>Más allá de las páginas, hay cuatro cosas que suelen quedarse por el camino:</p>
 <p><strong>Los archivos descargables.</strong> Catálogos, fichas técnicas y documentos en PDF que llevan años enlazados desde fuera y que a veces reciben más visitas que media web.</p>
 <p><strong>Las imágenes con nombre propio</strong>, que en algunos sectores traen tráfico por búsqueda de imágenes.</p>
 <p><strong>Los enlaces externos.</strong> Si un medio, una asociación o un directorio te enlazó hace años, ese enlace vale mucho y hay que asegurarse de que sigue llegando a algún sitio útil.</p>
 <p><strong>La coherencia con tu ficha de Google.</strong> Si cambias direcciones y la ficha de tu negocio sigue apuntando a la vieja, pierdes justo donde más duele en un negocio local. Es parte del trabajo de <a href="https://pindia.es/servicios/posicionamiento-web">posicionamiento web</a>, no del de desarrollo, y por eso se olvida tan a menudo.</p>
-<h2 id="cuanto-se-pierde-y-cuanto-tarda-en-recuperarse"><a href="#cuanto-se-pierde-y-cuanto-tarda-en-recuperarse" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuánto se pierde y cuánto tarda en recuperarse</h2><p>Con expectativas realistas se sufre menos.</p>
+<h2 id="cuanto-se-pierde-y-cuanto-tarda-en-recuperarse"><a href="#cuanto-se-pierde-y-cuanto-tarda-en-recuperarse" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuánto se pierde y cuánto tarda en recuperarse</h2><p>Con expectativas realistas se sufre menos.</p>
 <p>Incluso en una migración bien hecha es normal una <strong>caída temporal</strong>, de en torno al 10 o el 20 %, durante unas semanas: Google tiene que volver a rastrear, entender la nueva estructura y recolocar todo. Eso se recupera solo.</p>
 <p>Lo que no es normal es una caída del 50 % o más, o una caída que sigue creciendo pasado el primer mes. Eso no se arregla esperando, y cuanto más se tarde en detectarlo, más caro sale.</p>
 <p>Una migración fallida rescatada a tiempo se recupera en semanas. Rescatada a los seis meses, en trimestres, y a veces no del todo.</p>
-<h2 id="migrar-una-tienda-online-es-otra-liga"><a href="#migrar-una-tienda-online-es-otra-liga" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Migrar una tienda online es otra liga</h2><p>Merece aviso aparte. En un ecommerce no solo migras contenido: migras catálogo, clientes, pedidos históricos, suscripciones activas y devoluciones en curso.</p>
+<h2 id="migrar-una-tienda-online-es-otra-liga"><a href="#migrar-una-tienda-online-es-otra-liga" class="prose__anchor" aria-label="Enlace a esta sección"></a>Migrar una tienda online es otra liga</h2><p>Merece aviso aparte. En un ecommerce no solo migras contenido: migras catálogo, clientes, pedidos históricos, suscripciones activas y devoluciones en curso.</p>
 <p>A las miles de reglas de redirección de productos y categorías se le suma que hay dinero en movimiento durante el cambio. Es un proyecto distinto y hay que presupuestarlo como tal, no como un rediseño con carrito. Lo desarrollamos en <a href="https://pindia.es/blog/posts/desarrollo-ecommerce/">desarrollo ecommerce</a>.</p>
-<h2 id="cuando-no-migrar"><a href="#cuando-no-migrar" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuándo NO migrar</h2><p>Esto también hay que decirlo. Migrar cuesta dinero y tiene riesgo, así que tiene que compensar.</p>
+<h2 id="cuando-no-migrar"><a href="#cuando-no-migrar" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuándo NO migrar</h2><p>Esto también hay que decirlo. Migrar cuesta dinero y tiene riesgo, así que tiene que compensar.</p>
 <p><strong>Migra</strong> si tu web es vieja, lenta, insegura, no funciona bien en móvil o ya no se puede mantener. Ahí el riesgo de quedarse es mayor que el de moverse.</p>
 <p><strong>No migres solo por estética.</strong> Si la web actual hace su trabajo y trae consultas, mejorar lo que hay suele ser más rentable que rehacerlo, y desde luego menos arriesgado. Si el problema es que va lenta, a veces se arregla sin tocar la estructura: lo vemos en <a href="https://pindia.es/blog/posts/core-web-vitals-que-son/">Core Web Vitals y velocidad web</a>.</p>
-<h2 id="que-exigirle-a-quien-te-la-haga"><a href="#que-exigirle-a-quien-te-la-haga" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Qué exigirle a quien te la haga</h2><p>Cuatro cosas por escrito, antes de empezar:</p>
+<h2 id="que-exigirle-a-quien-te-la-haga"><a href="#que-exigirle-a-quien-te-la-haga" class="prose__anchor" aria-label="Enlace a esta sección"></a>Qué exigirle a quien te la haga</h2><p>Cuatro cosas por escrito, antes de empezar:</p>
 <p><strong>Un inventario de lo que hay hoy</strong>, con qué páginas traen tráfico y por qué búsquedas. Sin eso, nadie puede saber qué está protegiendo.</p>
 <p><strong>El mapa de redirecciones como entregable</strong>, no como tarea implícita.</p>
 <p><strong>Un periodo de vigilancia posterior</strong>, con quién mira los datos, con qué frecuencia y durante cuánto tiempo. Un mes es el mínimo razonable.</p>
 <p><strong>Qué pasa si el tráfico cae.</strong> Quién lo arregla y con qué cargo. Esta es la pregunta que separa a quien ha hecho migraciones de quien ha hecho webs.</p>
-<h2 id="cuanto-cuesta-hacerlo-bien"><a href="#cuanto-cuesta-hacerlo-bien" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuánto cuesta hacerlo bien</h2><p>La parte de migración de un rediseño, hecha en serio, suele añadir entre un 20 y un 30 % sobre el proyecto. Parece mucho hasta que lo comparas con lo que cuesta un rescate: en el caso de arriba fue pagar el proyecto dos veces más cuatro meses sin consultas.</p>
+<h2 id="cuanto-cuesta-hacerlo-bien"><a href="#cuanto-cuesta-hacerlo-bien" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuánto cuesta hacerlo bien</h2><p>La parte de migración de un rediseño, hecha en serio, suele añadir entre un 20 y un 30 % sobre el proyecto. Parece mucho hasta que lo comparas con lo que cuesta un rescate: en el caso de arriba fue pagar el proyecto dos veces más cuatro meses sin consultas.</p>
 <p>Los tramos de precio de un rediseño completo están en <a href="https://pindia.es/blog/posts/precio-pagina-web-cantabria/">cuánto cuesta una página web</a>.</p>
-<h2 id="preguntas-frecuentes"><a href="#preguntas-frecuentes" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Preguntas frecuentes</h2>
+<h2 id="preguntas-frecuentes"><a href="#preguntas-frecuentes" class="prose__anchor" aria-label="Enlace a esta sección"></a>Preguntas frecuentes</h2>
           <div class="faq-accordion">
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Se pierde posicionamiento al cambiar de web?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#se-pierde-posicionamiento-al-cambiar-de-web" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Se pierde posicionamiento al cambiar de web?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Algo, temporalmente, incluso haciéndolo bien: es normal una caída del 10 al 20 % durante unas semanas mientras Google reindexa. Lo que no es normal es perder la mitad del tráfico o que la caída siga creciendo pasado el primer mes.</p></div>
             </details>
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Qué es lo más importante en una migración web?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#que-es-lo-mas-importante-en-una-migracion-web" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Qué es lo más importante en una migración web?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>El mapa de redirecciones: que cada dirección antigua lleve, en un solo salto, a la página nueva equivalente. Es la causa número uno de las migraciones fallidas que rescatamos.</p></div>
             </details>
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Puedo cambiar el diseño sin cambiar las URLs?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#puedo-cambiar-el-diseno-sin-cambiar-las-urls" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Puedo cambiar el diseño sin cambiar las URLs?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Sí, y cuando es posible es lo más seguro. Si tus direcciones actuales ya posicionan, mantenerlas elimina la mayor parte del riesgo de la migración.</p></div>
             </details>
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Cuánto tarda en recuperarse el tráfico después de migrar?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#cuanto-tarda-en-recuperarse-el-trafico-despues-de-migrar" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Cuánto tarda en recuperarse el tráfico después de migrar?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Unas semanas si la migración se hizo bien. Si hubo errores y se detectan pronto, también semanas. Si se descubren meses después, la recuperación se mide en trimestres y no siempre es completa.</p></div>
             </details>
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Qué pasa con los enlaces que otras webs tienen hacia la mía?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#que-pasa-con-los-enlaces-que-otras-webs-tienen-hacia-la-mia" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Qué pasa con los enlaces que otras webs tienen hacia la mía?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Siguen funcionando si la dirección antigua redirige correctamente. Si no, se convierten en errores y pierdes el valor que aportaban, que suele ser una parte importante de la autoridad del dominio.</p></div>
             </details>
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Es más difícil migrar una tienda online?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#es-mas-dificil-migrar-una-tienda-online" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Es más difícil migrar una tienda online?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Bastante. Además de las páginas, migras catálogo, clientes, pedidos históricos y suscripciones, con miles de reglas de redirección y dinero en curso durante el cambio. Es un proyecto propio, no un rediseño con carrito.</p></div>
             </details>
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Cuánto cuesta hacer una migración bien?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#cuanto-cuesta-hacer-una-migracion-bien" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Cuánto cuesta hacer una migración bien?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Suele añadir entre un 20 y un 30 % al coste del rediseño. Es sensiblemente menos que rescatar una migración fallida, que implica pagar el proyecto dos veces y meses de tráfico perdido.</p></div>
             </details>
-          </div><h2 id="mas-en-el-blog"><a href="#mas-en-el-blog" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Más en el blog</h2><ul>
+          </div><h2 id="mas-en-el-blog"><a href="#mas-en-el-blog" class="prose__anchor" aria-label="Enlace a esta sección"></a>Más en el blog</h2><ul>
 <li><a href="https://pindia.es/blog/posts/precio-pagina-web-cantabria/">Cuánto cuesta una página web</a>, los tramos de un rediseño completo.</li>
 <li><a href="https://pindia.es/blog/posts/core-web-vitals-que-son/">Core Web Vitals y velocidad web</a>, si el problema es la velocidad, quizá no hace falta migrar.</li>
 <li><a href="https://pindia.es/blog/posts/wordpress-vs-desarrollo-medida-cantabria/">WordPress, plantilla o desarrollo a medida</a>, elige bien la plataforma antes de moverte.</li>
@@ -427,6 +427,7 @@
           <li><a href="/servicios/diseno-web">Diseño web</a></li>
           <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
           <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+          <li><a href="/servicios/tienda-online">Tiendas online</a></li>
           <li><a href="/servicios/posicionamiento-web">Posicionamiento web</a></li>
           <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
           <li><a href="/servicios/desarrollo-software">Desarrollo de software</a></li>
@@ -645,9 +646,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225m" defer></script>
-  <script src="/js/home.js?v=20261225m" defer></script>
-  <script src="/js/internas.js?v=20261225m" defer></script>
+  <script src="/js/main.min.js?v=20261225n" defer></script>
+  <script src="/js/home.js?v=20261225n" defer></script>
+  <script src="/js/internas.js?v=20261225n" defer></script>
 
 </body>
 </html>

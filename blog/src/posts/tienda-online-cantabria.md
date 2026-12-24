@@ -18,7 +18,7 @@ Una tienda online no es una web con carrito. Es un negocio entero funcionando en
 
 Por eso, cuando alguien nos pide montar un ecommerce, lo primero que hacemos es bajar el ritmo. **La plataforma es la última decisión, no la primera**, y elegirla antes de tiempo es la causa más frecuente de tiendas que se quedan cortas al año.
 
-Este artículo es sobre lo que hay que tener resuelto antes de que nadie escriba una línea de código, lo miremos como un proyecto de [desarrollo web a medida](https://pindia.es/servicios/diseno-web) o como una plataforma estándar.
+Este artículo es sobre lo que hay que tener resuelto antes de que nadie escriba una línea de código, lo miremos como un proyecto de [tienda online a medida](https://pindia.es/servicios/tienda-online) o como una plataforma estándar.
 
 ## Las preguntas que hay que responder antes
 

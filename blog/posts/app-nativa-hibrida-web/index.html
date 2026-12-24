@@ -36,10 +36,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225m">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225n">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225m">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225m">
+  <link rel="stylesheet" href="/css/home.css?v=20261225n">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225n">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -151,10 +151,10 @@
         <div class="post__body prose" itemprop="articleBody">
           <p>Cuando una empresa decide dar el salto al móvil, casi siempre aparece la misma duda: ¿hacemos una <strong>app nativa</strong>, una <strong>app híbrida</strong> o nos vale con una <strong>app web</strong>? Es una decisión que marca el coste, el rendimiento y el mantenimiento de los próximos años, así que conviene tomarla con criterio y no por moda.</p>
 <p>La respuesta corta: depende de qué necesite hacer tu app, para quién y con qué presupuesto. La respuesta larga es esta guía, sin religión tecnológica y con el mismo criterio con el que la abordamos en cualquier <a href="https://pindia.es/servicios/apps-mobile-api">proyecto de apps a medida</a>.</p>
-<h2 id="que-es-cada-una-en-cristiano"><a href="#que-es-cada-una-en-cristiano" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Qué es cada una (en cristiano)</h2><p><strong>App nativa.</strong> Se desarrolla específicamente para un sistema operativo con sus herramientas propias: Swift/Objective-C para iOS, Kotlin/Java para Android. Aprovecha el máximo rendimiento y todas las capacidades del dispositivo. El coste: normalmente hay que hacer dos apps, una por plataforma.</p>
+<h2 id="que-es-cada-una-en-cristiano"><a href="#que-es-cada-una-en-cristiano" class="prose__anchor" aria-label="Enlace a esta sección"></a>Qué es cada una (en cristiano)</h2><p><strong>App nativa.</strong> Se desarrolla específicamente para un sistema operativo con sus herramientas propias: Swift/Objective-C para iOS, Kotlin/Java para Android. Aprovecha el máximo rendimiento y todas las capacidades del dispositivo. El coste: normalmente hay que hacer dos apps, una por plataforma.</p>
 <p><strong>App híbrida o multiplataforma.</strong> Una sola base de código que funciona en iOS y Android. Frameworks como .NET MAUI, Flutter o React Native compilan a algo muy cercano a lo nativo. Escribes una vez y publicas en las dos tiendas, con un rendimiento que hoy, para la mayoría de casos, es indistinguible del nativo.</p>
 <p><strong>App web (PWA).</strong> No es una app de tienda: es una web avanzada que se comporta como una app. Se abre en el navegador, puede instalarse en la pantalla de inicio, funcionar sin conexión y enviar notificaciones. No pasa por App Store ni Google Play.</p>
-<h2 id="la-comparativa-criterio-a-criterio"><a href="#la-comparativa-criterio-a-criterio" class="prose__anchor" aria-label="Enlace a esta sección">#</a>La comparativa, criterio a criterio</h2><p>No hay una ganadora absoluta. Depende de qué priorices:</p>
+<h2 id="la-comparativa-criterio-a-criterio"><a href="#la-comparativa-criterio-a-criterio" class="prose__anchor" aria-label="Enlace a esta sección"></a>La comparativa, criterio a criterio</h2><p>No hay una ganadora absoluta. Depende de qué priorices:</p>
 <ul>
 <li><strong>Rendimiento y gráficos exigentes:</strong> nativa por delante, seguida muy de cerca por la multiplataforma. La web queda por detrás en tareas intensivas (juegos, edición, realidad aumentada).</li>
 <li><strong>Coste y plazo:</strong> la web es lo más barato y rápido; la multiplataforma sale mucho más a cuenta que dos apps nativas; la nativa por duplicado es la opción más cara.</li>
@@ -163,41 +163,41 @@
 <li><strong>Distribución:</strong> estar en App Store y Google Play (nativa/híbrida) da visibilidad y confianza; la web se comparte con un enlace y se indexa en Google, sin comisiones de tienda.</li>
 <li><strong>Funcionamiento offline:</strong> resuelto en nativa e híbrida; posible en web (PWA) pero más limitado.</li>
 </ul>
-<h2 id="cuando-elegir-cada-opcion"><a href="#cuando-elegir-cada-opcion" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuándo elegir cada opción</h2><h3 id="cuando-una-app-web-pwa"><a href="#cuando-una-app-web-pwa" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuándo una app web (PWA)</h3><p>Cuando lo que necesitas es que la gente <strong>acceda a un servicio desde el móvil sin fricción</strong>, sin descargar nada. Catálogos, áreas de cliente, herramientas internas, reservas. Si tu prioridad es llegar rápido, barato y sin comisiones de tienda, y no necesitas hardware avanzado, la web suele ser la opción más sensata.</p>
-<h3 id="cuando-una-app-hibrida-multiplataforma"><a href="#cuando-una-app-hibrida-multiplataforma" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuándo una app híbrida / multiplataforma</h3><p>Cuando quieres <strong>estar en las tiendas y en iOS y Android</strong> sin pagar dos desarrollos. Es el punto dulce para la mayoría de empresas: una app de gestión, de fidelización, para equipos de campo o de cara al cliente, con buen rendimiento y un coste razonable. Para el 80% de los proyectos empresariales, es la elección correcta.</p>
-<h3 id="cuando-una-app-nativa"><a href="#cuando-una-app-nativa" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuándo una app nativa</h3><p>Cuando el <strong>rendimiento o el uso intensivo del hardware es crítico</strong>: juegos, edición de vídeo, realidad aumentada, apps que exprimen cámara o sensores al máximo. O cuando una plataforma concentra a casi todos tus usuarios y quieres pulir cada detalle de esa experiencia.</p>
-<h2 id="lo-que-no-deberia-decidir-por-ti"><a href="#lo-que-no-deberia-decidir-por-ti" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Lo que no debería decidir por ti</h2><ul>
+<h2 id="cuando-elegir-cada-opcion"><a href="#cuando-elegir-cada-opcion" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuándo elegir cada opción</h2><h3 id="cuando-una-app-web-pwa"><a href="#cuando-una-app-web-pwa" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuándo una app web (PWA)</h3><p>Cuando lo que necesitas es que la gente <strong>acceda a un servicio desde el móvil sin fricción</strong>, sin descargar nada. Catálogos, áreas de cliente, herramientas internas, reservas. Si tu prioridad es llegar rápido, barato y sin comisiones de tienda, y no necesitas hardware avanzado, la web suele ser la opción más sensata.</p>
+<h3 id="cuando-una-app-hibrida-multiplataforma"><a href="#cuando-una-app-hibrida-multiplataforma" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuándo una app híbrida / multiplataforma</h3><p>Cuando quieres <strong>estar en las tiendas y en iOS y Android</strong> sin pagar dos desarrollos. Es el punto dulce para la mayoría de empresas: una app de gestión, de fidelización, para equipos de campo o de cara al cliente, con buen rendimiento y un coste razonable. Para el 80% de los proyectos empresariales, es la elección correcta.</p>
+<h3 id="cuando-una-app-nativa"><a href="#cuando-una-app-nativa" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuándo una app nativa</h3><p>Cuando el <strong>rendimiento o el uso intensivo del hardware es crítico</strong>: juegos, edición de vídeo, realidad aumentada, apps que exprimen cámara o sensores al máximo. O cuando una plataforma concentra a casi todos tus usuarios y quieres pulir cada detalle de esa experiencia.</p>
+<h2 id="lo-que-no-deberia-decidir-por-ti"><a href="#lo-que-no-deberia-decidir-por-ti" class="prose__anchor" aria-label="Enlace a esta sección"></a>Lo que no debería decidir por ti</h2><ul>
 <li><strong>La moda tecnológica.</strong> Que un framework esté de moda no significa que sea el adecuado para tu caso. El criterio manda sobre la tendencia.</li>
 <li><strong>Solo el precio inicial.</strong> Dos apps nativas baratas de hacer, pero caras de mantener durante años, pueden salir peor que una multiplataforma bien planteada.</li>
 <li><strong>Lo que sepa hacer la agencia.</strong> Si solo te ofrecen una opción para todo, desconfía. La decisión debería salir de tu necesidad, no del catálogo del proveedor.</li>
 </ul>
-<h2 id="como-lo-enfocamos-en-pindia"><a href="#como-lo-enfocamos-en-pindia" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cómo lo enfocamos en Pindia</h2><p>En la mayoría de proyectos empresariales apostamos por <strong>multiplataforma con .NET MAUI</strong>: una sola base de código para iOS, Android y Windows, con rendimiento nativo y un solo equipo manteniéndola. Es la forma de tener presencia en las dos tiendas sin duplicar coste ni plazos. Y cuando lo que de verdad necesitas es una web avanzada, te lo decimos y hacemos una PWA en lugar de venderte una app que no te hace falta.</p>
+<h2 id="como-lo-enfocamos-en-pindia"><a href="#como-lo-enfocamos-en-pindia" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cómo lo enfocamos en Pindia</h2><p>En la mayoría de proyectos empresariales apostamos por <strong>multiplataforma con .NET MAUI</strong>: una sola base de código para iOS, Android y Windows, con rendimiento nativo y un solo equipo manteniéndola. Es la forma de tener presencia en las dos tiendas sin duplicar coste ni plazos. Y cuando lo que de verdad necesitas es una web avanzada, te lo decimos y hacemos una PWA en lugar de venderte una app que no te hace falta.</p>
 <p>Lo bueno de ser una empresa de desarrollo completa es que la app puede hablar con el resto de tu software: tu web, tu ERP o tus <a href="https://pindia.es/servicios/apps-mobile-api">APIs a medida</a>. Un solo proveedor para todo lo que se conecta.</p>
 <p><strong><a href="https://pindia.es/contacto/">Cuéntanos qué quieres que haga tu app y te decimos qué opción encaja</a></strong></p>
 <p>Y si vemos que con una web te sobra, te lo diremos: preferimos acertar a venderte de más.</p>
-<h2 id="preguntas-frecuentes"><a href="#preguntas-frecuentes" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Preguntas frecuentes</h2>
+<h2 id="preguntas-frecuentes"><a href="#preguntas-frecuentes" class="prose__anchor" aria-label="Enlace a esta sección"></a>Preguntas frecuentes</h2>
           <div class="faq-accordion">
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Qué diferencia hay entre una app nativa y una híbrida?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#que-diferencia-hay-entre-una-app-nativa-y-una-hibrida" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Qué diferencia hay entre una app nativa y una híbrida?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Una app nativa se desarrolla por separado para cada sistema (iOS y Android) con sus herramientas propias y ofrece el máximo rendimiento, pero suele implicar dos desarrollos. Una app híbrida o multiplataforma usa una sola base de código para ambos sistemas (con frameworks como .NET MAUI, Flutter o React Native), con un rendimiento hoy muy cercano al nativo y un coste bastante menor.</p></div>
             </details>
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Qué es una app web o PWA?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#que-es-una-app-web-o-pwa" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Qué es una app web o PWA?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Una app web (PWA, Progressive Web App) es una web avanzada que se comporta como una app: se abre en el navegador, puede instalarse en la pantalla de inicio, funcionar sin conexión y enviar notificaciones. No se descarga desde App Store ni Google Play y no paga comisiones de tienda.</p></div>
             </details>
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Qué es más barato, una app nativa o una multiplataforma?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#que-es-mas-barato-una-app-nativa-o-una-multiplataforma" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Qué es más barato, una app nativa o una multiplataforma?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Casi siempre la multiplataforma, porque con una sola base de código cubres iOS y Android en lugar de pagar dos desarrollos nativos. Además, mantener una única base es más barato a lo largo del tiempo. La app web suele ser aún más económica, pero con más límites de hardware y sin presencia en las tiendas.</p></div>
             </details>
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Necesito una app o me vale con una web?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#necesito-una-app-o-me-vale-con-una-web" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Necesito una app o me vale con una web?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Si tu objetivo es que la gente acceda a un servicio desde el móvil sin descargar nada, y no necesitas funciones avanzadas del dispositivo, una web o una PWA suele bastar. Si necesitas estar en las tiendas, funcionar bien offline o usar a fondo el hardware del móvil, entonces conviene una app híbrida o nativa.</p></div>
             </details>
             <details class="faq-item" name="faq">
-              <summary class="faq-item__q">¿Con qué tecnología desarrolláis las apps?<span class="faq-item__icon" aria-hidden="true"></span></summary>
+              <summary class="faq-item__q"><a href="#con-que-tecnologia-desarrollais-las-apps" class="prose__anchor" aria-label="Enlace a esta sección"></a>¿Con qué tecnología desarrolláis las apps?<span class="faq-item__icon" aria-hidden="true"></span></summary>
               <div class="faq-item__a"><p>Trabajamos sobre todo con .NET MAUI para apps multiplataforma (iOS, Android y Windows con una sola base de código) y desarrollamos webs y PWA cuando esa es la mejor opción. Elegimos según lo que necesita el proyecto, no al revés.</p></div>
             </details>
-          </div><h2 id="mas-en-el-blog"><a href="#mas-en-el-blog" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Más en el blog</h2><ul>
+          </div><h2 id="mas-en-el-blog"><a href="#mas-en-el-blog" class="prose__anchor" aria-label="Enlace a esta sección"></a>Más en el blog</h2><ul>
 <li><a href="https://pindia.es/blog/posts/software-a-medida/">Software a medida</a>, el criterio general del desarrollo a medida.</li>
 <li><a href="https://pindia.es/blog/posts/wordpress-vs-desarrollo-medida-cantabria/">WordPress o desarrollo a medida</a>, la misma decisión aplicada a webs.</li>
 <li><a href="https://pindia.es/blog/posts/core-web-vitals-que-son/">Core Web Vitals y velocidad web</a>, por qué el rendimiento importa también en móvil.</li>
@@ -382,6 +382,7 @@
           <li><a href="/servicios/diseno-web">Diseño web</a></li>
           <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
           <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+          <li><a href="/servicios/tienda-online">Tiendas online</a></li>
           <li><a href="/servicios/posicionamiento-web">Posicionamiento web</a></li>
           <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
           <li><a href="/servicios/desarrollo-software">Desarrollo de software</a></li>
@@ -600,9 +601,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225m" defer></script>
-  <script src="/js/home.js?v=20261225m" defer></script>
-  <script src="/js/internas.js?v=20261225m" defer></script>
+  <script src="/js/main.min.js?v=20261225n" defer></script>
+  <script src="/js/home.js?v=20261225n" defer></script>
+  <script src="/js/internas.js?v=20261225n" defer></script>
 
 </body>
 </html>

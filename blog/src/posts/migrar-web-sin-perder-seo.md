@@ -16,7 +16,7 @@ draft: false
 
 Hay un momento de pánico que se repite: la empresa lanza la web nueva, y a las dos o tres semanas el tráfico orgánico se ha hundido. La web es más bonita, más rápida y mejor en todo. Pero ya no aparece donde aparecía, y lo que antes traía clientes ahora no trae nada.
 
-Casi siempre es lo mismo: **una migración mal hecha**. Es el riesgo que más vigilamos cuando alguien nos encarga un [rediseño web a medida](https://pindia.es/servicios/diseno-web), porque destruye en dos semanas lo que costó años. Y lo peor es que no se nota el día del lanzamiento, cuando aún se podría corregir barato, sino semanas después, cuando ya has celebrado la web nueva.
+Casi siempre es lo mismo: **una migración mal hecha**. Es el riesgo que más vigilamos cuando alguien nos encarga un [rediseño web](https://pindia.es/servicios/rediseno-web), porque destruye en dos semanas lo que costó años. Y lo peor es que no se nota el día del lanzamiento, cuando aún se podría corregir barato, sino semanas después, cuando ya has celebrado la web nueva.
 
 ## Lo que suele pasar
 

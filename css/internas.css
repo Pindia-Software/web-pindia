@@ -22,7 +22,7 @@ body.in { background: #fff; color: var(--tinta); }
 .in .in-hero { --u: min(1vw, 1.68vh); --crema: #EFEEEA; background: var(--crema); color: var(--navy); align-content: stretch; --accent: var(--coral); --text-1: var(--navy); --text-2: var(--navy); --text-3: var(--navy); }
 .in-hero :is(.ar-hero__title, .ar-hero__kick, .ar-hero__sub, .ar-hero__sub b, .in-migas, .in-nota) { color: inherit; }
 /* Titulares en negro; el resto del texto, navy. Las fichas, blancos hasta el paso a claro */
-.in-hero:is(:not(.in-hero--caso), .is-claro) h1.ar-hero__title { color: #000; }
+.in-hero:is(:not(.in-hero--caso), .is-claro) .ar-hero__title { color: #000; }
 .in-hero .ar-hero__sub a { color: inherit !important; }
 .in-hero .btn--secondary { border-color: currentColor; color: inherit; background: transparent; }
 .in-hero .btn--secondary:hover { background: var(--navy); color: #fff; }
@@ -276,6 +276,7 @@ body.in { background: #fff; color: var(--tinta); }
 .in-razones__sub { margin: clamp(1.75rem, 4vw, 3.5rem) 0 clamp(3.5rem, 8vw, 8rem) auto; width: 50%; font-size: clamp(1.25rem, 2vw, 1.9rem); letter-spacing: -.035em; line-height: 1.2; }
 .in-razones__fila { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; align-items: start; padding-block: clamp(1.5rem, 2.6vw, 2.5rem); border-top: 2px solid #000; }
 .in-razones__fila h3 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(2.2rem, 4.4vw, 4.6rem); letter-spacing: -.045em; line-height: .92; text-wrap: balance; }
+.in-razones__fila p a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
 .in-razones__fila p { margin: 0; max-width: 46ch; font-size: clamp(1.05rem, 1.25vw, 1.2rem); line-height: 1.45; }
 
 /* Lecturas: los artículos con la tinta que llevan en el blog */
@@ -487,6 +488,10 @@ body.in { background: #fff; color: var(--tinta); }
 .bl-portada .in-migas, .bl-portada .in-migas a:hover { color: inherit; }
 .bl-portada__titulo { margin: 0; font-family: var(--serif); font-weight: 400; font-size: min(15vw, 27vh); line-height: .8; letter-spacing: -.055em; text-wrap: balance; padding-bottom: .12em; }
 .bl-portada__titulo--largo { font-size: min(11vw, 23vh); line-height: .86; }
+.bl-portada__kick { grid-column: 1 / -1; margin: 0 0 clamp(1rem, 2.5vh, 1.75rem); font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(1.15rem, 1.6vw, 1.6rem); letter-spacing: -.02em; line-height: 1.1; color: inherit; }
+.bl-portada .ar-wrap:has(.bl-portada__kick) { grid-template-rows: auto auto auto auto 1fr; }
+.bl-portada .bl-portada__kick ~ .blog-card .blog-card__cover-link { grid-row: 4 / span 2; }
+.bl-portada .bl-portada__kick ~ .blog-card .blog-card__body { grid-row: 5; }
 .bl-portada__sub { grid-column: 1; margin: clamp(1.5rem, 4vh, 3rem) 0 0; max-width: 34ch; font-size: 1.1rem; line-height: 1.35; letter-spacing: -.02em; }
 /* El artículo de portada ocupa la rejilla de la portada: texto abajo a la
    izquierda, foto a sangre a la derecha y hasta el pie */
@@ -646,6 +651,15 @@ body.in { background: #fff; color: var(--tinta); }
 .in--serv .price-card.price-card { background: #EFEEEA; }
 .in--serv .price-card.is-featured.is-featured { background: #000; --text-1: #fff; --text-2: #fff; --text-3: #fff; color: #fff; }
 .in--serv .price-card .price-card__price { font-size: clamp(4rem, 8vw, 8.5rem); font-weight: 800; letter-spacing: -.07em; line-height: .9; }
+/* Precios en tres columnas dentro de una sección a una tinta */
+.in--serv .in-precios { margin-top: clamp(3rem, 6vw, 6rem); }
+.in--serv .in-precios .price-card__tier { font-family: var(--serif); font-weight: 400; font-size: clamp(1.7rem, 2.4vw, 2.6rem); letter-spacing: -.035em; line-height: 1; text-transform: none; margin: 0 0 1.5rem; min-height: 2em; color: inherit; }
+.in--serv .in-precios .price-card.price-card { color: #000; --text-1: #000; --text-2: #000; --text-3: #000; }
+.in--serv .in-precios .price-card.is-featured.is-featured { color: #fff; --text-1: #fff; --text-2: #fff; --text-3: #fff; }
+.in--serv .in-precios .price-card__unit { font-size: 1rem; }
+.in--serv .in-precios .price-card .price-card__price { font-size: clamp(3rem, 5vw, 5.4rem); white-space: nowrap; }
+.in--serv .in-precios:has(+ .in-precios__nota) .price-card__features { font-size: 1rem; }
+.in--serv .in-tinta .in-precios__nota { max-width: 62ch; margin: clamp(1.5rem, 3vw, 2.5rem) 0 0; font-size: 1.05rem; line-height: 1.45; }
 /* Dudas */
 .in--serv .faq-accordion { margin-top: clamp(3rem, 6vw, 6rem); }
 .in--serv .faq-item.faq-item.faq-item { border: 0; border-top: 2px solid #000; }

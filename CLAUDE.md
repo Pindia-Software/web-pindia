@@ -58,6 +58,8 @@ web-pindia/
 │   │   ├── diseno-web-torrelavega.html   (variante local del Besaya)
 │   │   ├── desarrollo-software.html
 │   │   ├── apps-mobile-api.html
+│   │   ├── tienda-online.html
+│   │   ├── rediseno-web.html
 │   │   ├── mantenimiento-web.html
 │   │   └── posicionamiento-web.html
 │   └── partials/                 ← componentes reutilizables
@@ -225,6 +227,12 @@ La sección siguiente (`.ar-intro--lema`) dice «Amamos las marcas con CARÁCTER
 **«qué hacemos»** (24-dic-2026): el círculo blanco que sube sobre las cifras es el borde curvo de la propia sección (`.ar-serv::before`, `--c` lo aplana desde `js/home.js`). No volver a hacerlo con una capa fija aparte: en iPhone se desincronizaba y el texto quedaba sobre el negro.
 
 **Aviso de cookies** (24-dic-2026): panel negro con la voz de la home, sin mascota ni emoji. Rechazar y Aceptar pesan lo mismo; Configurar va como enlace. En los ajustes, las categorías son filas con línea.
+
+## Encabezados y SEO (24-dic-2026)
+
+- **El `<h1>` es la línea pequeña del hero**, no el titular gigante: describe la página con la búsqueda que se quiere ganar. El titular gigante es un `<p class="ar-hero__title">`. En las interiores, el H1 es `<h1 id="page-hero-title" class="ar-hero__kick">`. Excepciones: Torrelavega, contacto, las legales y las fichas de proyecto cuyo titular ya dice quién es el cliente.
+- **Reparto de búsquedas**, para que las páginas no compitan entre sí: la home, «agencia» y marca; `/servicios/diseno-web`, «diseño web Santander» y «Cantabria»; el post `diseno-web-a-medida`, «diseño web a medida»; `/servicios/tienda-online`, «tiendas online Santander»; el post `tienda-online-a-medida`, «tienda online a medida».
+- Los precios de las landings van en `in-precios` (tres `price-card`) y salen de la tabla de precios.
 
 ## Páginas interiores (24-dic-2026)
 

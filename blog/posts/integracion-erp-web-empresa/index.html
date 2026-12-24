@@ -36,10 +36,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225m">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225n">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225m">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225m">
+  <link rel="stylesheet" href="/css/home.css?v=20261225n">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225n">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -151,9 +151,9 @@
         <div class="post__body prose" itemprop="articleBody">
           <p>Cuando una empresa nos pide hacer una web &quot;que se conecte con el ERP&quot;, la primera reunión no va de tecnología. Va de procesos. Porque integrar la web con el ERP es, antes que nada, una decisión sobre qué quieres dejar de hacer a mano. Y eso pide bajar al detalle.</p>
 <p>Un aviso para que no pierdas el tiempo: este artículo va de <strong>conectar la web con el ERP que ya tienes</strong>. Si lo que te estás planteando es desarrollar un sistema de gestión propio porque el estándar se te queda corto, esa es otra conversación y está en <a href="https://pindia.es/blog/posts/erp-a-medida/">ERP a medida</a>.</p>
-<h2 id="por-que-integrar-la-web-con-el-erp"><a href="#por-que-integrar-la-web-con-el-erp" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Por qué integrar la web con el ERP</h2><p>La razón no es estética: es <strong>eliminar trabajo manual y errores</strong>. Catálogos que se actualizan en la web sin que nadie los toque, pedidos que entran en el ERP sin reescribirse, stock real reflejado en la tienda online, presupuestos que generan factura, clientes que ven sus pedidos en un área privada.</p>
+<h2 id="por-que-integrar-la-web-con-el-erp"><a href="#por-que-integrar-la-web-con-el-erp" class="prose__anchor" aria-label="Enlace a esta sección"></a>Por qué integrar la web con el ERP</h2><p>La razón no es estética: es <strong>eliminar trabajo manual y errores</strong>. Catálogos que se actualizan en la web sin que nadie los toque, pedidos que entran en el ERP sin reescribirse, stock real reflejado en la tienda online, presupuestos que generan factura, clientes que ven sus pedidos en un área privada.</p>
 <p>En empresas que trabajan con cientos de referencias o decenas de pedidos diarios, automatizar bien estos flujos puede liberar <strong>media jornada de una persona al día</strong>. Eso paga la integración en pocos meses.</p>
-<h2 id="cuando-tiene-sentido-y-cuando-no"><a href="#cuando-tiene-sentido-y-cuando-no" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuándo tiene sentido y cuándo no</h2><p><strong>Tiene sentido</strong> si tu empresa cumple alguna de estas:</p>
+<h2 id="cuando-tiene-sentido-y-cuando-no"><a href="#cuando-tiene-sentido-y-cuando-no" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuándo tiene sentido y cuándo no</h2><p><strong>Tiene sentido</strong> si tu empresa cumple alguna de estas:</p>
 <ul>
 <li>Tienes un catálogo de productos que cambia con frecuencia</li>
 <li>Vendes online y manejas stock que también vendes offline</li>
@@ -167,18 +167,18 @@
 <li>Tu producto es 100% personalizado y cada presupuesto es nuevo</li>
 <li>Tu ERP es tan antiguo que no tiene API ni capacidad de exportar de forma automatizable</li>
 </ul>
-<h2 id="que-erps-vemos-en-cantabria"><a href="#que-erps-vemos-en-cantabria" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Qué ERPs vemos en Cantabria</h2><p>En el tejido empresarial cántabro nos cruzamos sobre todo con:</p>
+<h2 id="que-erps-vemos-en-cantabria"><a href="#que-erps-vemos-en-cantabria" class="prose__anchor" aria-label="Enlace a esta sección"></a>Qué ERPs vemos en Cantabria</h2><p>En el tejido empresarial cántabro nos cruzamos sobre todo con:</p>
 <p><strong>Holded</strong>: muy extendido en pymes y servicios profesionales. API decente, integración razonable. Es uno de los más fáciles de conectar con la web.</p>
 <p><strong>A3 (Wolters Kluwer)</strong>: muy presente en asesorías y empresas con cierto volumen. Integración posible pero más exigente. Suele requerir intermediario o ETL.</p>
 <p><strong>Sage 50, Sage 200</strong>: clásicos en industria y distribución. Integración sólida si se hace bien, requiere tiempo.</p>
 <p><strong>SAP Business One</strong>: grupos industriales medianos. Integración compleja pero potente.</p>
 <p><strong>ERPs sectoriales</strong> (construcción, transporte, taller mecánico): cada uno con su realidad. A veces se integran con webhook sencillo, otras requiere pasarela a medida.</p>
-<h2 id="los-procesos-que-mas-rentan-automatizar"><a href="#los-procesos-que-mas-rentan-automatizar" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Los procesos que más rentan automatizar</h2><p><strong>Sincronización de catálogo</strong>. Productos, precios, descripciones, categorías que se actualizan en el ERP y aparecen automáticamente en la web. Es el primer caso de uso de la mayoría de proyectos.</p>
+<h2 id="los-procesos-que-mas-rentan-automatizar"><a href="#los-procesos-que-mas-rentan-automatizar" class="prose__anchor" aria-label="Enlace a esta sección"></a>Los procesos que más rentan automatizar</h2><p><strong>Sincronización de catálogo</strong>. Productos, precios, descripciones, categorías que se actualizan en el ERP y aparecen automáticamente en la web. Es el primer caso de uso de la mayoría de proyectos.</p>
 <p><strong>Pedidos online → ERP</strong>. Lo que entra por la web se da de alta como pedido en el ERP, sin reescribir. Reduce errores y libera horas.</p>
 <p><strong>Stock real</strong>. La tienda muestra disponibilidad real de almacén. Evita vender lo que no hay (y la consiguiente devolución frustrante).</p>
 <p><strong>Área privada del cliente</strong>. El cliente ve sus pedidos, facturas y albaranes desde la web. Tirando del ERP. Reduce llamadas a administración.</p>
 <p><strong>Configuradores de producto B2B</strong>. El cliente configura producto, ve precio según tarifa propia, descarga presupuesto y lo confirma. El ERP recibe el pedido listo.</p>
-<h2 id="cuanto-cuesta-integrar-la-web-con-el-erp"><a href="#cuanto-cuesta-integrar-la-web-con-el-erp" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuánto cuesta integrar la web con el ERP</h2><p>Depende mucho del ERP y del alcance, pero rangos orientativos para una empresa cántabra de tamaño medio:</p>
+<h2 id="cuanto-cuesta-integrar-la-web-con-el-erp"><a href="#cuanto-cuesta-integrar-la-web-con-el-erp" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuánto cuesta integrar la web con el ERP</h2><p>Depende mucho del ERP y del alcance, pero rangos orientativos para una empresa cántabra de tamaño medio:</p>
 <ul>
 <li><strong>Sincronización básica de catálogo</strong> (un sentido, una vez al día): desde <strong>1.500-3.000 euros</strong></li>
 <li><strong>Sincronización bidireccional con stock y pedidos</strong>: <strong>3.500-8.000 euros</strong></li>
@@ -186,11 +186,11 @@
 <li><strong>Configurador B2B integrado</strong>: <strong>6.000-15.000 euros</strong> según complejidad</li>
 </ul>
 <p>A esto se suma mantenimiento, porque las APIs cambian y el ERP también.</p>
-<h2 id="lo-que-falla-en-integraciones-mal-hechas"><a href="#lo-que-falla-en-integraciones-mal-hechas" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Lo que falla en integraciones mal hechas</h2><p><strong>No definir bien la fuente de verdad</strong>. ¿Si un dato cambia en la web y en el ERP, cuál gana? Si no se decide al principio, hay líos.</p>
+<h2 id="lo-que-falla-en-integraciones-mal-hechas"><a href="#lo-que-falla-en-integraciones-mal-hechas" class="prose__anchor" aria-label="Enlace a esta sección"></a>Lo que falla en integraciones mal hechas</h2><p><strong>No definir bien la fuente de verdad</strong>. ¿Si un dato cambia en la web y en el ERP, cuál gana? Si no se decide al principio, hay líos.</p>
 <p><strong>No prever errores</strong>. ¿Qué pasa si el ERP está caído cuando la web envía un pedido? Hay que diseñar reintentos y notificaciones.</p>
 <p><strong>No tener entorno de pruebas</strong>. Tocar la integración en producción es la mejor receta para romperle un día completo a la empresa.</p>
 <p><strong>No documentar</strong>. Si nadie entiende cómo funciona la integración, en seis meses se habrá convertido en una caja negra que nadie quiere tocar.</p>
-<h2 id="como-lo-abordamos-en-pindia"><a href="#como-lo-abordamos-en-pindia" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cómo lo abordamos en Pindia</h2><p>Las integraciones entran dentro de nuestro trabajo de <a href="https://pindia.es/servicios/desarrollo-software">desarrollo de software a medida</a>. Solemos empezar con un taller de un par de horas con el cliente para mapear procesos, decidir qué automatizamos primero y qué se queda manual a propósito. La regla básica: automatizar lo que se hace cada día y que apenas cambia. Lo que es excepcional, déjalo manual: programarlo no compensa. El conector se construye a medida contra tu ERP, no hay un <a href="https://pindia.es/servicios/desarrollo-software">software estándar</a> que encaje sin tocarlo.</p>
+<h2 id="como-lo-abordamos-en-pindia"><a href="#como-lo-abordamos-en-pindia" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cómo lo abordamos en Pindia</h2><p>Las integraciones entran dentro de nuestro trabajo de <a href="https://pindia.es/servicios/desarrollo-software">desarrollo de software a medida</a>. Solemos empezar con un taller de un par de horas con el cliente para mapear procesos, decidir qué automatizamos primero y qué se queda manual a propósito. La regla básica: automatizar lo que se hace cada día y que apenas cambia. Lo que es excepcional, déjalo manual: programarlo no compensa. El conector se construye a medida contra tu ERP, no hay un <a href="https://pindia.es/servicios/desarrollo-software">software estándar</a> que encaje sin tocarlo.</p>
 <p>Si tu empresa en Cantabria está perdiendo horas en tareas administrativas que podrían fluir solas entre el ERP y la web, <a href="/contacto/">hablemos</a>. En la primera reunión te decimos honestamente si la inversión te va a salir a cuenta o no.</p>
 
         </div>
@@ -325,6 +325,7 @@
           <li><a href="/servicios/diseno-web">Diseño web</a></li>
           <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
           <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+          <li><a href="/servicios/tienda-online">Tiendas online</a></li>
           <li><a href="/servicios/posicionamiento-web">Posicionamiento web</a></li>
           <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
           <li><a href="/servicios/desarrollo-software">Desarrollo de software</a></li>
@@ -543,9 +544,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225m" defer></script>
-  <script src="/js/home.js?v=20261225m" defer></script>
-  <script src="/js/internas.js?v=20261225m" defer></script>
+  <script src="/js/main.min.js?v=20261225n" defer></script>
+  <script src="/js/home.js?v=20261225n" defer></script>
+  <script src="/js/internas.js?v=20261225n" defer></script>
 
 </body>
 </html>

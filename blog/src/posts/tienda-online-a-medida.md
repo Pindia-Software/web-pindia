@@ -18,7 +18,7 @@ Una **tienda online a medida** es un ecommerce desarrollado para tu negocio y tu
 
 Cuesta más que arrancar una plantilla y tarda más en estar lista. A cambio, dejas de pelearte con los límites de un tema genérico y consigues una tienda que hace exactamente lo que tu operativa necesita, sin plugins pegados con celo.
 
-Hacemos [desarrollo de software y web a medida](https://pindia.es/servicios/desarrollo-software), así que tenemos un sesgo evidente y lo ponemos por delante. También te vamos a decir con claridad cuándo una plantilla estándar te resuelve y no necesitas un **desarrollo ecommerce** a medida.
+Hacemos [tiendas online a medida](https://pindia.es/servicios/tienda-online), así que tenemos un sesgo evidente y lo ponemos por delante. También te vamos a decir con claridad cuándo una plantilla estándar te resuelve y no necesitas un **desarrollo ecommerce** a medida.
 
 ## Qué es una tienda online a medida (y qué no)
 

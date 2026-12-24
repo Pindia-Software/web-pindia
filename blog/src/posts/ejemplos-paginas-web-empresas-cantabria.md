@@ -105,7 +105,7 @@ Ya que estás comparando, tres cosas que puedes comprobar tú en dos minutos y q
 
 ## Si quieres ver más
 
-Cada proyecto tiene en el [portfolio](/proyectos/) su ficha con capturas, el reto, las decisiones de diseño y la tecnología. Si tu sector no aparece aquí, también te podemos contar cómo plantearíamos un [diseño web a medida en Cantabria](https://pindia.es/servicios/diseno-web) para tu caso.
+Cada proyecto tiene en el [portfolio](/proyectos/) su ficha con capturas, el reto, las decisiones de diseño y la tecnología. Si tu sector no aparece aquí, también te podemos contar cómo plantearíamos un [diseño web a medida en Cantabria](https://pindia.es/servicios/diseno-web) para tu caso. Y si estás en la comarca del Besaya, tenemos una página sobre [diseño web en Torrelavega](https://pindia.es/servicios/diseno-web-torrelavega).
 
 Si estás valorando rehacer la web de tu empresa, [hablemos](/contacto/). Te enseñamos el proyecto que más se parezca al tuyo y empezamos por ahí.
 

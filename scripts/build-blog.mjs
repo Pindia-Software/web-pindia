@@ -44,7 +44,7 @@ const BLOG_OUT  = join(ROOT, 'blog');
 const PARTIALS  = join(ROOT, 'src', 'partials');
 const SITE_URL  = 'https://pindia.es';
 const PER_PAGE  = 6;
-const ASSET_VER = 'v=20261225m';
+const ASSET_VER = 'v=20261225n';
 
 // Autora de referencia del blog. Su perfil se enlaza desde el schema (Person.sameAs)
 // y desde la caja de autor al final de cada post: es señal de E-E-A-T, que Google
@@ -165,7 +165,7 @@ renderer.heading = function({ text, depth, tokens }) {
   const inline = this.parser.parseInline(tokens);
   const plain = tokens.map(t => t.text || t.raw || '').join('');
   const id = slugify(plain);
-  return `<h${depth} id="${id}"><a href="#${id}" class="prose__anchor" aria-label="Enlace a esta sección">#</a>${inline}</h${depth}>`;
+  return `<h${depth} id="${id}"><a href="#${id}" class="prose__anchor" aria-label="Enlace a esta sección"></a>${inline}</h${depth}>`;
 };
 
 renderer.strong = function({ tokens }) {
@@ -680,7 +680,8 @@ ${commonHead({
     <section class="bl-portada ${tintaPortada}" id="hero" data-nav="${tintaPortada === 'tinta-navy' ? 'oscuro' : 'tinta'}" aria-labelledby="blog-hero-title">
       <div class="ar-wrap">
         ${breadcrumbHTML}
-        <h1 id="blog-hero-title" class="bl-portada__titulo${heroTitle.length > 26 ? ' bl-portada__titulo--largo' : ''}">${escapeHTML(heroTitle)}</h1>
+        ${activeTag ? '' : `<h1 id="blog-hero-title" class="bl-portada__kick">Blog de diseño web, SEO y software para empresas${isFirst ? '' : `, página ${pageNum}`}</h1>`}
+        <${activeTag ? 'h1 id="blog-hero-title"' : 'p'} class="bl-portada__titulo${heroTitle.length > 26 ? ' bl-portada__titulo--largo' : ''}">${escapeHTML(heroTitle)}</${activeTag ? 'h1' : 'p'}>
         <p class="bl-portada__sub">${heroSubtitle}</p>
         ${portada.replace('loading="lazy"', 'loading="eager" fetchpriority="high"').replace(/tinta-\w+/, tintaPortada)}
       </div>
@@ -801,6 +802,7 @@ function renderSitemap(posts, totalPages, tagPlan = []) {
     { loc: `${SITE_URL}/servicios/diseno-web`,               lastmod: pageLastModified('src/servicios/diseno-web.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/servicios/diseno-web-torrelavega`,   lastmod: pageLastModified('src/servicios/diseno-web-torrelavega.html'), changefreq: 'monthly', priority: '0.7' },
     { loc: `${SITE_URL}/servicios/rediseno-web`,             lastmod: pageLastModified('src/servicios/rediseno-web.html'), changefreq: 'monthly', priority: '0.8' },
+    { loc: `${SITE_URL}/servicios/tienda-online`,            lastmod: pageLastModified('src/servicios/tienda-online.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/servicios/desarrollo-software`,      lastmod: pageLastModified('src/servicios/desarrollo-software.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/servicios/apps-mobile-api`,          lastmod: pageLastModified('src/servicios/apps-mobile-api.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/servicios/mantenimiento-web`,        lastmod: pageLastModified('src/servicios/mantenimiento-web.html'), changefreq: 'monthly', priority: '0.8' },

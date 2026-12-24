@@ -36,10 +36,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225m">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225n">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225m">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225m">
+  <link rel="stylesheet" href="/css/home.css?v=20261225n">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225n">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -155,16 +155,16 @@
         </aside>
         <div class="post__body prose" itemprop="articleBody">
           <p>Google cambió las reglas. Hace años la velocidad importaba &quot;un poco&quot;. Hoy es un factor de ranking directo que puede costar clientes, y una de las primeras cosas que miramos en cualquier proyecto de <a href="https://pindia.es/servicios/posicionamiento-web">posicionamiento web</a>. Core Web Vitals son tres números que miden cómo experimenta alguien tu web en realidad. No es teoría; es lo que Google ve cuando entra en tu sitio.</p>
-<h2 id="que-son-core-web-vitals"><a href="#que-son-core-web-vitals" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Qué son Core Web Vitals</h2><p>Google vigila tres cosas en tu web:</p>
+<h2 id="que-son-core-web-vitals"><a href="#que-son-core-web-vitals" class="prose__anchor" aria-label="Enlace a esta sección"></a>Qué son Core Web Vitals</h2><p>Google vigila tres cosas en tu web:</p>
 <p><strong>LCP (Largest Contentful Paint).</strong> Cuánto tarda en verse el contenido principal. Si tienes una foto grande, un párrafo importante o un vídeo, LCP mide cuándo ese elemento está visible para el usuario. Si tarda más de 2,5 segundos, está en rojo.</p>
 <p><strong>INP (Interaction to Next Paint).</strong> Cómo responde tu web a una interacción. Alguien hace clic en un botón, escribe en un campo, y tú necesitas responder en menos de 200 milisegundos. Si tardas más, la web se siente &quot;muerta&quot;.</p>
 <p><strong>CLS (Cumulative Layout Shift).</strong> Los elementos no pueden saltar de un lado a otro mientras se carga. Imágenes sin dimensiones definidas, anuncios que aparecen de repente, tipografías que cambian de tamaño: eso suma puntos negativos.</p>
 <p>Los tres están en la Search Console de Google. Si miras tu página de &quot;Experiencia &gt; Core Web Vitals&quot;, ves datos de usuarios reales (no simulados). Esos datos es lo que Google usa para rankear.</p>
-<h2 id="por-que-importa-el-negocio-detras"><a href="#por-que-importa-el-negocio-detras" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Por qué importa: el negocio detrás</h2><p>Una página que carga mal no solo pierde posiciones SEO. Pierde clientes en directo.</p>
+<h2 id="por-que-importa-el-negocio-detras"><a href="#por-que-importa-el-negocio-detras" class="prose__anchor" aria-label="Enlace a esta sección"></a>Por qué importa: el negocio detrás</h2><p>Una página que carga mal no solo pierde posiciones SEO. Pierde clientes en directo.</p>
 <p>Datos de Google: un aumento de 100 milisegundos en LCP puede reducir conversiones un 7%. Si tu web genera 1.000 consultas al mes y convierte el 10%, esos 100ms pueden ser 7 clientes perdidos cada mes. Al año, casi 100.</p>
 <p>Pero hay más. Cuando entras a una web y esperas más de 3 segundos, tiendes a irte. No porque sea infinito, sino porque hay otras opciones a un clic. En Cantabria, donde probablemente tus competidores están intentando lo mismo, ese cambio de experiencia es brutal.</p>
 <p>Google lo sabe. Por eso penaliza en ranking. No es capricho: es que cuando tú estés en la posición 4 en vez de la 2 por culpa de Core Web Vitals malos, generarás menos tráfico. Punto.</p>
-<h2 id="lcp-contenido-principal-lento"><a href="#lcp-contenido-principal-lento" class="prose__anchor" aria-label="Enlace a esta sección">#</a>LCP: contenido principal lento</h2><p>LCP es &quot;cuándo ves lo importante&quot;. Si tu home lleva un video de fondo con autoplay, ese vídeo es el elemento más grande. LCP espera a que cargue. Si pesa 15 MB, acabas de esperar 5 segundos en ADSL.</p>
+<h2 id="lcp-contenido-principal-lento"><a href="#lcp-contenido-principal-lento" class="prose__anchor" aria-label="Enlace a esta sección"></a>LCP: contenido principal lento</h2><p>LCP es &quot;cuándo ves lo importante&quot;. Si tu home lleva un video de fondo con autoplay, ese vídeo es el elemento más grande. LCP espera a que cargue. Si pesa 15 MB, acabas de esperar 5 segundos en ADSL.</p>
 <p>Los culpables habituales:</p>
 <ul>
 <li><strong>Fotos sin optimizar.</strong> Imágenes de varios megas donde bastaría un WebP de 300 KB. Es lo más común y lo más fácil de arreglar.</li>
@@ -173,7 +173,7 @@
 <li><strong>API lenta.</strong> Un widget que llama a una API externa (stats, reviews en directo). Si la API tarda 3 segundos, LCP = 3 segundos.</li>
 </ul>
 <p>Mejora rápida: <strong>cargar lo importante primero, el resto después.</strong> Es sencillo, pero requiere disciplina.</p>
-<h2 id="inp-respuesta-al-usuario"><a href="#inp-respuesta-al-usuario" class="prose__anchor" aria-label="Enlace a esta sección">#</a>INP: respuesta al usuario</h2><p>INP mide cuánto tarda tu web en responder. Haces clic en &quot;añadir al carrito&quot;, la página procesa, y tienes retroalimentación (el carrito actualiza, un spinner gira, algo pasa). Si eso tarda más de 200ms, está mal.</p>
+<h2 id="inp-respuesta-al-usuario"><a href="#inp-respuesta-al-usuario" class="prose__anchor" aria-label="Enlace a esta sección"></a>INP: respuesta al usuario</h2><p>INP mide cuánto tarda tu web en responder. Haces clic en &quot;añadir al carrito&quot;, la página procesa, y tienes retroalimentación (el carrito actualiza, un spinner gira, algo pasa). Si eso tarda más de 200ms, está mal.</p>
 <p>Dónde falla:</p>
 <ul>
 <li><strong>JavaScript bloqueante.</strong> Scripts que no dejan que el navegador haga nada mientras procesan. Una validación de formulario en JavaScript sin optimizar puede bloquear 500ms.</li>
@@ -182,7 +182,7 @@
 </ul>
 <p>Ejemplo de la vida real: una web de agencias llevaba un formulario de presupuesto interactivo. Cada vez que escribías en un campo, hacía un cálculo en JavaScript. A partir del campo 5, cada keystroke tardaba 800ms en procesarse. Usuario abandonaba a mitad de rellenar.</p>
 <p>Solución: hacer los cálculos en Web Worker (hilo separado) o debounce (esperar a que dejes de escribir para calcular).</p>
-<h2 id="cls-contenido-que-salta"><a href="#cls-contenido-que-salta" class="prose__anchor" aria-label="Enlace a esta sección">#</a>CLS: contenido que salta</h2><p>CLS mide &quot;desplazamientos inesperados&quot;. Entras en una página, empiezas a leer, y de repente una imagen se carga y todo baja 200 píxeles. Molesto. Repítelo diez veces en una sesión, y el usuario siente que la web es caótica.</p>
+<h2 id="cls-contenido-que-salta"><a href="#cls-contenido-que-salta" class="prose__anchor" aria-label="Enlace a esta sección"></a>CLS: contenido que salta</h2><p>CLS mide &quot;desplazamientos inesperados&quot;. Entras en una página, empiezas a leer, y de repente una imagen se carga y todo baja 200 píxeles. Molesto. Repítelo diez veces en una sesión, y el usuario siente que la web es caótica.</p>
 <p>Culpables típicos:</p>
 <ul>
 <li><strong>Imágenes sin altura.</strong> <code>&lt;img src=&quot;...&quot;&gt;</code> sin atributo <code>height</code> o <code>width</code>. El navegador no sabe cuánto espacio reservar. Cuando carga, todo se recoloca.</li>
@@ -191,33 +191,33 @@
 <li><strong>Elementos flotantes tardíos.</strong> Modals, notificaciones, chat widgets que aparecen de repente.</li>
 </ul>
 <p>Aquí el remedio es fácil: <strong>siempre define dimensiones</strong> en imágenes, reserva espacio para elementos dinámicos, y carga fuentes web temprano con <code>font-display: swap</code> para evitar que cambien de tamaño.</p>
-<h2 id="como-medir-core-web-vitals"><a href="#como-medir-core-web-vitals" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cómo medir Core Web Vitals</h2><p><strong>PageSpeed Insights</strong> (pagespeed.web.dev). Introduces tu URL y Google te da una puntuación. Mira móvil, no escritorio. Si está en verde (&gt;80), bien. Amarillo (50-79), cuidado. Rojo (&lt;50), acción urgente.</p>
+<h2 id="como-medir-core-web-vitals"><a href="#como-medir-core-web-vitals" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cómo medir Core Web Vitals</h2><p><strong>PageSpeed Insights</strong> (pagespeed.web.dev). Introduces tu URL y Google te da una puntuación. Mira móvil, no escritorio. Si está en verde (&gt;80), bien. Amarillo (50-79), cuidado. Rojo (&lt;50), acción urgente.</p>
 <p><strong>Search Console.</strong> Ve a &quot;Experiencia &gt; Core Web Vitals&quot;. Aquí ves datos de usuarios reales. Es lo que Google usa para decidir ranking. Si aquí estás en rojo, SearchConsole te lo avisa.</p>
 <p><strong>WebPageTest.</strong> Más detallado que PageSpeed. Te da vídeos de la carga, cascadas de red, dónde se pierde tiempo.</p>
 <p><strong>Chrome DevTools.</strong> En el navegador, abre DevTools &gt; Lighthouse. Ejecuta una auditoría. Menos preciso que PageSpeed (que mide usuario real), pero rápido de iterar durante desarrollo.</p>
-<h2 id="que-hace-lenta-a-una-web-de-empresa"><a href="#que-hace-lenta-a-una-web-de-empresa" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Qué hace lenta a una web de empresa</h2><p>Cuando auditamos una web lenta, los culpables se repiten tanto que casi se pueden adivinar antes de mirar:</p>
+<h2 id="que-hace-lenta-a-una-web-de-empresa"><a href="#que-hace-lenta-a-una-web-de-empresa" class="prose__anchor" aria-label="Enlace a esta sección"></a>Qué hace lenta a una web de empresa</h2><p>Cuando auditamos una web lenta, los culpables se repiten tanto que casi se pueden adivinar antes de mirar:</p>
 <p><strong>Las imágenes.</strong> El sospechoso número uno, con diferencia. Fotos de varios megas subidas tal cual desde un móvil, catálogos enteros sin comprimir. Solo esto suele explicar la mitad del peso de una página.</p>
 <p><strong>Los plugins zombis.</strong> Una web con veintitantos plugins activos, la mitad sin usar y otra parte sin actualizar. Cada uno carga su JavaScript y su CSS en páginas que no los necesitan.</p>
 <p><strong>Los temas todo en uno.</strong> Plantillas que traen animaciones, sliders y constructores para mil casos de uso, y tu web los carga aunque uses tres bloques. Si notas la web pesada y llevas un constructor visual, casi siempre es por aquí.</p>
 <p><strong>El alojamiento.</strong> Hostings compartidos donde tu web convive con cientos más. Cuando a un vecino le entra tráfico, lo pagas tú.</p>
 <p><strong>Los scripts de terceros.</strong> Tres tipografías externas, un chat, un mapa de calor, un píxel y un gestor de etiquetas con todo dentro. Dos segundos de carga solo en cosas que no son tu contenido.</p>
-<h2 id="por-que-no-se-arregla-instalando-un-plugin"><a href="#por-que-no-se-arregla-instalando-un-plugin" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Por qué no se arregla instalando un plugin</h2><p>Es la reacción natural: si el problema es la velocidad, instalo un plugin de caché y listo. Funciona a medias y por poco tiempo, y conviene saber por qué.</p>
+<h2 id="por-que-no-se-arregla-instalando-un-plugin"><a href="#por-que-no-se-arregla-instalando-un-plugin" class="prose__anchor" aria-label="Enlace a esta sección"></a>Por qué no se arregla instalando un plugin</h2><p>Es la reacción natural: si el problema es la velocidad, instalo un plugin de caché y listo. Funciona a medias y por poco tiempo, y conviene saber por qué.</p>
 <p>Un plugin de caché mejora la primera métrica y no toca las otras dos. La respuesta a la interacción depende de qué JavaScript se ejecuta y cuándo, y eso hay que mirarlo caso por caso. La estabilidad visual depende de cómo esté construido el maquetado, y ningún plugin va a reservarle el hueco a un banner que aparece tarde.</p>
 <p>Y hay un efecto secundario que vemos a menudo: la optimización agresiva por plugin rompe cosas. Se difiere un script que hacía falta, se comprime una imagen que era el logo, deja de funcionar un formulario. Sin alguien que sepa qué está tocando, cambias un problema medible por otro que no ves.</p>
 <p>Por eso una optimización seria empieza por medir con datos de usuarios reales y por decidir qué merece la pena tocar, no por instalar nada.</p>
 <p>Y hay un punto en el que optimizar deja de salir a cuenta y compensa más un <a href="https://pindia.es/servicios/diseno-web">diseño web a medida</a> construido rápido desde el principio.</p>
-<h2 id="cuanto-cuesta-arreglarlo"><a href="#cuanto-cuesta-arreglarlo" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuánto cuesta arreglarlo</h2><p>Una auditoría de rendimiento con datos de usuario real y un plan priorizado se mueve entre 300 y 600 euros. Aplicar las mejoras, según el alcance, entre 600 y 2.000.</p>
+<h2 id="cuanto-cuesta-arreglarlo"><a href="#cuanto-cuesta-arreglarlo" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuánto cuesta arreglarlo</h2><p>Una auditoría de rendimiento con datos de usuario real y un plan priorizado se mueve entre 300 y 600 euros. Aplicar las mejoras, según el alcance, entre 600 y 2.000.</p>
 <p>En la mayoría de pymes se amortiza en pocos meses, y no por el SEO: por la gente que sí llega a ver la web.</p>
-<h2 id="cuando-optimizar-y-cuando-rehacer"><a href="#cuando-optimizar-y-cuando-rehacer" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Cuándo optimizar y cuándo rehacer</h2><p>Esta es la conversación que de verdad importa, y merece honestidad porque a veces optimizar es tirar el dinero.</p>
+<h2 id="cuando-optimizar-y-cuando-rehacer"><a href="#cuando-optimizar-y-cuando-rehacer" class="prose__anchor" aria-label="Enlace a esta sección"></a>Cuándo optimizar y cuándo rehacer</h2><p>Esta es la conversación que de verdad importa, y merece honestidad porque a veces optimizar es tirar el dinero.</p>
 <p><strong>Optimizar tiene sentido</strong> si tu web tiene menos de cinco años, el problema está localizado (las imágenes, un componente, el alojamiento) y la estructura técnica de debajo es sólida.</p>
 <p><strong>Rehacer tiene sentido</strong> si la web arrastra varios males a la vez, depende de tecnología que ya no se mantiene, o si sumando los arreglos previsibles te acercas al coste de una web nueva. En ese caso, gastar en optimizar una web que tiene los días contados es dinero que no vuelve.</p>
 <p>Si estás en ese punto, los tramos de precio están en <a href="https://pindia.es/blog/posts/precio-pagina-web-cantabria/">cuánto cuesta una página web</a>.</p>
-<h2 id="mas-en-el-blog"><a href="#mas-en-el-blog" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Más en el blog</h2><ul>
+<h2 id="mas-en-el-blog"><a href="#mas-en-el-blog" class="prose__anchor" aria-label="Enlace a esta sección"></a>Más en el blog</h2><ul>
 <li><a href="../precio-pagina-web-cantabria/">Cuánto cuesta una página web</a>, si optimizar no compensa y toca rehacerla.</li>
 <li><a href="../errores-comunes-web-empresa/">Los 10 errores más comunes en webs de empresa</a>, Problemas que ralentizan tu web.</li>
 <li><a href="../tu-web-cumple-ley/">¿Tu web cumple con la ley?</a>, Si optimizas Core Web Vitals, asegúrate también de cumplir RGPD.</li>
 </ul>
-<h2 id="siguiente-paso"><a href="#siguiente-paso" class="prose__anchor" aria-label="Enlace a esta sección">#</a>Siguiente paso</h2><p>¿Quieres saber cómo están tus Core Web Vitals? <a href="/contacto/">Hablemos</a>. Auditamos, medimos con datos de usuario real, y te decimos qué se puede hacer sin destrozar presupuesto.</p>
+<h2 id="siguiente-paso"><a href="#siguiente-paso" class="prose__anchor" aria-label="Enlace a esta sección"></a>Siguiente paso</h2><p>¿Quieres saber cómo están tus Core Web Vitals? <a href="/contacto/">Hablemos</a>. Auditamos, medimos con datos de usuario real, y te decimos qué se puede hacer sin destrozar presupuesto.</p>
 
         </div>
       </div>
@@ -351,6 +351,7 @@
           <li><a href="/servicios/diseno-web">Diseño web</a></li>
           <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
           <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+          <li><a href="/servicios/tienda-online">Tiendas online</a></li>
           <li><a href="/servicios/posicionamiento-web">Posicionamiento web</a></li>
           <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
           <li><a href="/servicios/desarrollo-software">Desarrollo de software</a></li>
@@ -569,9 +570,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225m" defer></script>
-  <script src="/js/home.js?v=20261225m" defer></script>
-  <script src="/js/internas.js?v=20261225m" defer></script>
+  <script src="/js/main.min.js?v=20261225n" defer></script>
+  <script src="/js/home.js?v=20261225n" defer></script>
+  <script src="/js/internas.js?v=20261225n" defer></script>
 
 </body>
 </html>
