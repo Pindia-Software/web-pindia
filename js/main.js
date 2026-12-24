@@ -127,21 +127,14 @@
     return true;
   }
   let pendiente = false;
-  /* El toggle es naranja; sobre la banda coral del hero no se ve. Mientras el
-     toggle caiga sobre el slab (coral en escritorio, transparente en móvil), blanco. */
+  /* El toggle es naranja: sobre fondos corales no se ve y pasa a blanco. */
   function sobreBandaCoral() {
     /* En las páginas interiores hay más fondos corales: paneles e intro */
     const t = toggle.getBoundingClientRect();
     const debajo = document.elementsFromPoint(t.left + t.width / 2, t.top + t.height / 2)
       .find(e => !barra.contains(e) && !menu.contains(e) && !toggle.contains(e));
-    if (debajo && debajo.closest('.in-panel, .in-intro[data-nav="oscuro"]')) return true;
-    const slab = document.querySelector('.ar-hero__slab');
-    if (!slab || getComputedStyle(slab).backgroundColor === 'rgba(0, 0, 0, 0)') return false;
-    const hero = slab.closest('.ar-hero') || slab.parentElement;
-    const hr = hero.getBoundingClientRect();
-    const tr = toggle.getBoundingClientRect();
-    const cy = tr.top + tr.height / 2;
-    return cy >= hr.top && cy <= hr.bottom;
+    if (debajo && debajo.closest('.in-panel, .ar-intro[data-nav="oscuro"]')) return true;
+    return false;
   }
   function revisar() {
     pendiente = false;

@@ -213,11 +213,17 @@ Convenciones:
 
 ---
 
+## Hero de la home (24-dic-2026)
+
+Solo tipografía sobre navy (`.ar-hero--home` en `css/home.css`): el comentario de cuñado en serif cursiva, NOSOTROS, DISEÑAMOS a todo el ancho y TU con la palabra que rota en coral (`js/home.js`). Todos los cuerpos salen de `--u`. La palabra más larga es «identidad»: si se añade otra más larga, comprobar que cabe en móvil. El párrafo, los botones y la nota de Google ocupan los huecos.
+
+La sección siguiente (`.ar-intro--lema`) dice «Amamos las marcas con CARÁCTER» sobre el círculo coral; CARÁCTER crece con el scroll al salir (`js/home.js`). Las fotos que cruzan el círculo solo quedan en las páginas interiores (`in-intro`).
+
 ## Páginas interiores (24-dic-2026)
 
 Todas menos la home llevan `<body class="in">` y siguen su lenguaje: `css/home.css` + `css/internas.css`, `js/home.js` + `js/internas.js` (se sirven sin minificar).
 
-- **Hero:** el titular manda, a todo el ancho y sin banda coral lateral (eso queda para la home). Tamaño según longitud: `in-hero__title--xl|l|m|s`. Servicios, índices y contacto llevan `in-hero-ventana` dentro del `<h1>` (Proyectos no: solo titular); las fichas de proyecto usan `in-hero--caso` (negro) y la captura de `in-escena` asoma debajo.
+- **Hero:** el titular manda, a todo el ancho. Tamaño según longitud: `in-hero__title--xl|l|m|s`. Servicios, índices y contacto llevan `in-hero-ventana` dentro del `<h1>` (Proyectos no: solo titular); las fichas de proyecto usan `in-hero--caso` (negro) y la captura de `in-escena` asoma debajo.
 - **Paso del hero al contenido** (24-dic-2026, como blackmadre.com): al bajar un 20 % de pantalla el hero y la sección siguiente cambian de fondo a la vez (`is-claro`), el texto se invierte y el contenido entra con `in-asoma`. Si se añade algo al hero, darle también su color en `.is-claro`.
 - **Carteles de servicios** (`in-panel`, 24-dic-2026): cada panel usa como fondo el color de su foto (`--fondo`) y una máscara borra el borde, así el objeto queda suelto. Las fotos son `cartel-*.webp`; si se cambia una, tomar el color de sus esquinas. `--t` es el cuerpo del titular en `vw`, para que llene el ancho.
 - **Galería de proyectos** (`in-galeria`, inspirada en blackmadre.com/projects): filas de la misma altura con capturas apaisadas (`--r:1.6`) y de móvil (`--r:.62`, clase `es-cartel`). Para añadir un proyecto basta un `<a>` con su `--r`; los carteles van de dos en dos para que en móvil hagan pareja.
