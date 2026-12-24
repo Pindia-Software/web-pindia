@@ -1259,7 +1259,7 @@ ul, ol { list-style: none; }
   font-weight: var(--w-sb);
   line-height: 1.4;
 }
-.intro__cursor--tu .intro__nombre { background: var(--orange); color: #FFFFFF; }
+.intro__cursor--tu .intro__nombre { background: #CF432B; color: #FFFFFF; }
 .intro__cursor--pindia .intro__nombre { background: var(--beige); color: var(--navy-main); }
 .intro__bocadillo {
   position: absolute;

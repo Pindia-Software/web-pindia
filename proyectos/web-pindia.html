@@ -33,10 +33,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225q">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
-  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225q">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225q">
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -307,7 +307,7 @@
               Nos pusimos cuatro objetivos no negociables:
             </p>
             <ul class="check-list">
-              <li><strong>Lighthouse 100</strong> en performance, accesibilidad, best-practices y SEO, sin trampas.</li>
+              <li><strong>Rendimiento y accesibilidad por encima de 95</strong> en Lighthouse, también en móvil, sin renunciar al movimiento.</li>
               <li><strong>Posicionar localmente</strong> en Cantabria sin descuidar el alcance nacional.</li>
               <li><strong>Identidad propia</strong>: que la tipografía, el color y los objetos fuesen parte real de la experiencia, no un adorno.</li>
               <li><strong>Mantenible sin dependencias</strong>: cero frameworks frontend, build sencillo, despliegue gratuito.</li>
@@ -316,16 +316,16 @@
           <div data-reveal="right">
             <div class="stat-strip" style="margin-top:0">
               <div class="stat-card">
-                <div class="stat-card__num">100</div>
-                <div class="stat-card__label">Lighthouse Performance</div>
+                <div class="stat-card__num">99</div>
+                <div class="stat-card__label">Lighthouse en móvil</div>
               </div>
               <div class="stat-card">
                 <div class="stat-card__num">100</div>
-                <div class="stat-card__label">Accesibilidad WCAG</div>
+                <div class="stat-card__label">Lighthouse accesibilidad</div>
               </div>
               <div class="stat-card">
-                <div class="stat-card__num">100</div>
-                <div class="stat-card__label">SEO técnico</div>
+                <div class="stat-card__num">0</div>
+                <div class="stat-card__label">Saltos de diseño (CLS)</div>
               </div>
               <div class="stat-card">
                 <div class="stat-card__num">0</div>
@@ -505,22 +505,22 @@
           <span class="in-linea" aria-hidden="true"></span>
           <h2 id="perf-title" class="section__headline">Core Web Vitals en verde, sin atajos</h2>
           <p class="section__sub">
-            La web sirve menos de 50 KB de JavaScript total en home y bajo 30 KB en el resto de páginas. Sin frameworks, sin runtime de hidratación, sin código muerto importado por accidente. El render crítico se completa antes de que la mayoría de webs hayan terminado de descargar su bundler.
+            Cada página carga unos 13 KB de JavaScript comprimido. Sin frameworks ni runtime de hidratación. Son medidas de laboratorio con Lighthouse, en producción y simulando un móvil de gama media con conexión lenta (diciembre de 2026).
           </p>
         </div>
 
         <div class="stat-strip" data-reveal-group>
           <div class="stat-card">
-            <div class="stat-card__num">&lt;1s</div>
-            <div class="stat-card__label">LCP medido en 4G</div>
+            <div class="stat-card__num">1,9<small style="font-size:1rem">s</small></div>
+            <div class="stat-card__label">LCP en móvil (0,5 s en escritorio)</div>
           </div>
           <div class="stat-card">
             <div class="stat-card__num">0</div>
             <div class="stat-card__label">CLS (cero saltos de layout)</div>
           </div>
           <div class="stat-card">
-            <div class="stat-card__num">&lt;50<small style="font-size:1rem">ms</small></div>
-            <div class="stat-card__label">INP en interacciones</div>
+            <div class="stat-card__num">&lt;100<small style="font-size:1rem">ms</small></div>
+            <div class="stat-card__label">Respuesta al tocar (INP)</div>
           </div>
           <div class="stat-card">
             <div class="stat-card__num">100%</div>
@@ -530,9 +530,9 @@
 
         <ul class="check-list" style="margin-top:var(--sp-12);max-width:780px">
           <li><strong>WebP siempre</strong> para imágenes raster, con <code>loading="lazy"</code> salvo above-the-fold (<code>fetchpriority="high"</code>).</li>
-          <li><strong>Fonts asíncronas</strong>: Inter cargada con <code>media="print" onload="this.media='all'"</code> para no bloquear el render.</li>
-          <li><strong>CSS sin <code>@import</code> chain</strong>: un único stylesheet minificado, crítico inline cuando aplica.</li>
-          <li><strong>JS no bloqueante</strong>: scripts al final del body, sin polyfills innecesarios, listeners pasivos para scroll.</li>
+          <li><strong>Una sola fuente precargada</strong>, alojada en casa, con una de reserva de las mismas medidas: si tarda, nada se mueve.</li>
+          <li><strong>CSS sin <code>@import</code> chain</strong>: hojas minificadas y servidas con caché de un año.</li>
+          <li><strong>JS no bloqueante</strong>: scripts con <code>defer</code>, sin polyfills innecesarios, listeners pasivos para scroll.</li>
           <li><strong>Vídeos ligeros en móvil</strong>: los de los proyectos tienen una versión vertical propia y se cargan al acercarse.</li>
           <li><strong>Aspect-ratio</strong> declarado en imágenes y vídeos para prevenir CLS al reservar espacio.</li>
         </ul>
@@ -570,7 +570,7 @@
               </div>
               <div class="stat-card">
                 <div class="stat-card__num">0</div>
-                <div class="stat-card__label">Errores axe DevTools</div>
+                <div class="stat-card__label">Errores de contraste en Lighthouse</div>
               </div>
               <div class="stat-card">
                 <div class="stat-card__num">100%</div>
@@ -715,14 +715,14 @@ Cuando una empresa busca agencia...</code></pre>
           <span class="in-linea" aria-hidden="true"></span>
           <h2 id="result-title" class="section__headline">Una web que <span class="text-accent">vende mientras duerme</span></h2>
           <p class="section__sub">
-            La web cumple lo que vende. Auditorías Lighthouse y PageSpeed Insights al 100, indexación rápida en Google, presencia en búsquedas locales de Santander, Bezana y Cantabria, y tiempos de carga que dejan en evidencia a la mayoría de competidores que dependen de un CMS pesado.
+            La web cumple lo que vende. Los tres Core Web Vitals en verde en el laboratorio, indexación rápida en Google, presencia en búsquedas locales de Santander, Bezana y Cantabria, y tiempos de carga que dejan en evidencia a la mayoría de competidores que dependen de un CMS pesado.
           </p>
         </div>
 
         <div class="stat-strip" data-reveal-group>
           <div class="stat-card">
-            <div class="stat-card__num">100/100</div>
-            <div class="stat-card__label">Lighthouse 4 categorías</div>
+            <div class="stat-card__num">3/3</div>
+            <div class="stat-card__label">Core Web Vitals en verde</div>
           </div>
           <div class="stat-card">
             <div class="stat-card__num">&lt;48h</div>
@@ -1006,9 +1006,9 @@ Cuando una empresa busca agencia...</code></pre>
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225p" defer></script>
-  <script src="/js/home.min.js?v=20261225p" defer></script>
-  <script src="/js/internas.min.js?v=20261225p" defer></script>
+  <script src="/js/main.min.js?v=20261225q" defer></script>
+  <script src="/js/home.min.js?v=20261225q" defer></script>
+  <script src="/js/internas.min.js?v=20261225q" defer></script>
 
 </body>
 </html>
