@@ -127,25 +127,68 @@
     return true;
   }
   let pendiente = false;
+  const tactil = matchMedia('(hover: none)').matches;
   /* El toggle es naranja: sobre fondos corales no se ve y pasa a blanco. */
   function sobreBandaCoral() {
     /* En las páginas interiores hay más fondos corales: paneles e intro */
     const t = toggle.getBoundingClientRect();
     const debajo = document.elementsFromPoint(t.left + t.width / 2, t.top + t.height / 2)
       .find(e => !barra.contains(e) && !menu.contains(e) && !toggle.contains(e));
-    if (debajo && debajo.closest('.in-panel, .ar-intro[data-nav="oscuro"]')) return true;
+    if (debajo && debajo.closest('.in-panel')) return true;
     return false;
   }
   function revisar() {
     pendiente = false;
-    barra.classList.toggle('es-claro', fondoClaro());
+    /* En táctil no hay velo sobre fondo claro (haría un corte con la barra de
+       Safari): el logo va en negro. */
+    const claro = fondoClaro();
+    barra.classList.toggle('es-claro', claro && !tactil);
     /* Portadas del blog: logo y botón en negro, como impresos a una tinta */
     const capa = document.elementsFromPoint(innerWidth / 2, logo.offsetTop + logo.offsetHeight / 2)
       .find(e => !barra.contains(e) && !menu.contains(e) && e !== toggle);
-    const tinta = !!(capa && capa.closest('[data-nav="tinta"]'));
+    const tinta = !!(capa && capa.closest('[data-nav="tinta"]')) || (claro && tactil);
     barra.classList.toggle('es-tinta', tinta);
     toggle.classList.toggle('pn__toggle--tinta', tinta);
     toggle.classList.toggle('pn__toggle--blanco', sobreBandaCoral());
+    tenirSafari();
+  }
+  /* Safari de iPhone (iOS 26) rellena la zona de la barra de estado con el
+     color del elemento fijo que toca el borde superior y, si no hay, con el
+     fondo del <body>; no mira theme-color. La tira .pn-tinte lleva
+     el color de la sección que hay arriba y el <body> el de la de abajo. Va por
+     encima de la cabecera: debajo, Safari leería la cabecera, transparente. */
+  const tema = document.querySelector('meta[name="theme-color"]');
+  const tira = document.createElement('div');
+  tira.className = 'pn-tinte';
+  tira.setAttribute('aria-hidden', 'true');
+  let repaso = 0;
+  function tenirSafari(esRepaso) {
+    if (!tactil) return;
+    /* Otra lectura al parar: algunos fondos cambian con una transición */
+    clearTimeout(repaso);
+    if (!esRepaso) repaso = setTimeout(tenirSafari, 700, true);
+    const arriba = colorEn(1), abajo = colorEn(innerHeight - 2);
+    if (!tira.isConnected) barra.before(tira);
+    if (arriba) {
+      tira.style.backgroundColor = arriba;
+      if (tema) tema.content = arriba;
+    }
+    /* La zona de los botones de abajo se tiñe con el fondo del <body> */
+    if (abajo) document.body.style.backgroundColor = abajo;
+  }
+  /* Color de lo que se ve a esa altura. Negro: menú abierto y vídeos */
+  function colorEn(y) {
+    if (menu.classList.contains('is-abierto')) return 'rgb(0, 0, 0)';
+    for (const capa of document.elementsFromPoint(innerWidth / 2, y)) {
+      if (barra.contains(capa) || menu.contains(capa) || capa === toggle || capa === tira) continue;
+      if (capa.tagName === 'VIDEO') return 'rgb(0, 0, 0)';
+      if (capa === document.body || capa === document.documentElement) return null;
+      for (const parte of [null, '::before']) {
+        const c = getComputedStyle(capa, parte).backgroundColor;
+        if (luz(c) !== null) return c;
+      }
+    }
+    return null;
   }
   const alScroll = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(revisar); } };
   window.addEventListener('scroll', alScroll, { passive: true });
@@ -158,7 +201,7 @@
   /* Se mide con la sección siguiente: en móvil el hero es sticky y su
      offsetTop cambia al bajar. */
   const trasHero = heroHome && heroHome.nextElementSibling;
-  const umbral = () => trasHero
+  const umbral = () => trasHero && !tactil
     ? Math.max(40, trasHero.offsetTop - window.innerHeight)
     : 40;
   const cristal = () => barra.classList.toggle('is-cristal', window.scrollY > umbral());
@@ -174,6 +217,7 @@
     toggle.setAttribute('aria-label', 'Cerrar menú');
     tic();
     reloj = setInterval(tic, 1000);
+    tenirSafari();
     const primero = menu.querySelector('.pn-menu__principal a');
     /* Con teclado el foco entra en el menú; con ratón se queda en el botón
        (si no, el primer enlace sale con el recuadro de foco). */
@@ -188,6 +232,7 @@
     toggle.setAttribute('aria-expanded', 'false');
     toggle.setAttribute('aria-label', 'Abrir menú');
     clearInterval(reloj);
+    tenirSafari();
     if (devolverFoco) toggle.focus();
   }
 
@@ -422,6 +467,7 @@
     if (toggleA) toggleA.checked = current ? !!current.analytics : false;
     settings.hidden = false;
     requestAnimationFrame(() => settings.classList.add('is-open'));
+    dispatchEvent(new Event('scroll')); /* color de la barra de Safari */
     document.body.style.overflow = 'hidden';
     const focusables = getFocusables();
     if (focusables.length) focusables[0].focus();
@@ -433,7 +479,7 @@
     settings.classList.remove('is-open');
     document.body.style.overflow = '';
     document.removeEventListener('keydown', onKeydown);
-    setTimeout(() => { settings.hidden = true; }, 250);
+    setTimeout(() => { settings.hidden = true; dispatchEvent(new Event('scroll')); }, 250);
     if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
   }
 
@@ -1157,7 +1203,7 @@ document.querySelectorAll('.yt-facade').forEach(wrapper => {
     ['click', 'keydown', 'wheel', 'touchstart'].forEach(function (ev) { window.removeEventListener(ev, acabar); });
     palabra.style.setProperty('--lvl', '100%');
     intro.classList.add('is-fuera');
-    setTimeout(function () { html.classList.remove('intro-on'); intro.remove(); }, 750);
+    setTimeout(function () { html.classList.remove('intro-on'); intro.remove(); dispatchEvent(new Event('scroll')); }, 750);
   }
   ['click', 'keydown', 'wheel', 'touchstart'].forEach(function (ev) {
     window.addEventListener(ev, acabar, { passive: true });

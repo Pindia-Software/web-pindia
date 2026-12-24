@@ -33,10 +33,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225h">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225i">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225h">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225h">
+  <link rel="stylesheet" href="/css/home.css?v=20261225i">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225i">
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -643,32 +643,14 @@
     aria-labelledby="cookie-banner-title"
     aria-describedby="cookie-banner-text">
     <div class="cookie-banner__card">
-      <div class="cookie-banner__mascot" aria-hidden="true">
-        <img
-          src="/assets/img/cookie-mascot.webp"
-          alt=""
-          aria-hidden="true"
-          width="128"
-          height="128"
-          loading="lazy"
-          decoding="async">
-      </div>
-      <div class="cookie-banner__body">
-        <p class="cookie-banner__eyebrow">
-          <span class="cookie-banner__dot" aria-hidden="true"></span>
-          Cookies
-        </p>
-        <h2 id="cookie-banner-title" class="cookie-banner__title">
-          ¡Hola! Soy Pin <span aria-hidden="true">👋</span>
-        </h2>
-        <p id="cookie-banner-text" class="cookie-banner__text">
-          Utilizamos cookies para entender qué funciona y mejorar la web. Nada raro, nada vendido a terceros, tú decides. Detalles en la <a href="/politica-cookies/">política de cookies</a>.
-        </p>
-        <div class="cookie-banner__actions">
-          <button id="cookie-reject" type="button" class="btn btn--ghost cookie-banner__btn">Rechazar</button>
-          <button id="cookie-settings-open" type="button" class="btn btn--secondary cookie-banner__btn">Configurar</button>
-          <button id="cookie-accept" type="button" class="btn btn--primary cookie-banner__btn">Aceptar</button>
-        </div>
+      <h2 id="cookie-banner-title" class="cookie-banner__title"><i>Nosotros también usamos</i> cookies</h2>
+      <p id="cookie-banner-text" class="cookie-banner__text">
+        Para entender qué funciona y mejorar la web. Nada vendido a terceros: tú decides. Detalles en la <a href="/politica-cookies/">política de cookies</a>.
+      </p>
+      <div class="cookie-banner__actions">
+        <button id="cookie-reject" type="button" class="btn cookie-banner__btn cookie-banner__btn--no">Rechazar</button>
+        <button id="cookie-accept" type="button" class="btn btn--primary cookie-banner__btn">Aceptar</button>
+        <button id="cookie-settings-open" type="button" class="cookie-banner__config">Configurar</button>
       </div>
     </div>
   </div>
@@ -685,13 +667,7 @@
     <div class="cookie-settings__panel" role="document">
       <header class="cookie-settings__header">
         <div class="cookie-settings__brand">
-          <span class="cookie-settings__mascot" aria-hidden="true">
-            <img src="/assets/img/cookie-mascot.webp" alt="" width="48" height="48" loading="lazy" decoding="async">
-          </span>
-          <div>
-            <p class="cookie-settings__eyebrow">Configuración</p>
-            <h2 id="cookie-settings-title" class="cookie-settings__title">Tus preferencias de cookies</h2>
-          </div>
+          <h2 id="cookie-settings-title" class="cookie-settings__title"><i>Tú decides qué</i> cookies</h2>
         </div>
         <button type="button" class="cookie-settings__close" data-cookie-close aria-label="Cerrar configuración de cookies">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -765,7 +741,7 @@
       </div>
 
       <footer class="cookie-settings__footer">
-        <button id="cookie-settings-reject" type="button" class="btn btn--ghost cookie-settings__btn">Rechazar todas</button>
+        <button id="cookie-settings-reject" type="button" class="btn btn--secondary cookie-settings__btn">Rechazar todas</button>
         <button id="cookie-settings-save" type="button" class="btn btn--secondary cookie-settings__btn">Guardar preferencias</button>
         <button id="cookie-settings-accept" type="button" class="btn btn--primary cookie-settings__btn">Aceptar todas</button>
       </footer>
@@ -773,9 +749,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225h" defer></script>
-  <script src="/js/home.js?v=20261225h" defer></script>
-  <script src="/js/internas.js?v=20261225h" defer></script>
+  <script src="/js/main.min.js?v=20261225i" defer></script>
+  <script src="/js/home.js?v=20261225i" defer></script>
+  <script src="/js/internas.js?v=20261225i" defer></script>
 
 </body>
 </html>

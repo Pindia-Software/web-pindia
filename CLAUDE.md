@@ -220,6 +220,12 @@ La sección siguiente (`.ar-intro--lema`) dice «Amamos las marcas con CARÁCTER
 
 **En móvil, las mismas animaciones que en escritorio** (24-dic-2026): el círculo coral se abre, los proyectos se apilan a pantalla completa (no volver al carrusel horizontal) y los carteles de `/servicios/` se quedan fijos con su pausa. Los vídeos de proyectos tienen versión vertical para móvil (`caso-*-movil.mp4`, 480x720, recorte del original); si se cambia un vídeo, regenerarla. `--x` encuadra el póster.
 
+**Safari de iPhone** (24-dic-2026, probado en iOS 26.5): la zona de la barra de estado se tiñe con el elemento fijo que toca el borde superior, no con `theme-color`. `tenirSafari()` (`js/main.js`) crea en táctil la tira `.pn-tinte` (12px, no bajarla) con el color de la sección que hay arriba, y pone en el `<body>` el de la sección de abajo (tiñe la zona de los botones). No dejar otro elemento fijo por encima de ella en el borde superior. En táctil, sobre fondo claro, el logo va en negro y sin velo. Solo se ve por https y en Safari: ni en Chrome ni en su emulador.
+
+**«qué hacemos»** (24-dic-2026): el círculo blanco que sube sobre las cifras es el borde curvo de la propia sección (`.ar-serv::before`, `--c` lo aplana desde `js/home.js`). No volver a hacerlo con una capa fija aparte: en iPhone se desincronizaba y el texto quedaba sobre el negro.
+
+**Aviso de cookies** (24-dic-2026): panel negro con la voz de la home, sin mascota ni emoji. Rechazar y Aceptar pesan lo mismo; Configurar va como enlace. En los ajustes, las categorías son filas con línea.
+
 ## Páginas interiores (24-dic-2026)
 
 Todas menos la home llevan `<body class="in">` y siguen su lenguaje: `css/home.css` + `css/internas.css`, `js/home.js` + `js/internas.js` (se sirven sin minificar).
@@ -319,10 +325,9 @@ Reglas:
 
 Los tokens `--shadow-*` y `--glow-*` están en `none`. **No se reintroducen.** Tampoco degradados de relleno: los avatares y los fondos de miniatura van a color plano.
 
-Excepciones. Las dos primeras son funcionales; las dos últimas las pidió Beatriz expresamente (15-dic-2026) y **no se copian a otras secciones**:
+Excepciones. La primera es funcional; las demás las pidió Beatriz expresamente (15-dic-2026) y **no se copian a otras secciones**:
 
 - **Scrims de legibilidad**: `.carousel .project-card__body` y `.vcard__label` usan `linear-gradient(to top, ...)` para sostener texto blanco sobre foto. Sin ellos el texto no se lee.
-- **`.cookie-banner__dot`**: su `box-shadow` es el fotograma de una animación de pulso, no profundidad.
 - **Fondo de "¿Qué necesitas?" en la home** (`.necesidades::after`): blanco roto (#F4F1EB) con grano suave y la cuadrícula del hero en navy muy tenue (`.necesidades::before`, patrón de líneas como `.hero__grid`). Las tarjetas encima son de cristal esmerilado (`.glass`: `backdrop-filter`, reflejo en diagonal, escarcha y halo de luz con `box-shadow`).
 - **`.google-estrellas`**: las cinco estrellas de Google con un destello que las recorre (relleno en degradado bajo una máscara).
 - **Menú a pantalla completa** (`.pn` y `.pn-menu`, 16-dic-2026, sustituye al menú de cristal): sin barra de fondo; el logo cambia entre su versión clara y oscura según el fondo (`js/main.js`, `initMenu`; una sección lo fuerza con `data-nav="claro"` u `"oscuro"`). La hamburguesa va en coral y abre un menú de fondo negro liso (24-dic-2026). La página activa se marca con `active="X"` en el include (`inicio`, `servicios`, `proyectos`, `trowelapp`, `blog`, `contacto`).
@@ -337,7 +342,7 @@ Comprobación:
   const cs = getComputedStyle(el);
   return (cs.boxShadow !== 'none') || cs.backgroundImage.includes('gradient');
 }).map(el => (el.className || el.tagName))
-// solo deben salir cookie-banner__dot, los scrims, glass y google-estrellas
+// solo deben salir los scrims, glass y google-estrellas
 ```
 
 **Hero con vídeo (desde el 16-dic-2026).** El fondo del hero de la home es un vídeo de 5 s generado con IA (Veo): una esfera coral estalla en polvo coral y turquesa y se convierte en piezas de diseño que se ordenan a la derecha. En escritorio avanza con el scroll durante las dos primeras pantallas (`initHeroVideo`, `assets/videos/hero-pindia.mp4`, H.264 con un fotograma clave en cada fotograma para que el avance sea suave); con movimiento reducido se ve la imagen fija del último fotograma. En móvil (desde el 17-dic-2026) no hay vídeo ni imagen: fondo azul sólido, y el vídeo no se descarga. La izquierda del vídeo queda libre para el titular, que va en blanco: el navy sobre su azul se queda en 2,5:1. La palabra en coral sigue como bloque (`.hero__h1 em`). Pendiente: versión vertical 9:16 para móvil. Probadas y descartadas (16-dic): la foto de la peluca de colores sobre turquesa (Adobe Stock 192043497) y varias fotos de retratos con humo.

@@ -228,7 +228,8 @@ ul { padding: 0; list-style: none; }
 @media (hover: none), (pointer: coarse) { .ar-cursor { display: none; } }
 
 /* ── 5. Logros ──────────────────────────────────────────────── */
-.ar-logros { background: #000; position: relative; z-index: 3; padding-bottom: clamp(3rem, 6vw, 5rem); }
+:root { --cupula: min(45vw, 50vh); }
+.ar-logros { background: #000; position: relative; z-index: 3; padding-bottom: calc(var(--cupula) + clamp(3rem, 6vw, 5rem)); }
 .ar-google {
   display: grid; grid-template-columns: auto 1fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: center;
   margin-top: clamp(3rem, 6vw, 5rem);
@@ -264,37 +265,29 @@ ul { padding: 0; list-style: none; }
 /* «lo que hacemos» crece con el scroll (home.js) */
 .ar-gigante--crece { transform-origin: 50% 60%; will-change: transform; }
 
-/* Círculo blanco que se expande antes de «lo que hacemos» (home.js) */
-/* Sube media pantalla sobre el final de las cifras y deja que «lo que
-   hacemos» empiece una pantalla antes de terminar: el círculo nace encima
-   del negro y el titular aparece dentro de él, sin huecos. */
-.ar-revela { position: relative; z-index: 4; height: 200vh; margin: -50vh 0 -100vh; }
-/* Solo el círculo recibe toques (el clip-path recorta también la zona
-   sensible), para no tapar enlaces del bloque anterior. */
-.ar-revela { pointer-events: none; }
-.ar-revela__circulo { pointer-events: auto; }
-.ar-revela__fijo { position: sticky; top: 0; height: 100vh; overflow: hidden; }
-.ar-revela__circulo {
-  position: absolute; inset: 0; background: var(--blanco);
-  clip-path: circle(var(--r, 0px) at 50% 100%);
-}
-
 /* ── 6. Servicios ───────────────────────────────────────────── */
 .ar-serv {
-  position: relative; z-index: 5; color: var(--tinta); padding-top: clamp(1.5rem, 3vw, 3rem);
+  /* Sube como un círculo blanco sobre el negro de las cifras. La curva es el
+     borde de la propia sección, no una capa aparte: así el texto no puede
+     salirse aunque el scroll vaya por delante. --c (home.js) la aplana al subir. */
+  position: relative; z-index: 5; color: #000; overflow-x: clip;
+  margin-top: calc(var(--cupula) * -1); padding-top: clamp(5.5rem, 8vw, 7rem);
+
   /* Tamaños en la proporción de «what we do» del ejemplo: el titular llena
      el ancho y el resto sale de él (entradilla 1/3,3; nombre 0,21; texto 0,088). */
   --g: calc((min(var(--ancho), 100vw) - 2 * var(--pad)) / 5.95);
 }
-/* Su primera pantalla la pinta el círculo; el blanco propio empieza después */
-.ar-serv::before { content: ''; position: absolute; inset: 100vh 0 0; background: var(--blanco); z-index: -1; }
+.ar-serv::before {
+  content: ''; position: absolute; inset: 0 -12% 0; background: var(--blanco); z-index: -1;
+  border-radius: 50% 50% 0 0 / calc(var(--cupula) * var(--c, 1)) calc(var(--cupula) * var(--c, 1)) 0 0;
+}
 .ar-gigante {
   font-size: var(--g); font-weight: 800; letter-spacing: -.045em; white-space: nowrap; line-height: .95;
   text-align: left;
 }
 .ar-serv__lead {
   font-size: max(1.6rem, calc(var(--g) / 3.3)); letter-spacing: -.04em; line-height: 1.1;
-  color: #6f6f75; max-width: 24ch; margin: 1.5rem 0 0; font-weight: 600;
+  max-width: 24ch; margin: 1.5rem 0 0; font-weight: 600;
 }
 .ar-serv__lista { margin-top: clamp(3rem, 7vw, 6rem); border-top: 1px solid var(--linea); }
 .ar-serv__fila {
@@ -674,8 +667,6 @@ ul { padding: 0; list-style: none; }
   .ar-proy__video { object-position: var(--x, 50%) 50%; }
   /* Scrim de legibilidad: aquí el texto cae sobre el cielo */
   .ar-proy__panel::after { background: linear-gradient(rgba(0 0 0 / .62), rgba(0 0 0 / .45) 40%, rgba(0 0 0 / .12) 65%); }
-  .ar-revela { margin-top: -80vh; }
-  .ar-logros { padding-bottom: 2rem; }
   .ar-google { grid-template-columns: 1fr; }
   .ar-cifras { grid-template-columns: 1fr; }
   .ar-cifras > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--linea-osc); padding-top: 1.5rem; margin-top: 1.5rem; }
@@ -738,8 +729,6 @@ ul { padding: 0; list-style: none; }
   .ar-intro__texto { position: absolute; inset: 0; margin: 0; height: 80vh; }
   .ar-intro__img { --p: 1 !important; }
   .ar-intro__img, .ar-intro__texto { clip-path: none; }
-  .ar-revela { display: none; }
-  .ar-serv { background: var(--blanco); }
   .ar-proy { margin-top: 0; }
   .ar-proy__panel { position: relative; }
   .ar-cursor { display: none; }

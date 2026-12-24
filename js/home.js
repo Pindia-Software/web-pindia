@@ -37,9 +37,6 @@
     /* El bloque de color crece en el primer quinto del recorrido */
     const recorrido = -r.top;
     intro.style.setProperty('--p', clamp(recorrido / (r.height * 0.2)).toFixed(3));
-    /* El fondo es crema hasta que el círculo tapa el logo; también en móvil */
-    const nav = recorrido / (r.height * 0.2) < 0.75 ? 'tinta' : 'oscuro';
-    if (intro.dataset.nav !== nav) { intro.dataset.nav = nav; dispatchEvent(new Event('scroll')); }
     /* La palabra gigante crece al salir de la sección hasta desbordar la
        pantalla, y de paso se va al centro. */
     if (caracter) {
@@ -154,12 +151,15 @@
      «what we do» en el ejemplo). */
   const gigante = document.querySelector('.ar-serv .ar-gigante');
   if (gigante && !reducido) {
+    const serv = gigante.closest('.ar-serv');
     let actual = 0.25, objetivo = 0.25, girando = false;
     const calcular = () => {
       const r = gigante.getBoundingClientRect();
       const vh = innerHeight;
       /* Pequeño al asomar por abajo; tamaño completo al llegar al 35 % superior */
       objetivo = 0.25 + 0.75 * clamp((vh - r.top) / (vh * 0.65));
+      /* La curva de arriba se aplana según sube la sección */
+      serv.style.setProperty('--c', clamp(serv.getBoundingClientRect().top / vh).toFixed(3));
       if (!girando) { girando = true; requestAnimationFrame(animar); }
     };
     const animar = () => {
@@ -172,36 +172,6 @@
     addEventListener('scroll', calcular, { passive: true });
     addEventListener('resize', calcular);
     calcular();
-  }
-
-  /* Círculo blanco del ejemplo: crece desde abajo en el centro mientras
-     la capa está fija, hasta cubrir toda la pantalla. */
-  const revela = document.querySelector('.ar-revela');
-  const circulo = revela && revela.querySelector('.ar-revela__circulo');
-  if (revela && circulo && !reducido) {
-    let pend = false;
-    const crecer = () => {
-      pend = false;
-      const r = revela.getBoundingClientRect();
-      const vh = innerHeight, vw = document.documentElement.clientWidth;
-      if (r.bottom < 0 || r.top > vh) return;
-      const p = clamp(-r.top / (r.height - vh));
-      const facil = 1 - Math.pow(1 - p, 2);
-      const radio = facil * Math.hypot(vw / 2, vh) * 1.02;
-      circulo.style.setProperty('--r', `${radio.toFixed(1)}px`);
-      /* El logo pasa a su versión oscura cuando el círculo ya lo cubre */
-      const logo = document.querySelector('.pn__logo');
-      const lr = logo ? logo.getBoundingClientRect() : { left: 0, top: 0, width: 0, height: 0 };
-      const cubierto = Math.hypot(lr.left + lr.width / 2 - vw / 2, lr.top + lr.height / 2 - vh) < radio;
-      const nav = cubierto ? 'claro' : 'oscuro';
-      if (revela.dataset.nav !== nav) {
-        revela.dataset.nav = nav;
-        dispatchEvent(new Event('scroll'));
-      }
-    };
-    addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(crecer); } }, { passive: true });
-    addEventListener('resize', crecer);
-    crecer();
   }
 })();
 
