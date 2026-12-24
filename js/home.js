@@ -25,7 +25,7 @@
   const crece = document.querySelector('[data-crece]');
   const intro = document.querySelector('.ar-intro');
   const caracter = document.getElementById('lema-caracter');
-  const muro = document.querySelector('.ar-proy__muro');
+  const cinta = document.querySelector('.ar-proy__cinta');
   const clamp = (v) => Math.min(1, Math.max(0, v));
 
   let pendiente = false;
@@ -33,7 +33,7 @@
     pendiente = false;
     if (reducido) return;
     const vh = innerHeight;
-    if (muro) muro.style.setProperty('--p', Math.max(-1, Math.min(1, muro.parentElement.getBoundingClientRect().top / vh)).toFixed(3));
+    if (cinta) cinta.style.setProperty('--p', Math.max(-1, Math.min(1, cinta.parentElement.getBoundingClientRect().top / vh)).toFixed(3));
     if (!intro) return;
     const r = intro.getBoundingClientRect();
     if (r.bottom < 0 || r.top > vh) return;
