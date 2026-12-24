@@ -9,7 +9,8 @@
     "minify": "npm run minify:css && npm run minify:js",
     "build": "npm run build:pages && npm run build:blog && npm run minify",
     "check:precios": "node scripts/check-precios.mjs",
-    "img": "sh -c 'for f; do for a in 800 1200; do cwebp -quiet -q 78 -m 6 -resize $a 0 \"$f\" -o \"${f%.webp}-$a.webp\"; done; done' --"
+    "img": "sh -c 'for f; do for a in 800 1200; do cwebp -quiet -q 78 -m 6 -resize $a 0 \"$f\" -o \"${f%.webp}-$a.webp\"; done; done' --",
+    "og": "node scripts/og.mjs"
   },
   "devDependencies": {
     "csso-cli": "^4.0.2",

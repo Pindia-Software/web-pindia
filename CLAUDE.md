@@ -33,6 +33,9 @@ npm run minify:js
 
 # Versiones de 800 y 1200 px de una imagen grande (necesita cwebp)
 npm run img -- assets/img/…/foto.webp
+
+# Imagen para compartir de una página (sin ruta, todas). Necesita el servidor local
+npm run og -- /blog/posts/mi-post/
 ```
 
 No abrir las páginas con `file://`, porque algunos recursos relativos fallan; usar siempre `http://localhost:8080`.
@@ -252,6 +255,7 @@ Todas menos la home llevan `<body class="in">` y siguen su lenguaje: `css/home.c
 - **Fondo blanco:** los tokens `--text-*`, `--bg-*` y `--accent` se redefinen en claro para `.in main`.
 - **Imágenes:** serie propia en `assets/img/servicios/`; capturas de webs en `assets/img/capturas/` y `assets/img/case-*/web-*.webp`. En las fichas, capturas de la web, no fotos sueltas.
 - **Velocidad** (24-dic-2026). La única fuente que se precarga es Inter Display (`head-assets`): sin eso, el texto salta al llegar la letra y el CLS se dispara. La imagen del hero lleva `fetchpriority="high"`; los pósters de los vídeos van en `data-poster` y los pone `js/home.js` al acercarse. `scripts/imagenes.mjs` añade en el build `width`/`height` a los `<img>` que no lo tengan y el `srcset` si existen `foto-800.webp` y `foto-1200.webp`: toda imagen de más de 950 px y 40 KB debe tenerlas (`npm run img`).
+- **Imagen al compartir enlaces** (24-dic-2026): cada página tiene la suya en `assets/img/og/<ruta-con-guiones>.jpg` (1200x630, JPG porque no todas las redes aceptan WebP). La hace `scripts/og.mjs` a partir del hero de la propia página. **Al crear una página o un post, o al cambiar su titular, foto o hero:** compilar, levantar el servidor local, `npm run og -- /ruta/` y volver a compilar. Los `og:image` y `twitter:image` los escribe el build (`scripts/imagenes.mjs`): no ponerlos a mano en `src/`. Un post sin imagen propia usa su portada.
 - **`.in main` lleva fondo opaco a propósito:** `tenirSafari()` tiñe el `<body>` en táctil y, sin él, el texto de los artículos quedaba sobre navy o turquesa.
 - **`?v=`** vive también en `head-internas.html`, `scripts-internas.html` y `src/index.html`.
 
