@@ -21,6 +21,8 @@ body.in { background: #fff; color: var(--tinta); }
    de proyecto (--caso) van en negro con la web del cliente asomando. */
 .in .in-hero { --u: min(1vw, 1.68vh); --crema: #EFEEEA; background: var(--crema); color: var(--navy); align-content: stretch; --accent: var(--coral); --text-1: var(--navy); --text-2: var(--navy); --text-3: var(--navy); }
 .in-hero :is(.ar-hero__title, .ar-hero__kick, .ar-hero__sub, .ar-hero__sub b, .in-migas, .in-nota) { color: inherit; }
+/* Titulares en negro; el resto del texto, navy. Las fichas, blancos hasta el paso a claro */
+.in-hero:is(:not(.in-hero--caso), .is-claro) h1.ar-hero__title { color: #000; }
 .in-hero .ar-hero__sub a { color: inherit !important; }
 .in-hero .btn--secondary { border-color: currentColor; color: inherit; background: transparent; }
 .in-hero .btn--secondary:hover { background: var(--navy); color: #fff; }
@@ -44,6 +46,7 @@ body.in { background: #fff; color: var(--tinta); }
 .in-titular { margin: calc(var(--u) * 2.6) 0 0; font-size: calc(var(--u) * 3.8); line-height: 1; letter-spacing: -.045em; text-wrap: balance; }
 .in-titular__linea { display: block; max-width: 17em; }
 .in-gigante { display: block; font-size: calc(var(--u) * var(--g)); line-height: .78; letter-spacing: -.06em; margin: calc(var(--u) * 2) 0 0 var(--sangria, -.05em); white-space: nowrap; }
+.in-hero .in-gigante { color: var(--coral); }
 .in-gigante:first-child { margin-top: calc(var(--u) * 3); }
 .in-titular__cola { margin-top: calc(var(--u) * 2); }
 .in-hero--objeto .ar-hero__in > div > .ar-hero__acts { grid-area: 4 / 1; align-self: end; flex-wrap: nowrap; margin: 2rem 0 0; }
@@ -253,6 +256,12 @@ body.in { background: #fff; color: var(--tinta); }
 .in-panel--todo .in-panel__img { inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transform: translateY(calc((1 - var(--p, 1)) * 12%)); -webkit-mask: none; mask: none; }
 .in-panel--todo .in-panel__pie { max-width: 21rem; }
 .in-panel--todo .in-panel__h { font-size: min(var(--t) * 1vw, 17vh); }
+/* Pausa de lectura: cada cartel se queda quieto este tramo de scroll antes de
+   que suba el siguiente. Subir el valor alarga la pausa. */
+@media (min-width: 721px) and (prefers-reduced-motion: no-preference) {
+  .in-panel + .in-panel { margin-top: 90vh; }
+  .in-paneles::after { content: ''; display: block; height: 30vh; } /* el último sale despacio de por sí */
+}
 /* Bandera y torre llegan arriba del todo: que no toquen el titular */
 .in-panel__img:is(.in-panel__img--seo-2, .in-panel__img--software-3) { height: min(82%, 100% - 8rem - min(var(--t) * 1vw, 31vh) * .7); }
 .in-panel--coral .in-panel__img { -webkit-mask-image: linear-gradient(transparent, #000 32%), linear-gradient(to var(--lado), transparent, #000 25%); mask-image: linear-gradient(transparent, #000 32%), linear-gradient(to var(--lado), transparent, #000 25%); }
@@ -476,6 +485,8 @@ body.in { background: #fff; color: var(--tinta); }
 .bl-portada .blog-card__excerpt { max-width: 44ch; }
 .bl-portada .blog-card__tags, .bl-portada .blog-card__more { display: none; }
 .bl-portada.is-claro { background: #fff; color: var(--ink-1); }
+.bl-portada__titulo { transition: color .5s; }
+.bl-portada.is-claro .bl-portada__titulo { color: #000; }
 .bl-portada.is-paso + .bl-numero { transition: background-color .5s; }
 .bl-portada.is-paso:not(.is-claro) + .bl-numero { background: var(--papel); }
 

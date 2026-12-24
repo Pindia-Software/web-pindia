@@ -890,8 +890,10 @@ ul { padding: 0; list-style: none; }
 .ar-hero--home{--u:min(1vw,1.68vh);--crema:#EFEEEA;background:var(--crema);color:var(--navy)}
 /* La bola coral es el único acento junto al botón. La foto va del revés para
    que el cubo salga del borde, y la máscara funde su fondo con el del hero. */
-.ar-hero__objeto{position:absolute;z-index:0;right:0;bottom:0;width:auto;height:calc(var(--u)*45);transform:scaleX(-1);pointer-events:none;-webkit-mask-image:linear-gradient(270deg,transparent,#000 14%),linear-gradient(transparent,#000 14%);-webkit-mask-composite:source-in;mask-image:linear-gradient(270deg,transparent,#000 14%),linear-gradient(transparent,#000 14%);mask-composite:intersect}
+.ar-hero__objeto{position:absolute;z-index:0;right:0;bottom:0;width:auto;height:calc(var(--u)*36.5);transform:scaleX(-1);pointer-events:none;-webkit-mask-image:linear-gradient(270deg,transparent,#000 14%),linear-gradient(transparent,#000 14%);-webkit-mask-composite:source-in;mask-image:linear-gradient(270deg,transparent,#000 14%),linear-gradient(transparent,#000 14%);mask-composite:intersect}
 .ar-hero--home :is(.ar-hero__title,.ar-hero__sub,.ar-hero__sub b,.ar-hero__rating,.ar-hero__rating strong,.ar-hero__rot){color:inherit}
+.ar-hero--home .ar-hero__in .ar-hero__title{color:#000}
+.ar-hero--home .ar-hero__title .ar-hero__rot{color:var(--coral)}
 .ar-hero--home .ar-hero__stars svg{fill:currentColor}
 .ar-hero--home .ar-hero__in{box-sizing:border-box;width:100%;min-height:100vh;min-height:100svh;padding:clamp(7rem,22vh,14rem) var(--pad) clamp(1.75rem,6vh,4rem);display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto 1fr;column-gap:3rem}
 .ar-hero--home .ar-hero__title{display:contents}
