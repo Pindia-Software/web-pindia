@@ -32,7 +32,7 @@ body.in { background: #fff; color: var(--tinta); }
 .in-nota { font-size: .9rem; }
 .in-migas { margin-bottom: clamp(1.5rem, 4vh, 2.5rem); font-size: .9rem; }
 .in-migas ol { display: flex; flex-wrap: wrap; gap: .25rem .6rem; list-style: none; padding: 0; margin: 0; }
-.in-migas a { text-decoration: none; color: inherit; }
+.in-migas a { text-decoration: none; color: inherit; padding-block: .45rem; }
 .in-migas a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .in-migas--pie { margin: 1.25rem 0 0; font-size: 1rem; }
 .in-migas--pie a { text-decoration: underline; text-underline-offset: 3px; }
@@ -100,9 +100,8 @@ body.in { background: #fff; color: var(--tinta); }
 .in-asoma { opacity: 0; transform: translateY(100px); transition: opacity .6s, transform .6s; }
 .in-asoma.is-visto { opacity: 1; transform: none; }
 
-/* ── Círculo coral con frase y fotos ────────────────────────── */
+/* ── Círculo coral con frase ────────────────────────────────── */
 @media (min-width: 721px) and (prefers-reduced-motion: no-preference) {
-  .in-intro { height: 390vh; }
   .in-intro + section { margin-top: -100vh; position: relative; z-index: 3; }
 }
 
@@ -390,7 +389,7 @@ body.in { background: #fff; color: var(--tinta); }
   .in .in-hero:is(.in-hero--caso, .in-hero--legal) { min-height: 0; }
   .in-hero--caso .ar-hero__in > :last-child:is(div) { display: flex; flex-direction: column; align-items: flex-start; }
   .in-hero--caso .ar-hero__title { width: 100%; }
-  .in-hero--caso .ar-hero__in > div > .ar-hero__acts { margin: 1.75rem 0 0; }
+  .in-hero--caso .ar-hero__in > div > .ar-hero__acts { margin: 1.75rem 0 0; padding-right: 4.5rem; /* burbuja de WhatsApp */ }
   /* El objeto baja al pie, detrás del texto y los botones */
   .in .in-hero--objeto { align-content: space-between; }
   .in-hero--objeto .ar-hero__in { padding-bottom: 0; }
@@ -404,6 +403,12 @@ body.in { background: #fff; color: var(--tinta); }
   .in-hero__title { font-size: clamp(2rem, 10vw, 5rem); overflow-wrap: break-word; }
   .in-hero__title--xl { font-size: clamp(2.3rem, 12.2vw, 6.5rem); }
   .in-hero__title--s { font-size: clamp(1.9rem, 9vw, 4rem); }
+  /* Un <pre> largo ensanchaba la columna y cortaba el texto de al lado */
+  .in .diseno-web__split > * { min-width: 0; }
+  .in .pagination { gap: .25rem; }
+  .in .pagination__item { padding-inline: .3rem; white-space: nowrap; }
+  .in .pagination__pages { gap: 0; }
+  .in .pagination__page { min-width: 1.75rem; padding-inline: .2rem; }
   .in-escena { height: auto; padding-top: 2.5rem; }
   .in-escena__fijo { position: static; height: auto; }
   .in-escena__img { height: auto; transform: scale(calc(.88 + .12 * var(--p))); }
@@ -568,3 +573,6 @@ body.in { background: #fff; color: var(--tinta); }
 @media (prefers-reduced-motion: reduce) {
   .bl-portada, .bl-numero, .in .blog-card__cover, .in .blog-card__title a { transition: none; }
 }
+
+/* Casilla del formulario: cómoda para el dedo */
+.field__check input[type="checkbox"] { flex: none; width: 1.35rem; height: 1.35rem; accent-color: var(--coral-btn); }

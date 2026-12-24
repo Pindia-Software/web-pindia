@@ -1,5 +1,5 @@
 /* Páginas interiores: efectos de scroll propios. El resto (círculo coral,
-   fotos flotantes, cursor, cabecera móvil, marca del pie) sale de home.js. */
+   palabra gigante, cursor, cabecera móvil, marca del pie) sale de home.js. */
 (() => {
   /* Tras un hero crema la captura va sobre crema: logo en negro */
   const clara = document.querySelector('.in-hero--objeto + .in-escena');

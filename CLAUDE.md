@@ -69,7 +69,7 @@ web-pindia/
 │       ├── cookie-settings.html
 │       ├── cta-blog.html
 │       ├── head-internas.html / scripts-internas.html  (como head-assets y scripts, + home.css/js e internas.css/js)
-│       ├── in-intro.html         (círculo coral con frase y 4 fotos)
+│       ├── in-intro.html         (círculo coral con frase: cursiva, línea y palabra gigante)
 │       ├── in-escena.html        (captura que crece a pantalla completa)
 │       ├── whatsapp.html         (burbuja flotante + filtro de 2 pasos)
 │       ├── home-blog-preview.html  ← GENERADO por build-blog.mjs, no editar
@@ -216,7 +216,7 @@ Convenciones:
 
 Fondo crema, línea pequeña del titular en negro, el resto de la letra navy y el coral solo en dos sitios: el botón y la palabra gigante (`.ar-hero--home` en `css/home.css`). Es la regla del hero: dos colores tranquilos y el acento donde se quiere que se mire. Arriba, el comentario de cuñado en serif cursiva; «NOSOTROS DISEÑAMOS TU» en una línea pequeña y debajo, gigante, la palabra que rota (`js/home.js`), con la bola detrás (`.ar-hero__objeto`, `hero/home.webp` del revés: bola grande azul, porque la palabra coral se perdía sobre una coral, y una pequeña coral que ninguna palabra debe pisar). No volver a llenar los huecos. Los cuerpos salen de `--u`. La palabra más larga es «identidad»: si se añade otra más larga, comprobar que cabe.
 
-La sección siguiente (`.ar-intro--lema`) dice «Amamos las marcas con CARÁCTER» sobre el círculo coral; CARÁCTER crece con el scroll al salir (`js/home.js`). Las fotos que cruzan el círculo solo quedan en las páginas interiores (`in-intro`).
+La sección siguiente (`.ar-intro--lema`) dice «Amamos las marcas con CARÁCTER» sobre el círculo coral; CARÁCTER crece con el scroll al salir (`js/home.js`). Las landings de servicios usan lo mismo con `in-intro`: `a` cursiva, `b` línea, `c` palabra gigante y `f` su cuerpo (más grande cuanto más corta la palabra; una sola palabra, porque al crecer un espacio deja la pantalla vacía). Sin fotos.
 
 ## Páginas interiores (24-dic-2026)
 

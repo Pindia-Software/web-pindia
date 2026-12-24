@@ -26,10 +26,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225e">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225f">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225e">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225e">
+  <link rel="stylesheet" href="/css/home.css?v=20261225f">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225f">
 
   <style>
     .legal-body {
@@ -163,6 +163,7 @@
     }
     @media (max-width: 600px) {
       .cookie-table { font-size: var(--text-xs); }
+      .cookie-table :is(th, td):last-child { min-width: 14rem; }
       .cookie-table th, .cookie-table td { padding: var(--sp-2) var(--sp-3); }
     }
   </style>
@@ -272,7 +273,7 @@
           <h3>2.1 Cookies técnicas (necesarias)</h3>
           <p>Las cookies técnicas son imprescindibles para el funcionamiento del sitio web y no requieren el consentimiento del usuario. Sin ellas, el sitio no puede funcionar correctamente. Ningún dato personal es cedido a terceros a través de estas cookies.</p>
 
-          <div style="overflow-x:auto">
+          <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Cookies técnicas">
             <table class="cookie-table" aria-label="Cookies técnicas">
               <thead>
                 <tr>
@@ -302,7 +303,7 @@
           <h3>2.2 Cookies analíticas (Google Analytics 4)</h3>
           <p>Las cookies analíticas nos permiten contar las visitas y fuentes de tráfico para medir y mejorar el rendimiento del sitio. Nos ayudan a saber qué páginas son las más o menos populares y a ver cómo se mueven los visitantes por el sitio. Toda la información que recogen estas cookies es agregada y, por tanto, anónima. <strong>Solo se activan si el usuario acepta expresamente las cookies analíticas</strong> a través del banner de consentimiento.</p>
 
-          <div style="overflow-x:auto">
+          <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Cookies analíticas de Google Analytics 4">
             <table class="cookie-table" aria-label="Cookies analíticas de Google Analytics 4">
               <thead>
                 <tr>
@@ -684,9 +685,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225e" defer></script>
-  <script src="/js/home.js?v=20261225e" defer></script>
-  <script src="/js/internas.js?v=20261225e" defer></script>
+  <script src="/js/main.min.js?v=20261225f" defer></script>
+  <script src="/js/home.js?v=20261225f" defer></script>
+  <script src="/js/internas.js?v=20261225f" defer></script>
 
 </body>
 </html>

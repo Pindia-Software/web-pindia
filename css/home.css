@@ -152,7 +152,7 @@ ul { padding: 0; list-style: none; }
 }
 .ar-cierre .ar-serif { font-size: clamp(1.5rem, 2.6vw, 2.2rem); padding-right: 2rem; border-right: 1px solid var(--linea); }
 
-/* ── 2. Intro: foto que crece e imágenes flotantes ──────────── */
+/* ── 2. Intro: círculo coral que crece con la frase dentro ──────────── */
 .ar-intro { --p: 0; position: relative; z-index: 1; height: 460vh; background: #000; overflow: clip; }
 .ar-intro__fijo {
   position: sticky; top: 0; height: 100vh; overflow: hidden; z-index: 1;
@@ -169,22 +169,6 @@ ul { padding: 0; list-style: none; }
   position: sticky; top: 0; height: 100vh; margin-top: -100vh; z-index: 3;
   display: grid; place-items: center; pointer-events: none;
   clip-path: circle(max(0px, 74vmax * var(--p) - 1.5vmax) at 50% 50%);
-}
-.ar-intro__frase { text-align: center; color: #fff;
-  font-size: clamp(2.4rem, 6.5vw, 6.5rem); line-height: .98; letter-spacing: -.05em; font-weight: 800;
-  max-width: 11ch; padding-inline: var(--pad);
-}
-/* Imágenes de los proyectos (home.js): capa fija por encima de la frase.
-   Como en el ejemplo, entran por abajo cerca del centro, por parejas, y
-   se abren hacia los lados mientras suben al ritmo del scroll. */
-.ar-flota {
-  position: sticky; top: 0; height: 100vh; margin-top: -100vh; z-index: 4;
-  overflow: hidden; pointer-events: none;
-}
-.ar-flota img {
-  position: absolute; left: 0; top: 0; width: 27vw; height: auto;
-  aspect-ratio: 2 / 3; object-fit: cover; border-radius: var(--r-img);
-  transform: translate3d(0, 110vh, 0); will-change: transform;
 }
 
 /* Salida del hero: al final de su recorrido el vídeo se encoge hacia el
@@ -682,7 +666,6 @@ ul { padding: 0; list-style: none; }
   .ar-intro { height: 260vh; }
   .ar-intro__img { width: calc(80vw + 20vw * var(--p)); height: calc(50vh + 50vh * var(--p)); }
   .ar-intro__img, .ar-intro__texto { clip-path: none; }
-  .ar-flota img { width: 42vw; }
   /* En móvil el texto del proyecto va abajo, sobre un scrim de legibilidad
      (excepción funcional, como .vcard__label), y no choca con el logo. */
   /* En móvil los proyectos son un carrusel horizontal: cada tarjeta ocupa
@@ -766,7 +749,6 @@ ul { padding: 0; list-style: none; }
   .ar-intro__texto { position: absolute; inset: 0; margin: 0; height: 80vh; }
   .ar-intro__img { --p: 1 !important; }
   .ar-intro__img, .ar-intro__texto { clip-path: none; }
-  .ar-flota { display: none; }
   .ar-revela { display: none; }
   .ar-serv { background: var(--blanco); }
   .ar-proy { margin-top: 0; }
@@ -830,15 +812,10 @@ ul { padding: 0; list-style: none; }
   .ar-res { flex: 0 0 84%; scroll-snap-align: start; min-height: 420px; }
   .ar-res--foto { min-height: 420px; }
 
-  /* «Webs con nombre propio»: frase arriba y las fotos en una fila que
-     avanza de lado al bajar (home.js), grandes y sin amontonarse. */
   .ar-intro { height: 380svh; }
-  .ar-intro__fijo, .ar-intro__texto, .ar-flota { height: 100svh; }
-  .ar-intro__texto, .ar-flota { margin-top: -100svh; }
+  .ar-intro__fijo, .ar-intro__texto { height: 100svh; }
+  .ar-intro__texto { margin-top: -100svh; }
   .ar-intro__img { width: 100vw; height: 100svh; border-radius: 0; }
-  .ar-intro__texto { place-items: start center; padding-top: 16svh; }
-  .ar-intro__frase { font-size: clamp(2.6rem, 13vw, 3.6rem); }
-  .ar-flota img { width: 68vw; top: auto; }
 }
 
 /* ===========================================================================
@@ -915,7 +892,7 @@ ul { padding: 0; list-style: none; }
   .ar-hero__objeto{height:58vw}
   .ar-hero--home .ar-hero__rating{white-space:nowrap}
   .ar-hero--home .ar-hero__sub{align-self:flex-start;margin:2.25rem 0 0;max-width:19em;font-size:clamp(1.05rem,2.7vw,1.5rem)}
-  .ar-hero--home .ar-hero__acts{align-self:flex-start;margin-top:auto;padding-top:1.75rem;flex-wrap:wrap}
+  .ar-hero--home .ar-hero__acts{align-self:flex-start;margin-top:auto;padding-top:1.75rem;flex-wrap:wrap;max-width:min(100%,52vw)}
   .ar-hero--home .ar-hero__meta{align-self:flex-start;justify-content:flex-start;margin:1.25rem 0 0;max-width:52vw}
 }
 @media(max-width:360px){.ar-hero__objeto{height:48vw}.ar-hero--home .ar-hero__stars svg{width:14px;height:14px}}
@@ -928,7 +905,7 @@ ul { padding: 0; list-style: none; }
 .ar-lema{position:relative;display:grid;justify-items:start;margin:0;color:#fff;font-family:var(--sans);font-weight:800;text-transform:uppercase;letter-spacing:-.06em;line-height:.78;white-space:nowrap}
 .ar-lema i{font-family:var(--serif);font-weight:400;text-transform:none;letter-spacing:-.025em;line-height:1;font-size:calc(var(--u)*4.6)}
 .ar-lema span{justify-self:end;font-size:calc(var(--u)*6.6);margin-top:calc(var(--u)*1.4)}
-.ar-lema strong{font-weight:inherit;color:#000;font-size:calc(var(--u)*13.4);margin-top:calc(var(--u)*4)}
+.ar-lema strong{font-weight:inherit;color:#000;font-size:calc(var(--u)*var(--f,13.4));margin-top:calc(var(--u)*4)}
 @media(max-width:720px){
   .ar-intro--lema{--u:1.26vw;height:300svh}
   .ar-intro--lema .ar-intro__texto{place-items:center;padding-top:0}

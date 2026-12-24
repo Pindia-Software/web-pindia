@@ -33,10 +33,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225e">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225f">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225e">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225e">
+  <link rel="stylesheet" href="/css/home.css?v=20261225f">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225f">
 
   <!-- Schema: Service + FAQPage + BreadcrumbList -->
   <script type="application/ld+json">
@@ -213,16 +213,10 @@
       </div>
     </section>
 
-    <!-- Círculo coral que crece con el scroll y fotos que lo cruzan (js/home.js) -->
-    <section class="ar-intro in-intro" data-nav="tinta" aria-label="Una web con acento del Besaya.">
+    <!-- Círculo coral con la frase, como en la home: cursiva, línea y palabra gigante que crece al salir (js/home.js) -->
+    <section class="ar-intro ar-intro--lema in-intro" data-nav="tinta" aria-labelledby="intro-title">
       <div class="ar-intro__fijo"><figure class="ar-intro__img" aria-hidden="true"></figure></div>
-      <div class="ar-intro__texto"><p class="ar-intro__frase">Una web con acento del Besaya.</p></div>
-      <div class="ar-flota" aria-hidden="true">
-        <img data-lado="izq" src="/assets/img/servicios/diseno-1.webp" alt="" width="1000" height="1250" loading="lazy" decoding="async">
-        <img data-lado="der" src="/assets/img/servicios/diseno-2.webp" alt="" width="1000" height="1250" loading="lazy" decoding="async">
-        <img data-lado="izq" src="/assets/img/servicios/diseno-3.webp" alt="" width="1000" height="1250" loading="lazy" decoding="async">
-        <img data-lado="der" src="/assets/img/case-romeroski/web-movil-hero.webp" alt="" width="1000" height="1250" loading="lazy" decoding="async">
-      </div>
+      <div class="ar-intro__texto"><p id="intro-title" class="ar-lema" style="--f:17"><i>Una web</i> <span>con acento del</span> <strong id="lema-caracter">Besaya</strong></p></div>
     </section>
 
     <!-- ── POR QUÉ NO ES LO MISMO ────────────────────────────── -->
@@ -760,9 +754,9 @@
     </div>
   </div>
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225e" defer></script>
-  <script src="/js/home.js?v=20261225e" defer></script>
-  <script src="/js/internas.js?v=20261225e" defer></script>
+  <script src="/js/main.min.js?v=20261225f" defer></script>
+  <script src="/js/home.js?v=20261225f" defer></script>
+  <script src="/js/internas.js?v=20261225f" defer></script>
 
 </body>
 </html>

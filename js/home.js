@@ -25,7 +25,6 @@
   const crece = document.querySelector('[data-crece]');
   const intro = document.querySelector('.ar-intro');
   const caracter = document.getElementById('lema-caracter');
-  const flotantes = [...document.querySelectorAll('.ar-flota img')];
   const clamp = (v) => Math.min(1, Math.max(0, v));
 
   let pendiente = false;
@@ -41,7 +40,7 @@
     /* El fondo es crema hasta que el círculo tapa el logo; en móvil no hay círculo */
     const nav = innerWidth > 720 && recorrido / (r.height * 0.2) < 0.75 ? 'tinta' : 'oscuro';
     if (intro.dataset.nav !== nav) { intro.dataset.nav = nav; dispatchEvent(new Event('scroll')); }
-    /* Home: CARÁCTER crece al salir de la sección hasta desbordar la
+    /* La palabra gigante crece al salir de la sección hasta desbordar la
        pantalla, y de paso se va al centro. En móvil no hay proyectos
        subiendo por encima, así que termina antes de soltarse. */
     if (caracter) {
@@ -51,37 +50,7 @@
       const dx = innerWidth / 2 - lema.offsetLeft - caracter.offsetLeft - caracter.offsetWidth / 2;
       const dy = vh / 2 - lema.offsetTop - caracter.offsetTop - caracter.offsetHeight / 2;
       caracter.style.transform = q ? `translate(${(dx * q).toFixed(1)}px, ${(dy * q).toFixed(1)}px) scale(${Math.pow(9, q).toFixed(4)})` : '';
-      return;
     }
-    /* Movimiento del ejemplo: cada pareja entra por abajo (la derecha un
-       poco después), sube a la misma velocidad que el scroll y, en sus
-       primeros 0,63 vh de subida, se abre desde el centro hasta el borde. */
-    const vw = document.documentElement.clientWidth;
-    /* Móvil: las fotos van en una fila que entra por la derecha y cruza
-       la pantalla de lado mientras se baja, debajo de la frase. */
-    if (vw <= 720) {
-      const gap = 12, w = flotantes[0] ? flotantes[0].offsetWidth : 0;
-      const p = clamp(recorrido / (r.height - 2 * vh));
-      const desde = vw * 0.6, hasta = (vw - w) / 2 - (flotantes.length - 1) * (w + gap);
-      const x0 = desde + (hasta - desde) * p;
-      const y = vh * 0.38;
-      flotantes.forEach((img, i) => {
-        img.style.transform = `translate3d(${(x0 + i * (w + gap)).toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
-      });
-      return;
-    }
-    flotantes.forEach((img, i) => {
-      const der = img.dataset.lado === 'der';
-      const inicio = vh * (0.35 + Math.floor(i / 2) * 0.5 + (der ? 0.16 : 0));
-      const subido = recorrido - inicio;
-      const w = img.offsetWidth;
-      const k = clamp(subido / (vh * 0.63));
-      const x0 = (der ? vw * 0.65 : vw * 0.43) - w / 2;
-      const x1 = der ? vw * 0.97 - w : vw * 0.03;
-      const x = x0 + (x1 - x0) * k;
-      const y = vh - subido;
-      img.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
-    });
   };
   const pedir = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(pintar); } };
   addEventListener('scroll', pedir, { passive: true });
