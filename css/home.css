@@ -875,7 +875,7 @@ ul { padding: 0; list-style: none; }
 /* «Amamos las marcas con CARÁCTER» (24-dic-2026): sobre el círculo coral,
    con la misma letra que el hero: línea en serif cursiva y el resto en la sans
    gruesa. Líneas en escalera; CARÁCTER crece al salir (js/home.js). */
-.ar-intro--lema{--u:min(1vw,1.7vh);height:380vh;background:#EFEEEA}
+.ar-intro--lema{--u:min(1vw,1.7vh);height:380vh} /* fondo negro: el crema es del hero */
 .ar-lema{position:relative;display:grid;justify-items:start;margin:0;color:#fff;font-family:var(--sans);font-weight:800;text-transform:uppercase;letter-spacing:-.06em;line-height:.78;white-space:nowrap}
 .ar-lema i{font-family:var(--serif);font-weight:400;text-transform:none;letter-spacing:-.025em;line-height:1;font-size:calc(var(--u)*4.6)}
 .ar-lema span{justify-self:end;font-size:calc(var(--u)*6.6);margin-top:calc(var(--u)*1.4)}

@@ -36,7 +36,16 @@
     if (r.bottom < 0 || r.top > vh) return;
     /* El bloque de color crece en el primer quinto del recorrido */
     const recorrido = -r.top;
-    intro.style.setProperty('--p', clamp(recorrido / (r.height * 0.2)).toFixed(3));
+    const p = clamp(recorrido / (r.height * 0.2));
+    intro.style.setProperty('--p', p.toFixed(3));
+    /* Fondo negro hasta que el círculo coral llega a la cabecera */
+    const boton = document.querySelector('.pn__toggle');
+    if (boton) {
+      const b = boton.getBoundingClientRect();
+      const lejos = Math.hypot(b.left + b.width / 2 - innerWidth / 2, b.top + b.height / 2 - vh / 2);
+      const nav = Math.max(innerWidth, vh) * (0.015 + 0.74 * p) > lejos ? 'tinta' : 'oscuro';
+      if (intro.dataset.nav !== nav) { intro.dataset.nav = nav; dispatchEvent(new Event('scroll')); }
+    }
     /* La palabra gigante crece al salir de la sección hasta desbordar la
        pantalla, y de paso se va al centro. */
     if (caracter) {
