@@ -1,34 +1,36 @@
 /* Páginas interiores: efectos de scroll propios. El resto (círculo coral,
    fotos flotantes, cursor, cabecera móvil, marca del pie) sale de home.js. */
 (() => {
+  /* Tras un hero crema la captura va sobre crema: logo en negro */
+  const clara = document.querySelector('.in-hero--objeto + .in-escena');
+  if (clara) clara.dataset.nav = 'tinta';
+
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  /* Paso del hero al contenido: al bajar un 20 % de pantalla cambia todo el
-     fondo de golpe y el contenido entra con un fundido (css/internas.css). */
-  const hero = document.querySelector('.in-hero:not(.in-hero--legal), .bl-portada');
+  /* Paso del hero al contenido (fichas de proyecto y blog): al bajar un 20 %
+     de pantalla cambia todo el fondo de golpe (css/internas.css). */
+  const hero = document.querySelector('.in-hero--caso, .bl-portada');
   const tras = hero && hero.nextElementSibling;
   if (tras) {
     hero.classList.add('is-paso');
     const navHero = hero.dataset.nav;
-    const intro = tras.matches('.in-intro');
     const paso = () => {
       const si = scrollY > innerHeight * 0.2;
       hero.classList.toggle('is-claro', si);
       hero.dataset.nav = si ? 'claro' : navHero;
-      /* La cabecera lleva velo sobre blanco, y no sobre el círculo coral ya
-         abierto (en móvil lo está desde el principio) */
-      const abierto = intro && (innerWidth <= 720 || parseFloat(tras.style.getPropertyValue('--p')) > 0.95);
-      if (tras.matches('.in-escena, .in-intro')) tras.dataset.nav = si && !abierto ? 'claro' : 'oscuro';
+      if (tras.matches('.in-escena')) tras.dataset.nav = si ? 'claro' : 'oscuro';
     };
     addEventListener('scroll', paso, { passive: true });
     paso();
-    if (tras.matches('.section') && tras.firstElementChild) {
-      const cont = tras.firstElementChild;
-      cont.classList.add('in-asoma');
-      new IntersectionObserver((es, io) => {
-        if (es.some(e => e.isIntersecting)) { cont.classList.add('is-visto'); io.disconnect(); }
-      }, { rootMargin: '0px 0px -25% 0px' }).observe(tras);
-    }
+  }
+  /* El primer bloque de contenido entra subiendo con un fundido */
+  const primero = document.querySelector('.in-hero:not(.in-hero--legal) + .section, .bl-portada + .section');
+  if (primero && primero.firstElementChild) {
+    const cont = primero.firstElementChild;
+    cont.classList.add('in-asoma');
+    new IntersectionObserver((es, io) => {
+      if (es.some(e => e.isIntersecting)) { cont.classList.add('is-visto'); io.disconnect(); }
+    }, { rootMargin: '0px 0px -25% 0px' }).observe(primero);
   }
 
   const clamp = (v) => Math.min(1, Math.max(0, v));

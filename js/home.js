@@ -38,6 +38,9 @@
     /* El bloque de color crece en el primer quinto del recorrido */
     const recorrido = -r.top;
     intro.style.setProperty('--p', clamp(recorrido / (r.height * 0.2)).toFixed(3));
+    /* El fondo es crema hasta que el círculo tapa el logo; en móvil no hay círculo */
+    const nav = innerWidth > 720 && recorrido / (r.height * 0.2) < 0.75 ? 'tinta' : 'oscuro';
+    if (intro.dataset.nav !== nav) { intro.dataset.nav = nav; dispatchEvent(new Event('scroll')); }
     /* Home: CARÁCTER crece al salir de la sección hasta desbordar la
        pantalla, y de paso se va al centro. En móvil no hay proyectos
        subiendo por encima, así que termina antes de soltarse. */

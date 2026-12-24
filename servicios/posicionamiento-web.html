@@ -33,10 +33,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225c">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225d">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225c">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225c">
+  <link rel="stylesheet" href="/css/home.css?v=20261225d">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225d">
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -187,8 +187,8 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
-      <div class="ar-hero__grid" aria-hidden="true"></div>
+    <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:24;--hueco:37" aria-labelledby="page-hero-title">
+      <img class="in-objeto" src="/assets/img/hero/posicionamiento.webp" width="1300" height="870" alt="" decoding="async">
       <div class="ar-wrap ar-hero__in">
         <nav class="in-migas" aria-label="Ruta de navegación">
           <ol>
@@ -201,11 +201,7 @@
         </nav>
         <div>
           <span class="ar-hero__kick">Posicionamiento web · Santander</span>
-          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--m">
-            Posicionamiento web
-            <span class="in-ventana" aria-hidden="true"><img src="/assets/img/servicios/seo-1.webp" alt="" width="640" height="640" fetchpriority="high"><img src="/assets/img/servicios/seo-2.webp" alt="" width="640" height="640" decoding="async"><img src="/assets/img/servicios/seo-3.webp" alt="" width="640" height="640" decoding="async"></span>
-            en Santander <span class="text-accent">que trae clientes</span>
-          </h1>
+          <h1 id="page-hero-title" class="ar-hero__title in-titular"><span class="in-titular__linea">Posicionamiento web en Santander que trae</span> <span class="in-gigante">clientes</span></h1>
           <p class="ar-hero__sub">
             De poco sirve una web preciosa si nadie la encuentra. Trabajamos el posicionamiento web y el SEO local en Santander y Cantabria para que aparezcas en Google cuando tus clientes te buscan, y para que esas visitas se conviertan en presupuestos. Sin humo ni promesas imposibles: trabajo técnico y datos.
           </p>
@@ -218,7 +214,7 @@
     </section>
 
     <!-- Círculo coral que crece con el scroll y fotos que lo cruzan (js/home.js) -->
-    <section class="ar-intro in-intro" data-nav="oscuro" aria-label="Que te encuentren a ti primero.">
+    <section class="ar-intro in-intro" data-nav="tinta" aria-label="Que te encuentren a ti primero.">
       <div class="ar-intro__fijo"><figure class="ar-intro__img" aria-hidden="true"></figure></div>
       <div class="ar-intro__texto"><p class="ar-intro__frase">Que te encuentren a ti primero.</p></div>
       <div class="ar-flota" aria-hidden="true">
@@ -843,9 +839,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225c" defer></script>
-  <script src="/js/home.js?v=20261225c" defer></script>
-  <script src="/js/internas.js?v=20261225c" defer></script>
+  <script src="/js/main.min.js?v=20261225d" defer></script>
+  <script src="/js/home.js?v=20261225d" defer></script>
+  <script src="/js/internas.js?v=20261225d" defer></script>
 
 </body>
 </html>

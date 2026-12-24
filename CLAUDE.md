@@ -69,7 +69,6 @@ web-pindia/
 │       ├── cookie-settings.html
 │       ├── cta-blog.html
 │       ├── head-internas.html / scripts-internas.html  (como head-assets y scripts, + home.css/js e internas.css/js)
-│       ├── in-hero-ventana.html  (ventana de 3 fotos dentro del h1; a, b, c)
 │       ├── in-intro.html         (círculo coral con frase y 4 fotos)
 │       ├── in-escena.html        (captura que crece a pantalla completa)
 │       ├── whatsapp.html         (burbuja flotante + filtro de 2 pasos)
@@ -215,7 +214,7 @@ Convenciones:
 
 ## Hero de la home (24-dic-2026)
 
-Solo tipografía sobre navy (`.ar-hero--home` en `css/home.css`): el comentario de cuñado en serif cursiva, NOSOTROS, DISEÑAMOS a todo el ancho y TU con la palabra que rota en coral (`js/home.js`). Todos los cuerpos salen de `--u`. La palabra más larga es «identidad»: si se añade otra más larga, comprobar que cabe en móvil. El párrafo, los botones y la nota de Google ocupan los huecos.
+Fondo crema, letra navy y el coral solo en dos sitios: el botón y la bola (`.ar-hero--home` en `css/home.css`). Es la regla del hero: dos colores tranquilos y el acento donde se quiere que se mire. Arriba, el comentario de cuñado en serif cursiva; «NOSOTROS DISEÑAMOS TU» en una línea pequeña y debajo, gigante, la palabra que rota (`js/home.js`), con la bola detrás (`.ar-hero__objeto`, la foto `cartel-diseno-3.webp` del revés). No volver a llenar los huecos. Los cuerpos salen de `--u`. La palabra más larga es «identidad»: si se añade otra más larga, comprobar que cabe.
 
 La sección siguiente (`.ar-intro--lema`) dice «Amamos las marcas con CARÁCTER» sobre el círculo coral; CARÁCTER crece con el scroll al salir (`js/home.js`). Las fotos que cruzan el círculo solo quedan en las páginas interiores (`in-intro`).
 
@@ -223,8 +222,8 @@ La sección siguiente (`.ar-intro--lema`) dice «Amamos las marcas con CARÁCTER
 
 Todas menos la home llevan `<body class="in">` y siguen su lenguaje: `css/home.css` + `css/internas.css`, `js/home.js` + `js/internas.js` (se sirven sin minificar).
 
-- **Hero:** el titular manda, a todo el ancho. Tamaño según longitud: `in-hero__title--xl|l|m|s`. Servicios, índices y contacto llevan `in-hero-ventana` dentro del `<h1>` (Proyectos no: solo titular); las fichas de proyecto usan `in-hero--caso` (negro) y la captura de `in-escena` asoma debajo.
-- **Paso del hero al contenido** (24-dic-2026, como blackmadre.com): al bajar un 20 % de pantalla el hero y la sección siguiente cambian de fondo a la vez (`is-claro`), el texto se invierte y el contenido entra con `in-asoma`. Si se añade algo al hero, darle también su color en `.is-claro`.
+- **Hero** (24-dic-2026, `in-hero--objeto`): el de la home llevado a cada página. Fondo crema (#EFEEEA), letra navy, antetítulo en serif cursiva, una línea pequeña y **una sola palabra gigante** (`in-titular__linea` + `in-gigante`), y un objeto navy con un único elemento coral (`assets/img/hero/*.webp`, fondo igualado a #EFEEEA). Coral solo en el objeto y el botón, nunca en palabras del titular. En el `style` de la sección: `--alto` y `--hueco` son el alto y el ancho del objeto, y `--g` / `--gm` el cuerpo de la palabra gigante en escritorio y móvil (bajarlos si la palabra es larga). La palabra gigante se lee sola: que diga algo bueno («mantenimiento», no «tirado»). `data-nav="tinta"`. Las legales van en crema sin objeto.
+- **Fichas de proyecto** (`in-hero--caso`): negro, tamaños `in-hero__title--xl|l|m|s`, y la captura de `in-escena` asoma debajo. Al bajar un 20 % de pantalla el hero y la sección siguiente pasan a blanco a la vez (`is-claro`); el blog hace lo mismo con su portada. Si se añade algo a ese hero, darle también su color en `.is-claro`. El contenido entra con `in-asoma`.
 - **Carteles de servicios** (`in-panel`, 24-dic-2026): cada panel usa como fondo el color de su foto (`--fondo`) y una máscara borra el borde, así el objeto queda suelto. Las fotos son `cartel-*.webp`; si se cambia una, tomar el color de sus esquinas. `--t` es el cuerpo del titular en `vw`, para que llene el ancho.
 - **Galería de proyectos** (`in-galeria`, inspirada en blackmadre.com/projects): filas de la misma altura con capturas apaisadas (`--r:1.6`) y de móvil (`--r:.62`, clase `es-cartel`). Para añadir un proyecto basta un `<a>` con su `--r`; los carteles van de dos en dos para que en móvil hagan pareja.
 - **Blog: revista a una tinta** (24-dic-2026). Titulares en `--serif` y cada artículo con su color (`tinta-coral|turquesa|navy|arena`, lo reparte `tinta()` en `build-blog.mjs` por antigüedad, así no cambia al publicar). Las fotos se imprimen en gris sobre ese papel (`--papel`, `--mezcla`) y recuperan el color al pasar el ratón: no hace falta tratar los originales. `bl-portada` es la portada con el último artículo y `bl-paginas` la maqueta de los otros cinco, por `:nth-child`. `data-nav="tinta"` pone logo y menú en negro (`logo-nav-tinta.svg`).
@@ -323,7 +322,7 @@ Excepciones. Las dos primeras son funcionales; las dos últimas las pidió Beatr
 - **`.cookie-banner__dot`**: su `box-shadow` es el fotograma de una animación de pulso, no profundidad.
 - **Fondo de "¿Qué necesitas?" en la home** (`.necesidades::after`): blanco roto (#F4F1EB) con grano suave y la cuadrícula del hero en navy muy tenue (`.necesidades::before`, patrón de líneas como `.hero__grid`). Las tarjetas encima son de cristal esmerilado (`.glass`: `backdrop-filter`, reflejo en diagonal, escarcha y halo de luz con `box-shadow`).
 - **`.google-estrellas`**: las cinco estrellas de Google con un destello que las recorre (relleno en degradado bajo una máscara).
-- **Menú a pantalla completa** (`.pn` y `.pn-menu`, 16-dic-2026, sustituye al menú de cristal): sin barra de fondo; el logo cambia entre su versión clara y oscura según el fondo (`js/main.js`, `initMenu`; una sección lo fuerza con `data-nav="claro"` u `"oscuro"`). La hamburguesa va en coral y abre un menú navy translúcido con `backdrop-filter: blur()`. La página activa se marca con `active="X"` en el include (`inicio`, `servicios`, `proyectos`, `trowelapp`, `blog`, `contacto`).
+- **Menú a pantalla completa** (`.pn` y `.pn-menu`, 16-dic-2026, sustituye al menú de cristal): sin barra de fondo; el logo cambia entre su versión clara y oscura según el fondo (`js/main.js`, `initMenu`; una sección lo fuerza con `data-nav="claro"` u `"oscuro"`). La hamburguesa va en coral y abre un menú de fondo negro liso (24-dic-2026). La página activa se marca con `active="X"` en el include (`inicio`, `servicios`, `proyectos`, `trowelapp`, `blog`, `contacto`).
 - **Cabecera con desenfoque progresivo** (`.pn-desenfoque`, 17-dic-2026, como arpeggio): sin barra ni borde; ocho capas de `backdrop-filter` enmascaradas que se funden hacia abajo y, sobre fondo claro, un velo oscuro en degradado (scrim) para que se lea el logo blanco. El logo de la cabecera va siempre en blanco.
 - **Difuminado del vídeo del hero** (`filter: blur()` según el scroll): efecto pedido por Beatriz, no profundidad.
 - **Humo de colores en «¿Qué necesitas?»** (`.necesidades__humo`, 16-dic-2026): canvas que pinta nubes coral y turquesa y motas de pigmento tras el ratón (`js/main.js`, `initHumoNecesidades`). Solo con ratón y sin movimiento reducido.
@@ -335,7 +334,7 @@ Comprobación:
   const cs = getComputedStyle(el);
   return (cs.boxShadow !== 'none') || cs.backgroundImage.includes('gradient');
 }).map(el => (el.className || el.tagName))
-// solo deben salir hero__grid, cookie-banner__dot, los scrims, glass y google-estrellas
+// solo deben salir cookie-banner__dot, los scrims, glass y google-estrellas
 ```
 
 **Hero con vídeo (desde el 16-dic-2026).** El fondo del hero de la home es un vídeo de 5 s generado con IA (Veo): una esfera coral estalla en polvo coral y turquesa y se convierte en piezas de diseño que se ordenan a la derecha. En escritorio avanza con el scroll durante las dos primeras pantallas (`initHeroVideo`, `assets/videos/hero-pindia.mp4`, H.264 con un fotograma clave en cada fotograma para que el avance sea suave); con movimiento reducido se ve la imagen fija del último fotograma. En móvil (desde el 17-dic-2026) no hay vídeo ni imagen: fondo azul sólido, y el vídeo no se descarga. La izquierda del vídeo queda libre para el titular, que va en blanco: el navy sobre su azul se queda en 2,5:1. La palabra en coral sigue como bloque (`.hero__h1 em`). Pendiente: versión vertical 9:16 para móvil. Probadas y descartadas (16-dic): la foto de la peluca de colores sobre turquesa (Adobe Stock 192043497) y varias fotos de retratos con humo.
@@ -346,7 +345,7 @@ Comprobación:
 
 Ojo al tocar `.hero__bg`: su `linear-gradient(160deg, ...)` **era el fondo del hero**, no un adorno. Si se borra sin sustituirlo por un color, el hero se queda sin fondo.
 
-**Los patrones de rejilla sí se quedan** (`.hero__grid` y `.cta-final::before`). Están dibujados con `linear-gradient`, pero son líneas de 1px cada 48 o 64px: un patrón, no un degradado. Son lo que evita que el navy quede como un plano muerto.
+**Los hero van sin cuadrícula** (24-dic-2026): color plano, no se vuelve a poner. **El patrón de rejilla solo se queda en `.cta-final::before`.** Son líneas de 1px, un patrón, no un degradado.
 
 ## Tipografía: signos prohibidos
 

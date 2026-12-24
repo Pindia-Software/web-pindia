@@ -18,10 +18,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225c">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225d">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225c">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225c">
+  <link rel="stylesheet" href="/css/home.css?v=20261225d">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225d">
 </head>
 
 <body class="in">
@@ -69,13 +69,12 @@
 
   <main id="main">
 
-    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="error-title">
-      <div class="ar-hero__grid" aria-hidden="true"></div>
+    <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:24;--hueco:31" aria-labelledby="error-title">
+      <img class="in-objeto" src="/assets/img/hero/perdida.webp" width="912" height="734" alt="" decoding="async">
       <div class="ar-wrap ar-hero__in">
+        <div>
         <p class="ar-hero__kick">Error 404</p>
-        <h1 id="error-title" class="ar-hero__title in-hero__title in-hero__title--l">Esta página
-            <span class="in-ventana" aria-hidden="true"><img src="/assets/img/servicios/redis-2.webp" alt="" width="640" height="640" fetchpriority="high"><img src="/assets/img/servicios/mant-1.webp" alt="" width="640" height="640" decoding="async"><img src="/assets/img/servicios/apps-1.webp" alt="" width="640" height="640" decoding="async"></span>
-            se nos ha <span class="text-accent">escapado</span></h1>
+        <h1 id="error-title" class="ar-hero__title in-titular"><span class="in-titular__linea">Esta página se nos ha</span> <span class="in-gigante">escapado</span></h1>
         <p class="ar-hero__sub">El enlace que has seguido no existe o la página se ha movido. No pasa nada: desde aquí puedes volver al inicio o seguir explorando lo que hacemos.</p>
         <div class="ar-hero__acts">
           <a href="/" class="btn btn--primary btn--lg">Volver al inicio</a>
@@ -86,6 +85,7 @@
           <li><a href="/proyectos/">Proyectos</a></li>
           <li><a href="/blog/">Blog</a></li>
         </ol></nav>
+        </div>
       </div>
     </section>
 
@@ -355,9 +355,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225c" defer></script>
-  <script src="/js/home.js?v=20261225c" defer></script>
-  <script src="/js/internas.js?v=20261225c" defer></script>
+  <script src="/js/main.min.js?v=20261225d" defer></script>
+  <script src="/js/home.js?v=20261225d" defer></script>
+  <script src="/js/internas.js?v=20261225d" defer></script>
 
 </body>
 </html>

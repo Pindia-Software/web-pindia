@@ -33,10 +33,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225c">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225d">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225c">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225c">
+  <link rel="stylesheet" href="/css/home.css?v=20261225d">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225d">
 
   <!-- Form styles -->
   <style>
@@ -156,8 +156,8 @@
   <main id="main">
 
     <!-- ── HERO ─────────────────────────────────────────────── -->
-    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="contacto-title">
-      <div class="ar-hero__grid" aria-hidden="true"></div>
+    <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:28;--hueco:26" aria-labelledby="contacto-title">
+      <img class="in-objeto" src="/assets/img/hero/contacto.webp" width="756" height="874" alt="" decoding="async">
       <div class="ar-wrap ar-hero__in">
         <nav class="in-migas" aria-label="Ruta de navegación"><ol>
           <li><a href="/">Inicio</a></li>
@@ -166,11 +166,7 @@
         </ol></nav>
         <div>
           <span class="ar-hero__kick">Respondemos en menos de 24 horas</span>
-          <h1 id="contacto-title" class="ar-hero__title in-hero__title in-hero__title--xl">
-            Hablemos
-            <span class="in-ventana" aria-hidden="true"><img src="/assets/img/servicios/apps-3.webp" alt="" width="640" height="640" fetchpriority="high"><img src="/assets/img/servicios/apps-2.webp" alt="" width="640" height="640" decoding="async"><img src="/assets/img/servicios/diseno-1.webp" alt="" width="640" height="640" decoding="async"></span>
-            de tu proyecto
-          </h1>
+          <h1 id="contacto-title" class="ar-hero__title in-titular"><span class="in-titular__linea">Hablemos de tu</span> <span class="in-gigante">proyecto</span></h1>
           <p class="ar-hero__sub">
             Cuéntanos tu idea. Te respondemos en menos de 24 horas.
           </p>
@@ -813,9 +809,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225c" defer></script>
-  <script src="/js/home.js?v=20261225c" defer></script>
-  <script src="/js/internas.js?v=20261225c" defer></script>
+  <script src="/js/main.min.js?v=20261225d" defer></script>
+  <script src="/js/home.js?v=20261225d" defer></script>
+  <script src="/js/internas.js?v=20261225d" defer></script>
 
 </body>
 </html>

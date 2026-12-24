@@ -33,10 +33,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225c">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225d">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225c">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225c">
+  <link rel="stylesheet" href="/css/home.css?v=20261225d">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225d">
 
   <!-- Schema: Service + FAQPage + BreadcrumbList -->
   <script type="application/ld+json">
@@ -243,8 +243,8 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
-      <div class="ar-hero__grid" aria-hidden="true"></div>
+    <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:22;--hueco:32" aria-labelledby="page-hero-title">
+      <img class="in-objeto" src="/assets/img/hero/diseno.webp" width="1126" height="811" alt="" decoding="async">
       <div class="ar-wrap ar-hero__in">
         <nav class="in-migas" aria-label="Ruta de navegación">
           <ol>
@@ -257,11 +257,7 @@
         </nav>
         <div>
           <span class="ar-hero__kick">Agencia de diseño web · Santander y Cantabria</span>
-          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--m">
-            Diseño web
-            <span class="in-ventana" aria-hidden="true"><img src="/assets/img/servicios/diseno-1.webp" alt="" width="640" height="640" fetchpriority="high"><img src="/assets/img/servicios/diseno-2.webp" alt="" width="640" height="640" decoding="async"><img src="/assets/img/servicios/diseno-3.webp" alt="" width="640" height="640" decoding="async"></span>
-            en Santander y Cantabria que <span class="text-accent">genera impacto</span>
-          </h1>
+          <h1 id="page-hero-title" class="ar-hero__title in-titular"><span class="in-titular__linea">Diseño web en Santander y Cantabria que genera</span> <span class="in-gigante">impacto</span></h1>
           <p class="ar-hero__sub">
             Somos una agencia de diseño web en Cantabria. Hacemos webs que se encuentran en Google y convierten visitas en clientes, con SEO técnico, velocidad real y accesibilidad desde el primer día, para empresas de Santander, Torrelavega y toda España.
           </p>
@@ -275,7 +271,7 @@
     </section>
 
     <!-- Círculo coral que crece con el scroll y fotos que lo cruzan (js/home.js) -->
-    <section class="ar-intro in-intro" data-nav="oscuro" aria-label="Tu web, hecha a tu medida.">
+    <section class="ar-intro in-intro" data-nav="tinta" aria-label="Tu web, hecha a tu medida.">
       <div class="ar-intro__fijo"><figure class="ar-intro__img" aria-hidden="true"></figure></div>
       <div class="ar-intro__texto"><p class="ar-intro__frase">Tu web, hecha a tu medida.</p></div>
       <div class="ar-flota" aria-hidden="true">
@@ -1075,9 +1071,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225c" defer></script>
-  <script src="/js/home.js?v=20261225c" defer></script>
-  <script src="/js/internas.js?v=20261225c" defer></script>
+  <script src="/js/main.min.js?v=20261225d" defer></script>
+  <script src="/js/home.js?v=20261225d" defer></script>
+  <script src="/js/internas.js?v=20261225d" defer></script>
 
 </body>
 </html>

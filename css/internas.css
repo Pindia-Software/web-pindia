@@ -15,73 +15,84 @@ body.in { background: #fff; color: var(--tinta); }
 .in .btn--primary { background: var(--coral-btn); color: #fff; }
 .in .btn--primary:hover { background: var(--coral-d); }
 
-/* ── Hero ───────────────────────────────────────────────────── */
-.in .in-hero { --accent: var(--coral); --orange-h: #fff; --bg: var(--navy); --text-1: #fff; --text-2: rgba(255 255 255 / .82); --text-3: rgba(255 255 255 / .7); }
-/* El titular es el hero: a todo el ancho, con una ventana de imagen dentro
-   de la frase. Debajo, texto a la izquierda y botones a la derecha. */
-.in .in-hero { align-content: stretch; }
-.in-hero .ar-hero__in { width: 100%; display: flex; flex-direction: column; max-width: none; padding-top: clamp(6.5rem, 13vh, 9rem); padding-bottom: clamp(2rem, 5vh, 3.5rem); }
-.in-hero .ar-hero__in > :last-child:is(div) { flex: 1; display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto 1fr auto; column-gap: 3rem; align-items: end; }
-.in-hero .ar-hero__in > div > * { grid-column: 1 / -1; }
-.in-hero .ar-hero__in > div > .status-badge { justify-self: start; }
+/* ── Hero ─────────────────────────────────────────────────────
+   Como el de la home: fondo crema, letra navy, una línea pequeña, una sola
+   palabra gigante y un objeto azul con un único elemento coral. Las fichas
+   de proyecto (--caso) van en negro con la web del cliente asomando. */
+.in .in-hero { --u: min(1vw, 1.68vh); --crema: #EFEEEA; background: var(--crema); color: var(--navy); align-content: stretch; --accent: var(--coral); --text-1: var(--navy); --text-2: var(--navy); --text-3: var(--navy); }
+.in-hero :is(.ar-hero__title, .ar-hero__kick, .ar-hero__sub, .ar-hero__sub b, .in-migas, .in-nota) { color: inherit; }
+.in-hero .ar-hero__sub a { color: inherit !important; }
+.in-hero .btn--secondary { border-color: currentColor; color: inherit; background: transparent; }
+.in-hero .btn--secondary:hover { background: var(--navy); color: #fff; }
+.in-hero .ar-hero__in { width: 100%; display: flex; flex-direction: column; max-width: none; padding-top: clamp(5.5rem, 13vh, 9rem); padding-bottom: clamp(1.5rem, 6vh, 4rem); }
+.in-hero .ar-hero__kick { display: block; font-size: clamp(1rem, 1.4vw, 1.25rem); }
 .in-hero .ar-hero__title { max-width: none; }
-.in-hero .ar-hero__in > div > .ar-hero__sub { grid-column: 1; margin: clamp(1.75rem, 4vh, 3rem) 0 0; max-width: 62ch; }
-.in-hero .ar-hero__in > div > .ar-hero__sub:last-child { grid-column: 1 / -1; }
-.in-hero .ar-hero__in > div > .ar-hero__acts { grid-column: 2; margin: 0 4.5rem 0 0; /* hueco de la burbuja de WhatsApp */ }
-.in-hero__title { --fs: 7.6vw; font-size: clamp(2.6rem, min(var(--fs), var(--fh, 14.5vh)), 14rem); line-height: .9; letter-spacing: -.055em; text-wrap: balance; }
-.in-hero__title--xl { --fs: 13vw; --fh: 23vh; }
-.in-hero__title--l { --fs: 9.4vw; --fh: 17vh; }
-.in-hero__title--s { --fs: 5.6vw; }
-.in-hero--caso .in-hero__title { --fh: 12vh; }
-.in-hero .ar-hero__in > .ar-hero__sub { margin-top: auto; }
-.in-ventana { display: inline-block; position: relative; width: 1.75em; height: .74em; vertical-align: -.03em; margin-inline: .08em; overflow: hidden; background: var(--coral); animation: in-abre .9s .45s cubic-bezier(.16,1,.3,1) both; }
-.in-ventana img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-/* Tres fotos a corte seco, dos vueltas y para (menos de 5 s: WCAG 2.2.2) */
-.in-ventana img + img { opacity: 0; animation: in-corte 2.1s .9s step-end 2; }
-.in-ventana img:nth-child(3) { animation-delay: 1.6s; }
-@keyframes in-corte { 0% { opacity: 1; } 33.3%, 100% { opacity: 0; } }
-@keyframes in-abre { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } } /* clip-path y no width: sin CLS */
-/* Ficha de proyecto: negro continuo y la web del cliente asomando debajo */
-.in .in-hero--caso { background: #000; min-height: 80vh; min-height: 80svh; }
-.in-hero__title .text-accent, .in-hero__title em { color: var(--coral); font-style: normal; }
-.in-hero .ar-hero__kick { font-size: clamp(1rem, 1.4vw, 1.25rem); }
-.in-hero .ar-hero__sub a { color: #fff !important; }
-.in-hero .btn--secondary { border-color: rgba(255 255 255 / .55); color: #fff; background: transparent; }
-.in-hero .btn--secondary:hover { background: #fff; color: #000; }
-.in-nota { margin-top: 1.25rem; font-size: .9rem; color: rgba(255 255 255 / .7); }
-.in-migas { margin-bottom: clamp(1.5rem, 4vh, 2.5rem); font-size: .9rem; color: rgba(255 255 255 / .7); }
+.in-nota { font-size: .9rem; }
+.in-migas { margin-bottom: clamp(1.5rem, 4vh, 2.5rem); font-size: .9rem; }
 .in-migas ol { display: flex; flex-wrap: wrap; gap: .25rem .6rem; list-style: none; padding: 0; margin: 0; }
 .in-migas a { text-decoration: none; color: inherit; }
-.in-migas a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
-.in-migas--pie { margin: 2.5rem 0 0; font-size: 1rem; }
-.in-migas--pie a { text-decoration: underline; text-underline-offset: 3px; color: #fff; }
+.in-migas a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.in-migas--pie { margin: 1.25rem 0 0; font-size: 1rem; }
+.in-migas--pie a { text-decoration: underline; text-underline-offset: 3px; }
 
+/* Con objeto. --alto y --hueco (alto y ancho del objeto, en --u) van en el
+   style de cada página; --g y --gm, el cuerpo de la palabra gigante. */
+.in-hero--objeto { --g: 15.5; --gm: 15.4; }
+.in-hero--objeto .ar-hero__in > div { flex: 1; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; column-gap: 3rem; }
+.in-hero--objeto .ar-hero__in > div > * { grid-column: 1 / -1; }
+.in-hero--objeto .ar-hero__kick { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: max(1.15rem, calc(var(--u) * 2.2)); letter-spacing: -.02em; line-height: 1.1; margin: 0; }
+.in-titular { margin: calc(var(--u) * 2.6) 0 0; font-size: calc(var(--u) * 3.8); line-height: 1; letter-spacing: -.045em; text-wrap: balance; }
+.in-titular__linea { display: block; max-width: 17em; }
+.in-gigante { display: block; font-size: calc(var(--u) * var(--g)); line-height: .78; letter-spacing: -.06em; margin: calc(var(--u) * 2) 0 0 var(--sangria, -.05em); white-space: nowrap; }
+.in-gigante:first-child { margin-top: calc(var(--u) * 3); }
+.in-titular__cola { margin-top: calc(var(--u) * 2); }
+.in-hero--objeto .ar-hero__in > div > .ar-hero__acts { grid-area: 4 / 1; align-self: end; flex-wrap: nowrap; margin: 2rem 0 0; }
+.in-hero--objeto .ar-hero__in > div > .ar-hero__sub { grid-area: 4 / 2; align-self: end; margin: 2rem calc(var(--u) * var(--hueco)) 0 0; max-width: 34em; font-size: clamp(1rem, 1.15vw, 1.3rem); line-height: 1.4; }
+.in-hero--objeto .ar-hero__in > div > .ar-hero__sub:not(:has(~ .ar-hero__acts)) { grid-column: 1 / -1; max-width: 32em; font-size: clamp(1.05rem, 1.45vw, 1.6rem); line-height: 1.35; }
+.in-hero--objeto .ar-hero__in > div > :is(.in-nota, .in-migas--pie) { grid-row: 5; margin: 1.1rem 0 0; }
+.in-objeto { position: absolute; z-index: 0; right: 0; bottom: 0; width: auto; height: calc(var(--u) * var(--alto)); pointer-events: none; }
+.in-objeto--reves { transform: scaleX(-1); }
+/* Lo que viene detrás sigue en crema: sin corte al salir del hero */
+.in .in-hero--objeto + :is(.section, .in-escena, .in-intro) { background: #EFEEEA; }
+@media (max-width: 1240px) {
+  .in-hero--objeto .ar-hero__in > div { display: flex; flex-direction: column; align-items: flex-start; }
+  .in-hero--objeto .ar-hero__in > div > .ar-hero__sub { align-self: flex-start; margin: auto 0 0; padding-top: 2rem; max-width: calc(94vw - var(--u) * var(--hueco)); }
+  .in-hero--objeto .ar-hero__in > div > .ar-hero__acts { align-self: flex-start; margin-top: 1.5rem; }
+}
+
+/* Ficha de proyecto: negro continuo y la web del cliente asomando debajo */
+.in .in-hero--caso { background: #000; color: #fff; min-height: 80vh; min-height: 80svh; --text-1: #fff; --text-2: rgba(255 255 255 / .82); --text-3: rgba(255 255 255 / .7); }
+.in-hero--caso .ar-hero__in > :last-child:is(div) { flex: 1; display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto 1fr auto; column-gap: 3rem; align-items: end; }
+.in-hero--caso .ar-hero__in > div > * { grid-column: 1 / -1; }
+.in-hero--caso .ar-hero__in > div > .status-badge { justify-self: start; }
+.in-hero--caso .ar-hero__in > div > .ar-hero__sub { grid-column: 1; margin: clamp(1.75rem, 4vh, 3rem) 0 0; max-width: 62ch; }
+.in-hero--caso .ar-hero__in > div > .ar-hero__sub:last-child { grid-column: 1 / -1; }
+.in-hero--caso .ar-hero__in > div > .ar-hero__acts { grid-column: 2; margin: 0 4.5rem 0 0; /* hueco de la burbuja de WhatsApp */ }
+.in-hero--caso :is(.ar-hero__kick, .in-migas, .in-nota) { color: rgba(255 255 255 / .72); }
+.in-hero--caso .ar-hero__sub { color: rgba(255 255 255 / .82); }
+.in-hero--caso .btn--secondary { border-color: rgba(255 255 255 / .55); }
+.in-hero--caso .btn--secondary:hover { background: #fff; color: #000; }
+.in-hero__title { --fs: 7.6vw; font-size: clamp(2.6rem, min(var(--fs), var(--fh, 12vh)), 14rem); line-height: .9; letter-spacing: -.055em; text-wrap: balance; }
+.in-hero__title--xl { --fs: 13vw; }
+.in-hero__title--l { --fs: 9.4vw; }
+.in-hero__title--s { --fs: 5.6vw; }
+.in-hero__title .text-accent, .in-hero__title em { color: var(--coral); font-style: normal; }
 
 .in .in-hero--legal { min-height: 0; }
-.in-hero.in-hero--legal .ar-hero__in > :last-child:is(div) { display: block; }
 
-/* ── Paso del hero al contenido (js/internas.js) ───────────────
+/* ── Paso del hero al contenido en las fichas (js/internas.js) ──
    Al bajar un 20 % de pantalla cambia todo el fondo a la vez y el texto
-   se invierte: no hay corte entre el hero y lo que viene debajo.
-   Siempre a blanco, salvo en Servicios: al hueso de su primer cartel. */
-.in-hero, .in-hero + :is(.in-escena, .in-intro) { transition: background-color .5s; }
-.in-hero :is(.ar-hero__title, .ar-hero__kick, .ar-hero__sub, .in-migas, .btn--secondary) { transition: color .5s, border-color .5s, background-color .5s; }
-/* Antes del paso, lo de debajo lleva ya el fondo del hero: un solo color */
-.in .in-hero.is-paso + :is(.section, .in-escena, .in-intro), .in .in-hero.is-paso + .in-paneles .in-panel:first-of-type { transition: background-color .5s; }
-.in .in-hero.is-paso:not(.is-claro) + :is(.section, .in-escena, .in-intro), .in .in-hero.is-paso:not(.is-claro) + .in-paneles .in-panel:first-of-type { background: var(--navy); }
-.in-hero.is-paso + .in-paneles .in-panel:first-of-type > * { transition: opacity .5s; }
-.in-hero.is-paso:not(.is-claro) + .in-paneles .in-panel:first-of-type > * { opacity: 0; }
-.in .in-hero--caso.is-paso:not(.is-claro) + .in-escena { background: #000; }
-.in .in-hero.is-claro { background: #fff; color: var(--ink-1); --text-1: var(--ink-1); --text-2: var(--ink-2); --text-3: var(--ink-3); }
-.in .in-hero.is-claro:has(+ .in-paneles) { background: #EEECE8; }
-.in .in-hero.is-claro + :is(.in-escena, .in-intro) { background: #fff; }
-.in-hero.is-claro .ar-hero__title { color: var(--ink-1); }
-.in-hero.is-claro :is(.ar-hero__kick, .ar-hero__sub, .in-migas, .in-nota) { color: var(--ink-2); }
-.in-hero.is-claro .in-migas a:hover { color: var(--ink-1); }
-.in-hero.is-claro .status-badge { color: #0B6B4A; border-color: currentColor; transition: color .5s; }
-.in-hero.is-claro .ar-hero__sub a { color: var(--ink-1) !important; }
-.in-hero.is-claro .btn--secondary { border-color: var(--ink-1); color: var(--ink-1); }
-.in-hero.is-claro .btn--secondary:hover { background: var(--ink-1); color: #fff; }
+   se invierte: no hay corte entre el hero y lo que viene debajo. */
+.in-hero--caso, .in-hero--caso + .in-escena { transition: background-color .5s; }
+.in-hero--caso :is(.ar-hero__title, .ar-hero__kick, .ar-hero__sub, .in-migas, .btn--secondary) { transition: color .5s, border-color .5s, background-color .5s; }
+.in .in-hero--caso.is-paso + .section { transition: background-color .5s; }
+.in .in-hero--caso.is-paso:not(.is-claro) + :is(.section, .in-escena) { background: #000; }
+.in .in-hero--caso.is-claro { background: #fff; color: var(--ink-1); --text-1: var(--ink-1); --text-2: var(--ink-2); --text-3: var(--ink-3); }
+.in .in-hero--caso.is-claro + .in-escena { background: #fff; }
+.in-hero--caso.is-claro :is(.ar-hero__kick, .ar-hero__sub, .in-migas, .in-nota) { color: var(--ink-2); }
+.in-hero--caso.is-claro .status-badge { color: #0B6B4A; border-color: currentColor; transition: color .5s; }
+.in-hero--caso.is-claro .btn--secondary { border-color: var(--ink-1); }
+.in-hero--caso.is-claro .btn--secondary:hover { background: var(--ink-1); color: #fff; }
 /* El contenido entra subiendo cuando el fondo ya ha cambiado */
 .in-asoma { opacity: 0; transform: translateY(100px); transition: opacity .6s, transform .6s; }
 .in-asoma.is-visto { opacity: 1; transform: none; }
@@ -368,12 +379,19 @@ body.in { background: #fff; color: var(--tinta); }
 }
 @media (max-width: 820px) {
   .in .in-hero:is(.in-hero--caso, .in-hero--legal) { min-height: 0; }
-  .in-hero .ar-hero__in > :last-child:is(div) { display: flex; flex-direction: column; align-items: flex-start; }
-  .in-hero .ar-hero__title { width: 100%; max-width: 100%; }
-  .in-hero .ar-hero__in > .ar-hero__sub { margin-top: 1.5rem; }
-  /* La ventana ocupa su propia línea, a todo el ancho */
-  .in-ventana { display: block; width: 100%; height: 44vw; margin: .16em 0; }
-  .in-hero .ar-hero__in > div > .ar-hero__acts { margin: 1.75rem 0 0; }
+  .in-hero--caso .ar-hero__in > :last-child:is(div) { display: flex; flex-direction: column; align-items: flex-start; }
+  .in-hero--caso .ar-hero__title { width: 100%; }
+  .in-hero--caso .ar-hero__in > div > .ar-hero__acts { margin: 1.75rem 0 0; }
+  /* El objeto baja al pie, detrás del texto y los botones */
+  .in .in-hero--objeto { align-content: space-between; }
+  .in-hero--objeto .ar-hero__in { padding-bottom: 0; }
+  .in-hero--objeto .ar-hero__kick { font-size: 5vw; }
+  .in-titular { margin-top: 6vw; font-size: 7vw; }
+  .in-gigante { margin-top: 3.4vw; font-size: calc(var(--gm) * 1vw); }
+  .in-titular__cola { margin-top: 3.4vw; }
+  .in-hero--objeto .ar-hero__in > div > .ar-hero__sub { margin: 0; max-width: 34em; }
+  .in-hero--objeto .ar-hero__in > div > .ar-hero__acts { flex-wrap: wrap; }
+  .in-objeto { position: relative; justify-self: end; order: 2; margin-top: 2rem; height: auto; width: min(70vw, calc(var(--hueco) * 2vw)); }
   .in-hero__title { font-size: clamp(2rem, 10vw, 5rem); overflow-wrap: break-word; }
   .in-hero__title--xl { font-size: clamp(2.3rem, 12.2vw, 6.5rem); }
   .in-hero__title--s { font-size: clamp(1.9rem, 9vw, 4rem); }
@@ -409,7 +427,7 @@ body.in { background: #fff; color: var(--tinta); }
   .in .ar-pie__rejilla { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .in-ventana, .in-ventana img + img, .in-galeria img { animation: none; transition: none; }
+  .in-galeria img { animation: none; transition: none; }
   .in-escena { --p: 1; height: auto; }
   .in-escena__fijo { position: relative; }
   .in-panel { position: relative; }
@@ -419,7 +437,6 @@ body.in { background: #fff; color: var(--tinta); }
 .in :is(.blog-filter.is-active, .pagination__page--current) { background: var(--coral-btn); color: #fff; }
 .in .post__body a:not(.prose__anchor), .in .legal-body a { color: #B5402B; }
 .in .blog-filter.is-active .blog-filter__count { color: #fff; background: none; }
-.in-hero .ar-hero__kick { display: block; }
 
 /* ══ Blog: revista impresa a una tinta ═════════════════════════════
    Cada artículo tiene su color (--papel) y su foto se imprime sobre él:
