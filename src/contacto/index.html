@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Cuéntanos tu idea. Te respondemos en menos de 24 horas.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/og-home.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Form styles -->
   <style>
@@ -88,7 +88,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -103,26 +103,23 @@
   ============================================================ -->
   <main id="main">
 
-    <!-- ── BREADCRUMB ──────────────────────────────────────────── -->
-    <nav aria-label="Ruta de navegación" style="padding-block:var(--sp-4);background:var(--bg-main)">
-      <div class="container">
-        <ol style="display:flex;flex-wrap:wrap;gap:var(--sp-2);list-style:none;padding:0;margin:0;font-size:var(--text-sm);color:var(--text-3)">
-          <li><a href="/" style="color:var(--text-3);text-decoration:none">Inicio</a></li>
-          <li style="padding-inline:var(--sp-1)" aria-hidden="true">/</li>
-          <li><span style="color:var(--text-1);font-weight:var(--w-med)" aria-current="page">Contacto</span></li>
-        </ol>
-      </div>
-    </nav>
-
     <!-- ── HERO ─────────────────────────────────────────────── -->
-    <section class="seccion-oscura" style="padding-block:var(--sp-16) var(--sp-8);background:var(--bg-main)" aria-labelledby="contacto-title">
-      <div class="container">
-        <div style="max-width:640px" data-reveal>
-          <span class="section__label">Contacto</span>
-          <h1 id="contacto-title" class="section__headline" style="font-size:clamp(1.8rem,4vw,3rem)">
-            Hablemos de tu proyecto
+    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="contacto-title">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación"><ol>
+          <li><a href="/">Inicio</a></li>
+          <li aria-hidden="true">/</li>
+          <li><span aria-current="page">Contacto</span></li>
+        </ol></nav>
+        <div>
+          <span class="ar-hero__kick">Respondemos en menos de 24 horas</span>
+          <h1 id="contacto-title" class="ar-hero__title in-hero__title in-hero__title--xl">
+            Hablemos
+            <!-- @include in-hero-ventana a="/assets/img/servicios/apps-3.webp" b="/assets/img/servicios/apps-2.webp" c="/assets/img/servicios/diseno-1.webp" -->
+            de tu proyecto
           </h1>
-          <p class="section__sub">
+          <p class="ar-hero__sub">
             Cuéntanos tu idea. Te respondemos en menos de 24 horas.
           </p>
         </div>
@@ -353,7 +350,7 @@
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Clientes</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="contacto-resenas-title" class="section__headline">Lo que dicen los que ya trabajaron con nosotros</h2>
           <!-- @include estrellas-google -->
           <p class="section__sub" style="max-width:600px;margin-inline:auto">Reseñas publicadas en nuestra ficha de Google. Puedes comprobarlas.</p>
@@ -420,7 +417,7 @@
   <!-- Cookie Banner -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

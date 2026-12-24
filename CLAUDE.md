@@ -68,6 +68,10 @@ web-pindia/
 │       ├── cookie-banner.html
 │       ├── cookie-settings.html
 │       ├── cta-blog.html
+│       ├── head-internas.html / scripts-internas.html  (como head-assets y scripts, + home.css/js e internas.css/js)
+│       ├── in-hero-ventana.html  (ventana de 3 fotos dentro del h1; a, b, c)
+│       ├── in-intro.html         (círculo coral con frase y 4 fotos)
+│       ├── in-escena.html        (captura que crece a pantalla completa)
 │       ├── whatsapp.html         (burbuja flotante + filtro de 2 pasos)
 │       ├── home-blog-preview.html  ← GENERADO por build-blog.mjs, no editar
 │       └── scripts.html
@@ -206,6 +210,20 @@ Convenciones:
 - **`.assetsignore`** controla qué NO se sube/sirve (node_modules, fuentes de build, `MANUAL_pindia.pdf`, backups, etc.).
 - `build:pages` se commitea (las páginas compiladas viven en el repo); el blog, `sitemap.xml` y los `.min.*` se regeneran en cada build. Si añades una página nueva en `src/`, ejecuta `npm run build:pages` localmente y commitea el resultado.
 - **`www` → 301 al apex** vía **Redirect Rule** de Cloudflare (los canonicals apuntan a `pindia.es`; sin la regla habría contenido duplicado).
+
+---
+
+## Páginas interiores (24-dic-2026)
+
+Todas menos la home llevan `<body class="in">` y siguen su lenguaje: `css/home.css` + `css/internas.css`, `js/home.js` + `js/internas.js` (se sirven sin minificar).
+
+- **Hero:** el titular manda, a todo el ancho y sin banda coral lateral (eso queda para la home). Tamaño según longitud: `in-hero__title--xl|l|m|s`. Servicios, índices y contacto llevan `in-hero-ventana` dentro del `<h1>` (Proyectos no: solo titular); las fichas de proyecto usan `in-hero--caso` (negro) y la captura de `in-escena` asoma debajo.
+- **Paso del hero al contenido** (24-dic-2026, como blackmadre.com): al bajar un 20 % de pantalla el hero y la sección siguiente cambian de fondo a la vez (`is-claro`, o `is-negro` si debajo hay paneles), el texto se invierte y el contenido entra con `in-asoma`. Si se añade algo al hero, darle también su color en `.is-claro`.
+- **Galería de proyectos** (`in-galeria`, inspirada en blackmadre.com/projects): filas de la misma altura con capturas apaisadas (`--r:1.6`) y de móvil (`--r:.62`, clase `es-cartel`). Para añadir un proyecto basta un `<a>` con su `--r`; los carteles van de dos en dos para que en móvil hagan pareja.
+- **Hero con cartas** (`in-hero--cartas`, Blog y etiquetas): titular en una línea y los artículos de la página repartidos como cartas hasta formar la cuadrícula.
+- **Fondo blanco:** los tokens `--text-*`, `--bg-*` y `--accent` se redefinen en claro para `.in main`.
+- **Imágenes:** serie propia en `assets/img/servicios/`; capturas de webs en `assets/img/capturas/` y `assets/img/case-*/web-*.webp`. En las fichas, capturas de la web, no fotos sueltas.
+- **`?v=`** vive también en `head-internas.html`, `scripts-internas.html` y `src/index.html`.
 
 ---
 

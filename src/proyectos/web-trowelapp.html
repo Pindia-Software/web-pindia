@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Diseño + desarrollo de trowelapp.com: HTML/CSS/JS a medida, 9 locales, una semana de entrega.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/case-trowelweb/cover.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -306,7 +306,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -322,37 +322,43 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/proyectos/" style="color:var(--text-3);text-decoration:none;">Proyectos</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Web comercial TrowelApp</li>
+    <section class="ar-hero in-hero in-hero--caso" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/proyectos/">Proyectos</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Web comercial TrowelApp</li>
           </ol>
         </nav>
 
-        <div data-reveal style="max-width:880px">
+        <div>
           <span class="status-badge">
             <span class="status-badge__dot" aria-hidden="true"></span>
             En producción · trowelapp.com
           </span>
-          <span class="section__label">Caso de éxito · Diseño + desarrollo web</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
+          <span class="ar-hero__kick">Caso de éxito · Diseño + desarrollo web</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--s">
             La web comercial de <span class="text-accent">TrowelApp</span>: de un idioma a nueve mercados en una semana
           </h1>
-          <p class="section__sub">
+          <p class="ar-hero__sub">
             Pindia diseñó y desarrolló de cero la nueva web comercial de TrowelApp, el SaaS de gestión de obra. Una landing orientada a conversión, construida en HTML, CSS y JavaScript a medida e internacionalizada de un único idioma (castellano) a nueve locales para España, Latinoamérica y el mercado anglosajón. Entregada en una semana.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="https://trowelapp.com" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Ir a trowelapp.com ↗</a>
             <a href="/proyectos/trowelapp" class="btn btn--secondary btn--lg">Ver el SaaS TrowelApp</a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="case-meta" data-reveal>
+    <!-- @include in-escena src="/assets/img/capturas/trowel.webp" alt="Home de trowelapp.com con el titular «Controla tus obras. Protege tu margen.»" w="1800" h="1125" -->
+
+    <div class="in-datos" data-nav="oscuro"><div class="ar-wrap">
+
+        <div class="case-meta">
           <div class="case-meta__item">
             <span class="case-meta__label">Cliente</span>
             <span class="case-meta__value">TrowelApp</span>
@@ -378,37 +384,14 @@
             <span class="case-meta__value">9 locales (ES · LATAM · EN)</span>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ── HERO VISUAL ───────────────────────────────────────── -->
-    <section class="section section--alt" aria-label="Captura de trowelapp.com">
-      <div class="container">
-        <div data-reveal style="max-width:980px;margin-inline:auto">
-          <figure class="shot">
-            <div class="browser-frame">
-              <div class="browser-frame__bar" aria-hidden="true">
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__url">trowelapp.com</div>
-              </div>
-              <div class="browser-frame__content">
-                <img src="/assets/img/case-trowelweb/home-hero.webp" alt="Home de trowelapp.com: hero «Tu obra, bajo control» con el panel de presupuestos del producto" loading="eager" fetchpriority="high" decoding="async" width="1600" height="931">
-              </div>
-            </div>
-            <figcaption>Home de trowelapp.com: el producto en el centro del mensaje «Tu obra, bajo control».</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
+    </div></div>
 
     <!-- ── EL RETO ───────────────────────────────────────────── -->
     <section class="section" aria-labelledby="reto-title">
       <div class="container">
         <div class="diseno-web__split">
           <div data-reveal="left">
-            <span class="section__label">El reto</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="reto-title" class="section__headline">Vender un SaaS complejo <span class="text-accent">en varios mercados</span></h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               TrowelApp ya tenía web, pero solo en castellano y centrada en un único mercado. El objetivo: una web comercial nueva, más clara y orientada a conversión, capaz de explicar un producto con muchos módulos y, a la vez, hablar a la vez a España, Latinoamérica y al mercado anglosajón. Con un plazo de una semana.
@@ -449,7 +432,7 @@
     <section class="section section--alt" aria-labelledby="solucion-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">La solución</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="solucion-title" class="section__headline">El producto, explicado <span class="text-accent">en tres golpes de vista</span></h2>
           <p class="section__sub">
             La home presenta el producto con mockups reales del SaaS y un selector de funcionalidades clave (presupuestos, control de costes y cashflow) para que cualquier visitante entienda el valor en segundos antes de pedir una demo.
@@ -507,7 +490,7 @@
     <section class="section" aria-labelledby="verticales-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Para quién</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="verticales-title" class="section__headline">Una web que habla <span class="text-accent">a cada oficio</span></h2>
           <p class="section__sub">
             La web segmenta el mensaje por perfil de empresa. Cada vertical tiene su propia narrativa e imágenes reales de obra, para que el visitante se reconozca de inmediato.
@@ -621,7 +604,7 @@
             </div>
           </div>
           <div data-reveal="right">
-            <span class="section__label">App móvil</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="app-title" class="section__headline">La obra, también <span class="text-accent">en el bolsillo</span></h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               La web destaca la app móvil como pieza central del producto: trabajo a pie de obra, modo offline, geolocalización opcional y captura de fotos y firmas. El bloque combina mockup real y enlaces a las stores.
@@ -640,7 +623,7 @@
     <section class="section" aria-labelledby="stack-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Stack tecnológico</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="stack-title" class="section__headline">Sin frameworks, <span class="text-accent">a medida y rápida</span></h2>
           <p class="section__sub">
             La misma filosofía que aplicamos a nuestra propia web: HTML, CSS y JavaScript a medida, sin CMS ni dependencias pesadas. Resultado: control total del marcado, rendimiento alto y una base i18n limpia para escalar a nuevos mercados.
@@ -697,7 +680,7 @@
     <section class="section section--alt" aria-labelledby="i18n-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Internacionalización</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="i18n-title" class="section__headline">De un idioma <span class="text-accent">a nueve locales</span></h2>
           <p class="section__sub">
             El mayor salto del proyecto: la web pasó de existir solo en castellano a servir nueve locales con su <code>hreflang</code> correspondiente, abriendo TrowelApp a siete países de habla hispana y al mercado anglosajón sin penalizar el SEO.
@@ -721,7 +704,7 @@
     <section class="section" aria-labelledby="resultados-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Resultados</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="resultados-title" class="section__headline">Una web nueva, multipaís y <span class="text-accent">en una semana</span></h2>
           <p class="section__sub">
             Diseño y desarrollo entregados en un único sprint de una semana, con una base técnica a medida lista para crecer.
@@ -772,40 +755,16 @@
     </section>
 
     <!-- ── CTA FINAL ─────────────────────────────────────────── -->
-    <section class="section" aria-labelledby="cta-title">
-      <div class="container">
-        <div class="post-cta" style="background:#03253b;border:1px solid #1E293B;border-radius:var(--r-lg);overflow:hidden;max-width:880px;margin-inline:auto;position:relative" data-reveal>
-          <div class="post-cta__grid" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:0">
-            <div class="post-cta__media" style="position:relative;aspect-ratio:1/1;background:#03253b">
-              <img src="/assets/img/case-trowelweb/cta-banner.webp" alt="Jefe de obra con casco y chaleco reflectante en una obra, imagen de la web comercial de TrowelApp" loading="lazy" decoding="async" width="1254" height="1254" style="width:100%;height:100%;object-fit:cover;display:block">
-            </div>
-            <div class="post-cta__body" style="padding:var(--sp-10) var(--sp-10);color:#F8FAFC">
-              <span style="display:inline-flex;align-items:center;gap:6px;font-size:var(--text-xs);font-weight:var(--w-sb);letter-spacing:.08em;text-transform:uppercase;color:#e5563f;margin-bottom:var(--sp-3)">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
-                ¿Necesitas una web así de rápida?
-              </span>
-              <h2 id="cta-title" style="font-size:var(--text-2xl);font-weight:var(--w-sb);line-height:1.2;color:#F8FAFC;margin-bottom:var(--sp-3)">Diseñamos y desarrollamos tu web a medida</h2>
-              <p style="font-size:var(--text-sm);color:#CBD5E1;line-height:1.65;margin-bottom:var(--sp-6)">
-                Diseño y desarrollo web a medida, internacionalización y SEO técnico. Mismo equipo de principio a fin. Presupuesto en menos de 48 horas, sin compromiso.
-              </p>
-              <div style="display:flex;flex-wrap:wrap;gap:var(--sp-3);align-items:center">
-                <a href="/contacto/" class="btn btn--primary">
-                  Solicitar presupuesto gratuito
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left:6px"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-                </a>
-                <a href="/proyectos/" style="font-size:var(--text-sm);font-weight:var(--w-md);color:#F8FAFC;text-decoration:underline;text-decoration-color:rgba(248,250,252,.35);text-underline-offset:4px">Ver más proyectos</a>
-              </div>
-            </div>
-          </div>
+    <section class="cta-final" aria-labelledby="cta-title">
+      <div class="container" style="position:relative;z-index:1">
+        <p class="cta-final__label" data-reveal>¿Necesitas una web así de rápida?</p>
+        <h2 id="cta-title" class="cta-final__title" data-reveal>Diseñamos y desarrollamos tu web a medida</h2>
+        <p class="cta-final__sub" data-reveal>Diseño y desarrollo web a medida, internacionalización y SEO técnico. Mismo equipo de principio a fin. Presupuesto en menos de 48 horas, sin compromiso.</p>
+        <div data-reveal>
+          <a href="/contacto/" class="btn btn--primary btn--lg">Solicitar presupuesto gratuito</a>
+          <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver más proyectos</a>
         </div>
       </div>
-      <style>
-        @media (max-width: 768px) {
-          .post-cta__grid { grid-template-columns: 1fr !important; }
-          .post-cta__media { aspect-ratio: 16/10 !important; }
-          .post-cta__body { padding: var(--sp-8) var(--sp-6) !important; }
-        }
-      </style>
     </section>
 
   </main>
@@ -820,7 +779,7 @@
   ============================================================ -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

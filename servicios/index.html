@@ -33,7 +33,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261224c">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225a">
+  <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
+  <link rel="stylesheet" href="/css/home.css?v=20261225a">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225a">
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -61,7 +64,7 @@
        (@id https://pindia.es/#organization). Aquí no se redefine. -->
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -113,19 +116,22 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Servicios</li>
+    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Servicios</li>
           </ol>
         </nav>
-        <div data-reveal style="max-width:760px">
-          <span class="section__label">Lo que hacemos</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">Nuestros servicios</h1>
-          <p class="section__sub">
+        <div>
+          <span class="ar-hero__kick">Lo que hacemos</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--xl">Nuestros
+            <span class="in-ventana" aria-hidden="true"><img src="/assets/img/servicios/diseno-1.webp" alt="" width="640" height="640" fetchpriority="high"><img src="/assets/img/servicios/software-1.webp" alt="" width="640" height="640" decoding="async"><img src="/assets/img/servicios/seo-1.webp" alt="" width="640" height="640" decoding="async"></span>
+            servicios</h1>
+          <p class="ar-hero__sub">
             Hacemos el software que tu empresa necesita y diseñamos su presencia digital. Un equipo técnico senior, una forma de trabajar probada y soporte de verdad cuando lo necesitas.
           </p>
         </div>
@@ -133,103 +139,56 @@
     </section>
 
     <!-- ── GRID DE SERVICIOS ─────────────────────────────────── -->
-    <section class="section especialidades" aria-labelledby="servicios-title">
-      <div class="container">
-
-        <div data-reveal>
-          <span class="section__label">Nuestras especialidades</span>
-          <h2 id="servicios-title" class="section__headline">Todo lo que tu empresa necesita</h2>
-          <p class="section__sub">Desde el diseño hasta el servidor. Una sola agencia para toda tu presencia digital.</p>
+    <section class="in-paneles" aria-labelledby="servicios-title">
+      <h2 id="servicios-title" class="sr-only">Todo lo que tu empresa necesita</h2>
+      <article class="in-panel" data-nav="oscuro">
+        <div class="in-panel__txt">
+          <h3 class="in-panel__h">Diseño web y presencia online</h3>
+          <p class="in-panel__p">Webs que se ven bien en el móvil y aparecen en Google. Diseño pensado para el teléfono, SEO técnico y una velocidad que se nota, para que las visitas se conviertan en clientes.</p>
+          <a href="/servicios/diseno-web" class="btn btn--primary btn--lg" aria-label="Saber más sobre diseño web y presencia online">Saber más</a>
         </div>
-
-        <div class="especialidades__grid especialidades__grid--3" data-reveal-group>
-
-          <article class="service-card service-card--cover">
-            <div class="service-card__cover" aria-hidden="true">
-              <img src="/assets/img/service-diseno-web.webp" width="724" height="724" alt="Maqueta de diseño web responsive con paleta y wireframes" loading="lazy" decoding="async">
-            </div>
-            <div class="service-card__body">
-              <h3 class="service-card__title">Diseño web y presencia online</h3>
-              <p class="service-card__desc">Webs que se ven bien en el móvil y aparecen en Google. Diseño pensado para el teléfono, SEO técnico y una velocidad que se nota, para que las visitas se conviertan en clientes.</p>
-              <a href="/servicios/diseno-web" class="service-card__link">
-                Saber más
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="service-card service-card--cover">
-            <div class="service-card__cover" aria-hidden="true">
-              <img src="/assets/img/service-mantenimiento-web.webp" width="724" height="724" alt="Mantenimiento web: monitorización de uptime, copias de seguridad, actualizaciones y soporte" loading="lazy" decoding="async">
-            </div>
-            <div class="service-card__body">
-              <h3 class="service-card__title">Mantenimiento web</h3>
-              <p class="service-card__desc">Actualizaciones, copias de seguridad probadas, monitorización y soporte con persona real. Planes desde 99 €/mes para que tu web no se quede huérfana.</p>
-              <a href="/servicios/mantenimiento-web" class="service-card__link">
-                Saber más
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="service-card service-card--cover">
-            <div class="service-card__cover" aria-hidden="true">
-              <img src="/assets/img/service-posicionamiento-web.webp" width="724" height="724" alt="Posicionamiento web SEO: lupa sobre un gráfico de posiciones al alza" loading="lazy" decoding="async">
-            </div>
-            <div class="service-card__body">
-              <h3 class="service-card__title">Posicionamiento web (SEO)</h3>
-              <p class="service-card__desc">De poco sirve una web si nadie la encuentra. SEO técnico, SEO local y contenidos para posicionar tu negocio en Google en Santander y Cantabria, con resultados medibles.</p>
-              <a href="/servicios/posicionamiento-web" class="service-card__link">
-                Saber más
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="service-card service-card--cover">
-            <div class="service-card__cover" aria-hidden="true">
-              <img src="/assets/img/service-software.webp" width="724" height="724" alt="Servidores y cubos de datos representando desarrollo software a medida" loading="lazy" decoding="async">
-            </div>
-            <div class="service-card__body">
-              <h3 class="service-card__title">Desarrollo software a medida</h3>
-              <p class="service-card__desc">Aplicaciones .NET a medida para escritorio, web y servicios, con integraciones y Azure. Software que encaja con la forma en que trabaja tu empresa.</p>
-              <a href="/servicios/desarrollo-software" class="service-card__link">
-                Saber más
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="service-card service-card--cover">
-            <div class="service-card__cover" aria-hidden="true">
-              <img src="/assets/img/service-apps-mobile.webp" width="724" height="724" alt="Aplicación móvil iOS y Android con icono de mapa" loading="lazy" decoding="async">
-            </div>
-            <div class="service-card__body">
-              <h3 class="service-card__title">Apps móviles</h3>
-              <p class="service-card__desc">Apps para iPhone, Android y Windows, con los datos sincronizados en la nube. Pensadas tanto para quien trabaja en el campo como para quien gestiona desde la oficina.</p>
-              <a href="/servicios/apps-mobile-api" class="service-card__link">
-                Saber más
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="service-card service-card--cover">
-            <div class="service-card__cover" aria-hidden="true">
-              <img src="/assets/img/service-apis.webp" width="724" height="724" alt="Diagrama de integraciones REST y APIs entre sistemas" loading="lazy" decoding="async">
-            </div>
-            <div class="service-card__body">
-              <h3 class="service-card__title">APIs e integraciones</h3>
-              <p class="service-card__desc">Hacemos que tus programas hablen entre sí: ERP, CRM, pasarelas de pago u otros servicios externos que use tu negocio.</p>
-              <a href="/servicios/apps-mobile-api" class="service-card__link">
-                Saber más
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </a>
-            </div>
-          </article>
-
+        <img class="in-panel__img" src="/assets/img/servicios/diseno-1.webp" width="1000" height="1241" alt="" loading="lazy" decoding="async">
+      </article>
+      <article class="in-panel" data-nav="oscuro">
+        <div class="in-panel__txt">
+          <h3 class="in-panel__h">Mantenimiento web</h3>
+          <p class="in-panel__p">Actualizaciones, copias de seguridad probadas, monitorización y soporte con persona real. Planes desde 99 €/mes para que tu web no se quede huérfana.</p>
+          <a href="/servicios/mantenimiento-web" class="btn btn--primary btn--lg" aria-label="Saber más sobre mantenimiento web">Saber más</a>
         </div>
-      </div>
+        <img class="in-panel__img" src="/assets/img/servicios/mant-1.webp" width="1000" height="1241" alt="" loading="lazy" decoding="async">
+      </article>
+      <article class="in-panel" data-nav="oscuro">
+        <div class="in-panel__txt">
+          <h3 class="in-panel__h">Posicionamiento web (SEO)</h3>
+          <p class="in-panel__p">De poco sirve una web si nadie la encuentra. SEO técnico, SEO local y contenidos para posicionar tu negocio en Google en Santander y Cantabria, con resultados medibles.</p>
+          <a href="/servicios/posicionamiento-web" class="btn btn--primary btn--lg" aria-label="Saber más sobre posicionamiento web (SEO)">Saber más</a>
+        </div>
+        <img class="in-panel__img" src="/assets/img/servicios/seo-1.webp" width="1000" height="1241" alt="" loading="lazy" decoding="async">
+      </article>
+      <article class="in-panel" data-nav="oscuro">
+        <div class="in-panel__txt">
+          <h3 class="in-panel__h">Desarrollo software a medida</h3>
+          <p class="in-panel__p">Aplicaciones .NET a medida para escritorio, web y servicios, con integraciones y Azure. Software que encaja con la forma en que trabaja tu empresa.</p>
+          <a href="/servicios/desarrollo-software" class="btn btn--primary btn--lg" aria-label="Saber más sobre desarrollo software a medida">Saber más</a>
+        </div>
+        <img class="in-panel__img" src="/assets/img/servicios/software-1.webp" width="1000" height="1241" alt="" loading="lazy" decoding="async">
+      </article>
+      <article class="in-panel" data-nav="oscuro">
+        <div class="in-panel__txt">
+          <h3 class="in-panel__h">Apps móviles</h3>
+          <p class="in-panel__p">Apps para iPhone, Android y Windows, con los datos sincronizados en la nube. Pensadas tanto para quien trabaja en el campo como para quien gestiona desde la oficina.</p>
+          <a href="/servicios/apps-mobile-api" class="btn btn--primary btn--lg" aria-label="Saber más sobre apps móviles">Saber más</a>
+        </div>
+        <img class="in-panel__img" src="/assets/img/servicios/apps-1.webp" width="1000" height="1241" alt="" loading="lazy" decoding="async">
+      </article>
+      <article class="in-panel" data-nav="oscuro">
+        <div class="in-panel__txt">
+          <h3 class="in-panel__h">APIs e integraciones</h3>
+          <p class="in-panel__p">Hacemos que tus programas hablen entre sí: ERP, CRM, pasarelas de pago u otros servicios externos que use tu negocio.</p>
+          <a href="/servicios/apps-mobile-api" class="btn btn--primary btn--lg" aria-label="Saber más sobre APIs e integraciones">Saber más</a>
+        </div>
+        <img class="in-panel__img" src="/assets/img/servicios/apps-2.webp" width="1000" height="1241" alt="" loading="lazy" decoding="async">
+      </article>
     </section>
 
     <!-- ── ¿POR QUÉ PINDIA? ──────────────────────────────────── -->
@@ -237,41 +196,41 @@
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Nuestra diferencia</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="porq-title" class="section__headline">¿Por qué Pindia?</h2>
           <p class="section__sub" style="margin-inline:auto">
             No somos una agencia de recursos. Somos un equipo técnico propio, y tratamos cada proyecto como si fuera nuestro.
           </p>
         </div>
 
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--sp-6);margin-top:var(--sp-12)" data-reveal-group>
+        <div class="especialidades__grid especialidades__grid--3" data-reveal-group>
 
-          <article style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-8);">
-            <div style="width:48px;height:48px;background:color-mix(in srgb,var(--accent) 15%,transparent);border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;margin-bottom:var(--sp-5);" aria-hidden="true">
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
             </div>
-            <h3 style="font-size:var(--text-xl);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-3)">Equipo técnico senior</h3>
-            <p style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base)">
+            <h3 class="service-card__title">Equipo técnico senior</h3>
+            <p class="service-card__desc">
               Más de 10 años desarrollando software para empresas reales. Nadie trabaja sin supervisión: quien cierra el contrato es quien escribe el código y diseña la interfaz.
             </p>
           </article>
 
-          <article style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-8);">
-            <div style="width:48px;height:48px;background:color-mix(in srgb,var(--accent) 15%,transparent);border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;margin-bottom:var(--sp-5);" aria-hidden="true">
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
             </div>
-            <h3 style="font-size:var(--text-xl);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-3)">Metodología ágil probada</h3>
-            <p style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base)">
+            <h3 class="service-card__title">Metodología ágil probada</h3>
+            <p class="service-card__desc">
               Sprints cortos, demos reales y comunicación constante. Tú siempre sabes en qué punto está tu proyecto, qué viene a continuación y qué decisiones se han tomado.
             </p>
           </article>
 
-          <article style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-8);">
-            <div style="width:48px;height:48px;background:color-mix(in srgb,var(--accent) 15%,transparent);border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;margin-bottom:var(--sp-5);" aria-hidden="true">
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
             </div>
-            <h3 style="font-size:var(--text-xl);font-weight:var(--w-sb);color:var(--text-1);margin-bottom:var(--sp-3)">Soporte post-lanzamiento</h3>
-            <p style="font-size:var(--text-sm);color:var(--text-2);line-height:var(--lh-base)">
+            <h3 class="service-card__title">Soporte post-lanzamiento</h3>
+            <p class="service-card__desc">
               El proyecto no termina cuando se lanza. Ofrecemos mantenimiento, actualizaciones y soporte técnico continuado. Seguimos disponibles cuando aparece un bug o quieres añadir funcionalidad.
             </p>
           </article>
@@ -284,7 +243,7 @@
     <section class="section" aria-labelledby="sv-blog-title">
       <div class="container container--sm">
         <div class="text-center" data-reveal>
-          <span class="section__label">Sigue aprendiendo</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="sv-blog-title" class="section__headline">Aprende más en nuestro blog</h2>
         </div>
         <ul class="blog-links" data-reveal-group>
@@ -319,74 +278,58 @@
   <!-- ============================================================
        FOOTER
   ============================================================ -->
-  <footer class="footer" role="contentinfo">
-    <div class="container">
+  <footer class="ar-pie" data-nav="claro">
+    <div class="ar-pie__arriba">
+      <p class="ar-marca ar-pie__marca" aria-hidden="true">Pindia</p>
+      <div class="ar-pie__donde">
+        <p><span class="ar-punto" aria-hidden="true"></span>Estamos en Santa Cruz de Bezana y trabajamos con toda España.</p>
+      </div>
+    </div>
+    <p class="ar-serif ar-pie__serif" aria-hidden="true">Diseño web<br><span>y software a medida</span></p>
 
-      <div class="footer__grid">
+    <div class="ar-pie__rejilla">
+      <nav class="ar-pie__nav in-pie__nav" aria-label="Pie">
+        <ul>
+          <li><a href="/servicios/">Servicios</a></li>
+          <li><a href="/proyectos/">Proyectos</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/trowelapp/">TrowelApp</a></li>
+          <li><a href="/contacto/">Contacto</a></li>
+        </ul>
+        <ul>
+          <li><a href="/servicios/diseno-web">Diseño web</a></li>
+          <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
+          <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+          <li><a href="/servicios/posicionamiento-web">Posicionamiento web</a></li>
+          <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
+          <li><a href="/servicios/desarrollo-software">Desarrollo de software</a></li>
+          <li><a href="/servicios/apps-mobile-api">Apps móviles y APIs</a></li>
+        </ul>
+        <ul>
+          <li><a href="/aviso-legal/">Aviso legal</a></li>
+          <li><a href="/politica-privacidad/">Política de privacidad</a></li>
+          <li><a href="/politica-cookies/">Política de cookies</a></li>
+          <li><a href="#" data-cookie-settings>Preferencias de cookies</a></li>
+        </ul>
+        <address>
+          Calle Ramón Ramírez 5, 1º<br>39100 Santa Cruz de Bezana, Cantabria
+          <a class="ar-pie__tel" href="tel:+34679551518">679 55 15 18</a>
+        </address>
+      </nav>
 
-        <div class="footer__brand">
-          <img src="/assets/icons/logo-nav.svg" alt="Pindia Software" class="footer__logo" width="120" height="48" loading="lazy">
-          <p>Agencia de software a medida y diseño web en Santander. Construimos tu presencia digital desde Cantabria para toda España.</p>
-        </div>
-
-        <nav class="footer__col" aria-label="Servicios">
-          <h3>Servicios</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="/servicios/desarrollo-software">Desarrollo software</a></li>
-            <li><a href="/servicios/diseno-web">Diseño web</a></li>
-            <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
-            <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
-            <li><a href="/servicios/apps-mobile-api">Apps móviles</a></li>
-            <li><a href="/servicios/apps-mobile-api">APIs e integraciones</a></li>
-            <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
-          </ul>
-        </nav>
-
-        <nav class="footer__col" aria-label="Empresa">
-          <h3>Empresa</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="/proyectos/">Proyectos</a></li>
-            <li><a href="/trowelapp/">TrowelApp</a></li>
-            <li><a href="/trowelapp/">Trowel + KIT Digital</a></li>
-            <li><a href="/blog/">Blog</a></li>
-            <li><a href="/contacto/">Contacto</a></li>
-          </ul>
-        </nav>
-
-        <div class="footer__col footer__nap">
-          <h3>Contacto</h3>
-          <address>
-            <a href="tel:+34679551518" class="footer__nap-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
-              +34 679 55 15 18
-            </a>
-            <a href="mailto:info@pindia.es" class="footer__nap-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              info@pindia.es
-            </a>
-            <a href="https://wa.me/34679551518" target="_blank" rel="noopener nofollow" class="footer__nap-item">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="color:var(--accent)"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-              WhatsApp Business
-            </a>
-            <span class="footer__nap-item" style="cursor:default">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span>Calle Ramón Ramírez 5, 1º, 39100 Santa Cruz de Bezana</span>
-            </span>
-          </address>
-        </div>
-
+      <div class="ar-pie__hablemos">
+        <p class="ar-pie__h">¿Hablamos?</p>
+        <p>Cuéntanos qué necesitas y te respondemos en menos de 24 horas.</p>
+        <a class="ar-btn ar-btn--coral" href="/contacto/">Escríbenos</a>
+        <p class="ar-pie__legal">© 2026 Pindia Software S.L. · CIF B67353748</p>
       </div>
 
-      <div class="footer__bottom">
-        <p class="footer__copy">© 2024 PINDIA SOFTWARE S.L. · CIF B67353748</p>
-        <nav class="footer__legal" aria-label="Páginas legales">
-          <a href="/aviso-legal/">Aviso legal</a>
-          <a href="/politica-privacidad/">Política de privacidad</a>
-          <a href="/politica-cookies/">Política de cookies</a>
-          <a href="#" data-cookie-settings>Preferencias de cookies</a>
-        </nav>
-      </div>
-
+      <ul class="ar-pie__redes">
+        <li><a href="https://wa.me/34679551518" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="tel:+34679551518">Teléfono</a></li>
+        <li><a href="mailto:info@pindia.es">Email</a></li>
+        <li><a href="/contacto/?asunto=reunion">Reunión</a></li>
+      </ul>
     </div>
   </footer>
 
@@ -602,7 +545,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261224c" defer></script>
+  <script src="/js/main.min.js?v=20261225a" defer></script>
+  <script src="/js/home.js?v=20261225a" defer></script>
+  <script src="/js/internas.js?v=20261225a" defer></script>
 
 </body>
 </html>

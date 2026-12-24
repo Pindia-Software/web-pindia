@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Diseño web en Torrelavega para empresas del Besaya: industria, obra civil, comercio y agroalimentario.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/og-home.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Schema: Service + FAQPage + BreadcrumbList -->
   <script type="application/ld+json">
@@ -116,7 +116,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -132,41 +132,46 @@
   <main id="main">
 
     <!-- ── HERO ──────────────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/servicios/" style="color:var(--text-3);text-decoration:none;">Servicios</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/servicios/diseno-web" style="color:var(--text-3);text-decoration:none;">Diseño web</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Torrelavega</li>
+    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/servicios/">Servicios</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/servicios/diseno-web">Diseño web</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Torrelavega</li>
           </ol>
         </nav>
-        <div data-reveal style="max-width:760px">
-          <span class="section__label">Agencia de diseño web · Torrelavega y el Besaya</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
-            Diseño web en Torrelavega para <span class="text-accent">empresas del Besaya</span>
+        <div>
+          <span class="ar-hero__kick">Agencia de diseño web · Torrelavega y el Besaya</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--m">
+            Diseño web
+            <!-- @include in-hero-ventana a="/assets/img/servicios/diseno-2.webp" b="/assets/img/servicios/diseno-3.webp" c="/assets/img/servicios/diseno-1.webp" -->
+            en Torrelavega para <span class="text-accent">empresas del Besaya</span>
           </h1>
-          <p class="section__sub">
+          <p class="ar-hero__sub">
             Torrelavega no es Santander en pequeño. Es industria, obra civil, comercio de toda la comarca y agroalimentario, y cada uno de esos perfiles necesita una web que haga un trabajo distinto. Esta página explica cómo lo planteamos aquí.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="/contacto/" class="btn btn--primary btn--lg">Solicitar presupuesto</a>
             <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver proyectos</a>
           </div>
-          <p class="cta-note">Presupuesto gratuito en 48 horas, sin compromiso.</p>
+          <p class="in-nota">Presupuesto gratuito en 48 horas, sin compromiso.</p>
         </div>
       </div>
     </section>
+
+    <!-- @include in-intro frase="Una web con acento del Besaya." a="/assets/img/servicios/diseno-1.webp" b="/assets/img/servicios/diseno-2.webp" c="/assets/img/servicios/diseno-3.webp" d="/assets/img/case-romeroski/web-movil-hero.webp" -->
 
     <!-- ── POR QUÉ NO ES LO MISMO ────────────────────────────── -->
     <section class="section section--alt" aria-labelledby="dif-title">
       <div class="container container--sm">
         <div data-reveal>
-          <span class="section__label">El matiz que cambia el proyecto</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="dif-title" class="section__headline">Por qué una web de Torrelavega no se plantea como una de Santander</h2>
           <p style="font-size:var(--text-lg);color:var(--text-2);line-height:var(--lh-base);max-width:720px;margin-top:var(--sp-5)">
             En Santander el tejido dominante son servicios y turismo. Ahí el SEO local manda: quien busca, busca cerca, y la ficha de Google Business Profile hace la mitad del trabajo.
@@ -188,7 +193,7 @@
     <section class="section" aria-labelledby="perfiles-title">
       <div class="container">
         <div data-reveal>
-          <span class="section__label">Tejido empresarial del Besaya</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="perfiles-title" class="section__headline">Cuatro tipos de empresa, cuatro webs distintas</h2>
           <p class="section__sub">Lo que hemos visto funcionar en cada perfil, y lo que no.</p>
         </div>
@@ -233,7 +238,7 @@
     <section class="section section--alt" aria-labelledby="como-title">
       <div class="container container--sm">
         <div data-reveal>
-          <span class="section__label">Cómo trabajamos</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="como-title" class="section__headline">A 25 minutos por la A-67</h2>
           <p style="font-size:var(--text-lg);color:var(--text-2);line-height:var(--lh-base);max-width:720px;margin-top:var(--sp-5)">
             Estamos en Santa Cruz de Bezana. Eso hace viable ir a ver una planta, una obra o una tienda sin que se convierta en un día perdido, y ese primer contacto presencial suele marcar la diferencia en proyectos industriales, donde entender el producto es la mitad del trabajo.
@@ -252,7 +257,7 @@
     <section class="section testimonios" aria-labelledby="tv-resenas-title">
       <div class="container">
         <div class="text-center" data-reveal>
-          <span class="section__label">Reseñas en Google</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="tv-resenas-title" class="section__headline">5,0 de 5 en Google</h2>
           <!-- @include estrellas-google -->
           <p class="section__sub" style="max-width:600px;margin-inline:auto">Están publicadas en nuestra ficha de Google, así que puedes comprobarlas sin fiarte de nosotros.</p>
@@ -271,7 +276,7 @@
       <div class="container container--sm">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Preguntas frecuentes</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="faq-title" class="section__headline">Diseño web en Torrelavega: dudas habituales</h2>
         </div>
 
@@ -315,7 +320,7 @@
     <section class="section" aria-labelledby="tv-blog-title">
       <div class="container container--sm">
         <div class="text-center" data-reveal>
-          <span class="section__label">Sigue aprendiendo</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="tv-blog-title" class="section__headline">Más sobre webs de empresa en el blog</h2>
         </div>
         <ul class="blog-links" data-reveal-group>
@@ -353,7 +358,7 @@
   <!-- @include footer -->
 
   <!-- @include cookie-banner -->
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Portfolio de diseño web, software a medida y apps móviles. Trabajo real para clientes reales.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/og-home.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <style>
     /* Stretched link: toda la project-card es clicable cuando hay link en el título */
@@ -86,7 +86,7 @@
        (@id https://pindia.es/#organization). Aquí no se redefine. -->
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -102,19 +102,20 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-8);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Proyectos</li>
+    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Proyectos</li>
           </ol>
         </nav>
-        <div data-reveal style="max-width:760px">
-          <span class="section__label">Portfolio</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">Nuestros proyectos</h1>
-          <p class="section__sub">
+        <div>
+          <span class="ar-hero__kick">Portfolio</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--xl">Nuestros<br>proyectos</h1>
+          <p class="ar-hero__sub">
             Trabajo real para clientes reales. Diseño web, software a medida .NET y apps móviles para empresas de Cantabria y España. Más de 50 proyectos entregados y contando.
           </p>
         </div>
@@ -122,304 +123,88 @@
     </section>
 
     <!-- ── PORTFOLIO CON FILTROS ─────────────────────────────── -->
-    <section class="section" aria-labelledby="portfolio-title" style="padding-top:var(--sp-12)">
-      <div class="container">
-
-        <h2 id="portfolio-title" class="sr-only">Listado de proyectos</h2>
-
-        <!-- Grid de proyectos -->
-        <div class="proyectos__grid" data-reveal-group>
-          <!-- WEB. Lautaro Romero (romero.ski) -->
-          <article class="project-card" data-cat="web" style="position:relative">
-            <div class="project-card__thumb" style="background:#0B1631">
-              <img src="/assets/img/case-romeroski/baqueira.webp" width="2800" height="1389" alt="Amanecer sobre las pistas de Baqueira Beret, web de Lautaro Romero" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Diseño web</span>
-                <span class="project-card__tag">WebGL</span>
-                <span class="project-card__tag">Multiidioma</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/romero-ski" class="stretched-link" style="color:inherit;text-decoration:none">Lautaro Romero: una web que sigue el invierno</a>
-              </h3>
-              <p class="project-card__desc">Landing personal y multiidioma para un profesor de esquí entre dos hemisferios. Escena WebGL con el sol real, Instagram en vivo, selector de nivel a WhatsApp y cuatro idiomas sobre un Worker de Cloudflare. El proyecto más ambicioso del portfolio.</p>
-            </div>
-          </article>
-
-          <!-- WEB. Clínica Giraldo -->
-          <article class="project-card" data-cat="web" style="position:relative">
-            <div class="project-card__thumb" style="background:#0B1F33">
-              <img src="/assets/img/case-giraldo/hero.webp" width="1920" height="1282" alt="Sesión de readaptación con TRX en Clínica Giraldo" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Diseño web</span>
-                <span class="project-card__tag">Fotografía</span>
-                <span class="project-card__tag">SEO</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/clinica-giraldo" class="stretched-link" style="color:inherit;text-decoration:none">Clínica Giraldo: fisioterapia con criterio</a>
-              </h3>
-              <p class="project-card__desc">Rediseño editorial para una clínica de fisioterapia avanzada en Maliaño. Dirección de arte «Precisión humana», fotografía real, casos de pacientes con nombre y un recorrido claro del dolor a su origen. Stack vanilla y despliegue en Cloudflare.</p>
-            </div>
-          </article>
-
-          <!-- WEB. Clínica Álvarez-Nóvoa -->
-          <article class="project-card" data-cat="web" style="position:relative">
-            <div class="project-card__thumb" style="background:#12263F">
-              <img src="/assets/img/case-alvarez-novoa/hero.webp" width="1280" height="720" alt="Interior de la Clínica Dental Álvarez-Nóvoa en Santander" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Diseño web</span>
-                <span class="project-card__tag">SEO</span>
-                <span class="project-card__tag">Blog</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/clinica-alvarez-novoa" class="stretched-link" style="color:inherit;text-decoration:none">Clínica Álvarez-Nóvoa: 40 años de odontología</a>
-              </h3>
-              <p class="project-card__desc">Rediseño editorial para una clínica dental de Santander con 40 años de historia. Hero en vídeo, diagnóstico digital, blog de 40 artículos y redirecciones para conservar el posicionamiento. Diseño documental y cero cookies.</p>
-            </div>
-          </article>
-
-
-          <!-- WEB. Caso de éxito: Limón Hoteles (grupo hotelero) -->
-          <article class="project-card" data-cat="web" style="position:relative">
-            <div class="project-card__thumb">
-              <img src="/assets/img/case-limon-cover.webp" srcset="/assets/img/case-limon-cover-960.webp 960w, /assets/img/case-limon-cover.webp 1920w" sizes="(max-width: 900px) 100vw, 60vw" width="1920" height="1080" alt="Portada de limonhoteles.com: vista aérea del Faro de Cabo Mayor y la bahía de Santander" loading="eager" fetchpriority="high" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Diseño web</span>
-                <span class="project-card__tag">Desarrollo</span>
-                <span class="project-card__tag">WordPress</span>
-                <span class="project-card__tag">Reservas · Avirato</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/limon-hoteles" class="stretched-link" style="color:inherit;text-decoration:none">Limón Hoteles: web unificada de grupo hotelero</a>
-              </h3>
-              <p class="project-card__desc">Unificación de las webs sueltas de cinco alojamientos de Cantabria en una sola marca. Diseño 100% a medida (sin plantilla), limpio y accesible, con reserva conectada al motor Avirato en la landing de cada hotel y sitio bilingüe ES/EN.</p>
-            </div>
-          </article>
-
-          <!-- WEB. Caso de éxito: Uro Capital (firma de inversión) -->
-          <article class="project-card" data-cat="web" style="position:relative">
-            <div class="project-card__thumb" style="background:#0b0908">
-              <img src="/assets/img/case-uro/home.webp" width="1920" height="1080" alt="Home de urocapital.es: un toro en penumbra junto al titular «Invertimos en el tejido productivo español»" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Diseño web</span>
-                <span class="project-card__tag">Desarrollo</span>
-                <span class="project-card__tag">HTML/CSS/JS</span>
-                <span class="project-card__tag">Sin cookies</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/uro-capital" class="stretched-link" style="color:inherit;text-decoration:none">Uro Capital: web de firma de inversión</a>
-              </h3>
-              <p class="project-card__desc">Web corporativa de una sola página para una firma que invierte en pymes tradicionales e inmobiliario: tono editorial, casos con cifras, vídeo en el hero y ni una cookie ni un rastreador.</p>
-            </div>
-          </article>
-
-          <!-- WEB. Caso de éxito: Fundanet (software de investigación y academia) -->
-          <article class="project-card" data-cat="web" style="position:relative">
-            <div class="project-card__thumb" style="background:#0b0908">
-              <img src="/assets/img/case-fundanet/academy-home.webp" width="1600" height="1046" alt="Home de Fundanet Academy: «Facilitamos formación y certificación en Fundanet a nuestra comunidad»" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Diseño web</span>
-                <span class="project-card__tag">WordPress</span>
-                <span class="project-card__tag">Dos webs</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/fundanet" class="stretched-link" style="color:inherit;text-decoration:none">Fundanet: software de investigación y academia</a>
-              </h3>
-              <p class="project-card__desc">Dos webs para la misma empresa de gestión de la investigación: una para su software y otra para su academia de formación y certificación. Diseño y desarrollo WordPress de ambas.</p>
-            </div>
-          </article>
-
-          <!-- WEB 2. Caso de éxito: El Camino de Gaudí -->
-          <article class="project-card" data-cat="web" style="position:relative">
-            <div class="project-card__thumb" style="background:#8b6f47">
-              <img src="/assets/img/case-camino-gaudi-cover.webp" srcset="/assets/img/case-camino-gaudi-cover-960.webp 960w, /assets/img/case-camino-gaudi-cover.webp 1920w" sizes="(max-width: 900px) 100vw, 60vw" width="1920" height="1283" alt="Portada del sitio elcaminodegaudi.com con el claim Sigue las huellas de su legado" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Branding</span>
-                <span class="project-card__tag">Diseño de logotipo</span>
-                <span class="project-card__tag">WordPress</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/el-camino-de-gaudi" class="stretched-link" style="color:inherit;text-decoration:none">El Camino de Gaudí: branding y web</a>
-              </h3>
-              <p class="project-card__desc">Identidad de marca y sitio web para la asociación que une los tres edificios de Gaudí fuera de Cataluña: Comillas, León y Astorga. Logotipo C+G entrelazadas, arquitectura Vive · Explora · Sueña y captación de socios.</p>
-            </div>
-          </article>
-
-          <!-- WEB 3. Caso de éxito: Clínica Ofelia Casanueva -->
-          <article class="project-card" data-cat="web" style="position:relative">
-            <div class="project-card__thumb">
-              <img src="/assets/img/case-ofelia-cover.webp" width="1920" height="1283" alt="Captura de la home de Clínica Ofelia Casanueva: hero con vídeo y navegación principal" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Diseño web</span>
-                <span class="project-card__tag">WordPress</span>
-                <span class="project-card__tag">SEO local</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/clinica-ofelia-casanueva" class="stretched-link" style="color:inherit;text-decoration:none">Clínica Ofelia Casanueva: web propia</a>
-              </h3>
-              <p class="project-card__desc">Web corporativa para clínica de medicina estética en Santander. WordPress con tema hijo sobre Hello Elementor, hero en vídeo, glosario de tratamientos, CTA dominante en WhatsApp y SEO local optimizado.</p>
-            </div>
-          </article>
-
-          <!-- SOFTWARE. Producto propio: PlanFútbol -->
-          <article class="project-card" data-cat="software" style="position:relative">
-            <div class="project-card__thumb" style="background:#0d1210">
-              <img src="/assets/img/case-planfutbol/home.webp" width="1920" height="1080" alt="Home de planfutbol.app: «Tu próximo entrenamiento de fútbol base, bien preparado» con la app de entrenamientos debajo" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Producto propio</span>
-                <span class="project-card__tag">App web · PWA</span>
-                <span class="project-card__tag">React</span>
-                <span class="project-card__tag">Beta</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/planfutbol" class="stretched-link" style="color:inherit;text-decoration:none">PlanFútbol: app para entrenadores de fútbol base</a>
-              </h3>
-              <p class="project-card__desc">Producto propio de Pindia para entrenadores y clubes de fútbol base y sala: sesiones generadas y explicadas, modo entrenamiento que funciona sin cobertura, convocatorias con reparto de minutos y cuadrante de instalaciones.</p>
-            </div>
-          </article>
-
-          <!-- WEB. Caso de éxito: web comercial de TrowelApp -->
-          <article class="project-card" data-cat="web" style="position:relative">
-            <div class="project-card__thumb">
-              <img src="/assets/img/case-trowelweb/home-hero.webp" width="1600" height="931" alt="Home de trowelapp.com: hero «Tu obra, bajo control» con el panel de presupuestos del producto" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Diseño web</span>
-                <span class="project-card__tag">Desarrollo</span>
-                <span class="project-card__tag">i18n · 9 locales</span>
-                <span class="project-card__tag">HTML/CSS/JS</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/web-trowelapp" class="stretched-link" style="color:inherit;text-decoration:none">TrowelApp: web comercial</a>
-              </h3>
-              <p class="project-card__desc">Diseño y desarrollo de la web comercial del SaaS TrowelApp: landing de conversión en HTML/CSS/JS a medida, internacionalizada de un idioma a 9 locales (España, LATAM y EN) y entregada en una semana.</p>
-            </div>
-          </article>
-
-          <!-- SOFTWARE 1. Caso de éxito: TrowelApp SaaS -->
-          <article class="project-card" data-cat="software" style="position:relative">
-            <div class="project-card__thumb" style="background:#03253b;display:flex;align-items:center;justify-content:center;padding:var(--sp-8)">
-              <img src="/assets/img/trowelapp-logo.webp" width="1200" height="436" alt="Logotipo de TrowelApp, el SaaS de gestión para constructoras desarrollado por Pindia" loading="lazy" decoding="async" style="width:75%;height:auto;max-height:160px;object-fit:contain">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">SaaS</span>
-                <span class="project-card__tag">Branding</span>
-                <span class="project-card__tag">Diseño de logotipo</span>
-                <span class="project-card__tag">.NET Core</span>
-                <span class="project-card__tag">Angular</span>
-                <span class="project-card__tag">.NET MAUI</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/trowelapp" class="stretched-link" style="color:inherit;text-decoration:none">TrowelApp: SaaS para constructoras</a>
-              </h3>
-              <p class="project-card__desc">Producto SaaS multipaís y multiplataforma desarrollado de cero por Pindia: infraestructura en Azure, backend en .NET Core, panel web en Angular y apps nativas iOS, Android y Windows en .NET MAUI. En producción con +5.000 usuarios activos en 6 países.</p>
-            </div>
-          </article>
-
-          <!-- WEB 1. Caso de éxito: web propia de Pindia -->
-          <article class="project-card" data-cat="web" style="position:relative">
-            <div class="project-card__thumb" style="background:#1a1a1a">
-              <img src="/assets/img/case-pindia/hero.webp" width="1600" height="1000" alt="Hero de pindia.es: titular «Diseñamos tu historia» y banda coral con el isotipo de Pindia" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Diseño web</span>
-                <span class="project-card__tag">SEO técnico</span>
-                <span class="project-card__tag">Rendimiento</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/web-pindia" class="stretched-link" style="color:inherit;text-decoration:none">pindia.es: nuestra propia web</a>
-              </h3>
-              <p class="project-card__desc">Nuestra propia web, rediseñada con carácter: stack vanilla sin frameworks, build en Node, hero con vídeo y el isotipo que se dibuja con el scroll, SEO técnico y local, accesibilidad WCAG 2.1 AA y despliegue en Cloudflare Workers.</p>
-            </div>
-          </article>
-
-          <!-- SOFTWARE 2. Caso de éxito: Diary of a Token (agente IA) -->
-          <article class="project-card" data-cat="software" style="position:relative">
-            <div class="project-card__thumb" style="background:#000">
-              <img src="/assets/img/case-dot-cover.webp" width="1600" height="912" alt="Portada de Diary of a Token: portal de noticias de IA y robótica editado por Toki, una redactora sintética" loading="lazy" decoding="async">
-              <div class="project-card__overlay">
-                <span class="btn btn--primary">Ver caso de éxito</span>
-              </div>
-            </div>
-            <div class="project-card__body">
-              <div class="project-card__tags">
-                <span class="project-card__tag">Agente de IA</span>
-                <span class="project-card__tag">Claude</span>
-                <span class="project-card__tag">Cloudflare Workers</span>
-                <span class="project-card__tag">Bilingüe</span>
-              </div>
-              <h3 class="project-card__title">
-                <a href="/proyectos/diaryofatoken" class="stretched-link" style="color:inherit;text-decoration:none">Diary of a Token: portal editado por una IA</a>
-              </h3>
-              <p class="project-card__desc">Proyecto interno de Pindia: portal bilingüe ES/EN de noticias de IA y robótica editado de forma autónoma por Toki, una redactora sintética construida sobre Claude. Pipeline 4×/día, 79+ fuentes monitorizadas, sitio estático en Cloudflare Workers y dos repos coordinados.</p>
-            </div>
-          </article>
-
+    <!-- ── GALERÍA: filas justificadas. --r es la proporción de cada captura ── -->
+    <section class="section in-galeria" aria-label="Proyectos">
+      <div class="ar-wrap">
+        <div class="in-galeria__fila">
+          <a href="/proyectos/web-pindia" style="--r:1.6">
+            <img src="/assets/img/case-pindia/hero.webp" alt="" width="1600" height="1000" decoding="async">
+            <h2>pindia.es</h2>
+            <p>Nuestra propia web, hecha con carácter y sin frameworks</p>
+          </a>
+          <a href="/proyectos/el-camino-de-gaudi" style="--r:0.62;--y:60%" class="es-cartel">
+            <img src="/assets/img/capturas/gaudi-movil.webp" alt="" width="780" height="1688" decoding="async">
+            <h2>El Camino de Gaudí</h2>
+            <p>Marca y web para tres edificios</p>
+          </a>
+          <a href="/proyectos/clinica-alvarez-novoa" style="--r:0.62" class="es-cartel">
+            <img src="/assets/img/case-alvarez-novoa/web-movil-hero.webp" alt="" width="780" height="1688" decoding="async">
+            <h2>Clínica Álvarez-Nóvoa</h2>
+            <p>40 años de odontología en una web editorial</p>
+          </a>
         </div>
-
-        <!-- Nota de portfolio -->
-        <p style="text-align:center;font-size:var(--text-sm);color:var(--text-3);margin-top:var(--sp-8)" data-reveal>
-          Todos los casos de esta página son proyectos reales, hechos para clientes o para nuestro propio producto. Si quieres ver más ejemplos, <a href="/contacto/" style="color:var(--accent);text-decoration:none;">contacta con nosotros</a>.
-        </p>
-
+        <div class="in-galeria__fila">
+          <a href="/proyectos/limon-hoteles" style="--r:0.62" class="es-cartel">
+            <img src="/assets/img/case-limon-movil.webp" alt="" width="600" height="1200" loading="lazy" decoding="async">
+            <h2>Limón Hoteles</h2>
+            <p>Cinco hoteles y reserva directa</p>
+          </a>
+          <a href="/proyectos/clinica-ofelia-casanueva" style="--r:0.62" class="es-cartel">
+            <img src="/assets/img/case-ofelia-movil.webp" alt="" width="600" height="1200" loading="lazy" decoding="async">
+            <h2>Clínica Ofelia Casanueva</h2>
+            <p>Web a medida de medicina estética</p>
+          </a>
+          <a href="/proyectos/clinica-giraldo" style="--r:1.6">
+            <img src="/assets/img/case-giraldo/web-hero.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async">
+            <h2>Clínica Giraldo</h2>
+            <p>Fisioterapia con criterio, contada con fotografía real</p>
+          </a>
+        </div>
+        <div class="in-galeria__fila">
+          <a href="/proyectos/uro-capital" style="--r:1.6">
+            <img src="/assets/img/capturas/uro.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async">
+            <h2>Uro Capital</h2>
+            <p>Web de una firma que invierte en pymes, sin una sola cookie</p>
+          </a>
+          <a href="/proyectos/fundanet" style="--r:1.6">
+            <img src="/assets/img/capturas/academy.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async">
+            <h2>Fundanet</h2>
+            <p>Dos webs: software de investigación y academia</p>
+          </a>
+        </div>
+        <div class="in-galeria__fila">
+          <a href="/proyectos/romero-ski" style="--r:1.6">
+            <img src="/assets/img/case-romeroski/web-hero.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async">
+            <h2>Lautaro Romero</h2>
+            <p>La web de un profesor de esquí que sigue el invierno de un hemisferio a otro</p>
+          </a>
+          <a href="/proyectos/planfutbol" style="--r:0.62" class="es-cartel">
+            <img src="/assets/img/capturas/planfutbol-movil.webp" alt="" width="780" height="1688" loading="lazy" decoding="async">
+            <h2>PlanFútbol</h2>
+            <p>App propia para entrenadores de fútbol base</p>
+          </a>
+          <a href="/proyectos/trowelapp" style="--r:0.62" class="es-cartel">
+            <img src="/assets/img/case-trowelweb/app-mobile.webp" alt="" width="900" height="1956" loading="lazy" decoding="async">
+            <h2>TrowelApp</h2>
+            <p>Nuestro software de gestión para constructoras</p>
+          </a>
+        </div>
+        <div class="in-galeria__fila">
+          <a href="/proyectos/diaryofatoken" style="--r:1">
+            <img src="/assets/img/case-dot-toki.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async">
+            <h2>Diary of a Token</h2>
+            <p>Un portal de noticias editado por una IA</p>
+          </a>
+          <a href="/proyectos/web-trowelapp" style="--r:1.6">
+            <img src="/assets/img/capturas/trowel.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async">
+            <h2>Web de TrowelApp</h2>
+            <p>Web comercial en 9 versiones de idioma y país</p>
+          </a>
+        </div>
+        <p class="in-galeria__nota">Todos son proyectos reales, hechos para clientes o para nuestro propio producto. Si quieres ver más ejemplos, <a href="/contacto/">contacta con nosotros</a>.</p>
       </div>
     </section>
+    <div class="ar-cursor" aria-hidden="true"><span>Ver caso</span></div>
 
     <!-- ── CTA FINAL ─────────────────────────────────────────── -->
     <section class="cta-final" aria-labelledby="cta-title">
@@ -449,7 +234,7 @@
   ============================================================ -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

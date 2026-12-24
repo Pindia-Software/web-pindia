@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Cómo rediseñamos nuestra web: stack vanilla, hero con vídeo e isotipo animado, SEO técnico y despliegue en Cloudflare.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/case-pindia/og.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -127,7 +127,6 @@
       height: auto;
       position: relative;
       z-index: 1;
-      filter: drop-shadow(0 20px 40px rgba(0 0 0 / 0.35));
     }
   </style>
 
@@ -165,7 +164,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -181,29 +180,35 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/proyectos/" style="color:var(--text-3);text-decoration:none;">Proyectos</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Web de Pindia</li>
+    <section class="ar-hero in-hero in-hero--caso" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/proyectos/">Proyectos</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Web de Pindia</li>
           </ol>
         </nav>
 
-        <div data-reveal style="max-width:820px">
-          <span class="section__label">Caso de éxito · Web propia</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
+        <div>
+          <span class="ar-hero__kick">Caso de éxito · Web propia</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--l">
             <span class="text-accent">pindia.es</span>: una web que habla<br>por sí sola
           </h1>
-          <p class="section__sub">
+          <p class="ar-hero__sub">
             Nuestra propia web es el primer caso que enseñamos. Stack vanilla sin frameworks, build automatizado con Node, un hero con vídeo y el isotipo de Pindia dibujándose con el scroll, SEO técnico y local para Cantabria y España, accesibilidad WCAG 2.1 AA y rendimiento cuidado al detalle. Todo desplegado en Cloudflare Workers, con minificación, blog estático y sitemap regenerados en cada despliegue.
           </p>
         </div>
+      </div>
+    </section>
 
-        <div class="case-meta" data-reveal>
+    <!-- @include in-escena src="/assets/img/case-pindia/hero.webp" alt="Hero de pindia.es con el titular y la banda coral" w="1600" h="1000" -->
+
+    <div class="in-datos" data-nav="oscuro"><div class="ar-wrap">
+
+        <div class="case-meta">
           <div class="case-meta__item">
             <span class="case-meta__label">Cliente</span>
             <span class="case-meta__value">Pindia Software S.L.</span>
@@ -225,15 +230,14 @@
             <span class="case-meta__value"><a href="https://pindia.es" target="_blank" rel="noopener">pindia.es ↗</a></span>
           </div>
         </div>
-      </div>
-    </section>
+    </div></div>
 
     <!-- ── EL RETO ───────────────────────────────────────────── -->
     <section class="section" aria-labelledby="reto-title">
       <div class="container">
         <div class="diseno-web__split">
           <div data-reveal="left">
-            <span class="section__label">El reto</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="reto-title" class="section__headline">Una web que <span class="text-accent">demuestre</span> lo que vendemos</h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               Si nos dedicamos a construir webs y software a medida, nuestra propia web no podía ser una plantilla genérica con tres íconos y un formulario. Tenía que ser la prueba viva: rápida, accesible, indexable y diferente.
@@ -272,31 +276,12 @@
       </div>
     </section>
 
-    <!-- ── HERO VISUAL ───────────────────────────────────────── -->
-    <section class="section section--alt" aria-label="Captura de la web">
-      <div class="container">
-        <div data-reveal>
-          <div class="browser-frame">
-            <div class="browser-frame__bar" aria-hidden="true">
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__url">pindia.es</div>
-            </div>
-            <div class="browser-frame__content">
-              <img src="/assets/img/case-pindia/hero.webp" width="1600" height="1000" alt="Hero de pindia.es: titular «Diseñamos tu historia» y banda coral con el isotipo de Pindia que saluda" loading="lazy" decoding="async">
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ── STACK TECNOLÓGICO ─────────────────────────────────── -->
     <section class="section" aria-labelledby="stack-title">
       <div class="container">
 
         <div data-reveal>
-          <span class="section__label">Stack tecnológico</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="stack-title" class="section__headline">Vanilla, ligero, mantenible</h2>
           <p class="section__sub">
             La decisión técnica más importante fue la primera: <strong>nada de React, Vue, Next, Astro ni bundlers</strong>. HTML semántico, CSS con variables y JavaScript vanilla. Build con Node solo para resolver partials, compilar Markdown del blog y minificar. El resultado: zero JS shipping coste, cero hidratación, cache friendly por naturaleza.
@@ -363,7 +348,7 @@
         <div class="robot-split">
 
           <div data-reveal="left">
-            <span class="section__label">Identidad de marca</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="robot-title" class="section__headline">El hero, <span class="text-accent">diseño con carácter</span></h2>
             <p class="section__sub">
               El hero no es una plantilla con una foto de archivo. Es un vídeo generado a medida (una esfera coral que estalla en polvo y se ordena en piezas de diseño) y, en la banda lateral, el isotipo de Pindia que se dibuja pieza a pieza con el scroll hasta girarse, sonreír y saludar. Dos guiños de marca que cuentan lo que hacemos antes de leer una palabra.
@@ -390,7 +375,7 @@
       <div class="container">
 
         <div data-reveal>
-          <span class="section__label">SEO técnico, local y GEO</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="seo-title" class="section__headline">Posicionamiento desde el primer día</h2>
           <p class="section__sub">
             La web no se publicó con un plugin de SEO instalado a posteriori: cada página se construyó con su <code>&lt;title&gt;</code>, <code>meta description</code>, canonical, OG y Twitter Cards específicos. Sin contenido duplicado, sin <code>noindex</code> accidentales, sin <code>nofollow</code> heredados. Un sitemap.xml regenerado en cada build con todas las URLs estáticas + posts + páginas + tags.
@@ -456,7 +441,7 @@
       <div class="container">
 
         <div data-reveal>
-          <span class="section__label">Rendimiento</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="perf-title" class="section__headline">Core Web Vitals en verde, sin atajos</h2>
           <p class="section__sub">
             La web sirve menos de 50 KB de JavaScript total en home y bajo 30 KB en el resto de páginas. Sin frameworks, sin runtime de hidratación, sin código muerto importado por accidente. El render crítico se completa antes de que la mayoría de webs hayan terminado de descargar su bundler.
@@ -498,7 +483,7 @@
       <div class="container">
         <div class="diseno-web__split">
           <div data-reveal="left">
-            <span class="section__label">Accesibilidad</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="a11y-title" class="section__headline">WCAG 2.1 AA <span class="text-accent">de serie</span></h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               La accesibilidad no es un parche que se aplica al final. Cada componente nace pensado para teclado, lectores de pantalla y usuarios con visión reducida. La auditoría WCAG es parte del producto, no un certificado adicional.
@@ -540,7 +525,7 @@
     <section class="section section--alt" aria-labelledby="sec-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Seguridad</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="sec-title" class="section__headline">Headers que importan, sin teatro</h2>
           <p class="section__sub">
             Una web estática también puede filtrar datos si no se configura bien. El archivo <code>_headers</code> aplica una capa de protección a nivel edge sin penalizar la velocidad.
@@ -582,7 +567,7 @@
       <div class="container">
         <div class="diseno-web__split">
           <div data-reveal="left">
-            <span class="section__label">Contenido</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="blog-title" class="section__headline">Blog estático <span class="text-accent">desde Markdown</span></h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               El blog se gestiona escribiendo archivos <code>.md</code> en una carpeta. No hay panel, no hay base de datos, no hay editor WYSIWYG con vulnerabilidades latentes. Solo Markdown con frontmatter YAML y un script que lo convierte en HTML estático perfectamente indexable.
@@ -622,7 +607,7 @@ Cuando una empresa busca agencia...</code></pre>
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Cómo lo hicimos</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="proceso-title" class="section__headline">Del wireframe al deploy</h2>
           <p class="section__sub" style="margin-inline:auto">
             Cuatro fases iterativas con commits en español, demos reales y cero deuda técnica oculta.
@@ -666,7 +651,7 @@ Cuando una empresa busca agencia...</code></pre>
     <section class="section" aria-labelledby="result-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Resultados</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="result-title" class="section__headline">Una web que <span class="text-accent">vende mientras duerme</span></h2>
           <p class="section__sub">
             La web cumple lo que vende. Auditorías Lighthouse y PageSpeed Insights al 100, indexación rápida en Google, presencia en búsquedas locales de Santander, Bezana y Cantabria, y tiempos de carga que dejan en evidencia a la mayoría de competidores que dependen de un CMS pesado.
@@ -723,7 +708,7 @@ Cuando una empresa busca agencia...</code></pre>
   ============================================================ -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

@@ -44,7 +44,7 @@ const BLOG_OUT  = join(ROOT, 'blog');
 const PARTIALS  = join(ROOT, 'src', 'partials');
 const SITE_URL  = 'https://pindia.es';
 const PER_PAGE  = 6;
-const ASSET_VER = 'v=20261224c';
+const ASSET_VER = 'v=20261225a';
 
 // Autora de referencia del blog. Su perfil se enlaza desde el schema (Person.sameAs)
 // y desde la caja de autor al final de cada post: es señal de E-E-A-T, que Google
@@ -268,7 +268,7 @@ function cookieBannerHTML() {
 
 function commonHead({ title, description, canonical, ogImage, extraSchema = [], prev = '', next = '' }) {
   const headBase   = indentPartial(loadPartial('head-base'),   '  ');
-  const headAssets = indentPartial(loadPartial('head-assets'), '  ');
+  const headAssets = indentPartial(expandIncludes(loadPartial('head-internas')), '  ');
   return `
   ${headBase}
   <title>${escapeHTML(title)}</title>
@@ -397,7 +397,7 @@ ${commonHead({
   })}
 </head>
 
-<body>
+<body class="in">
 
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
 
@@ -405,9 +405,13 @@ ${commonHead({
 
   <main id="main">
 
-    <!-- BREADCRUMB -->
-    <nav class="post__breadcrumb" aria-label="Ruta de navegación">
-      <div class="container">
+    <article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+
+      <header class="post__header" id="hero" data-nav="oscuro">
+        <div class="container">
+          <div class="post__header-inner">
+            <nav class="in-migas" aria-label="Ruta de navegación">
+      
         <ol>
           <li><a href="/">Inicio</a></li>
           <li aria-hidden="true">/</li>
@@ -415,19 +419,7 @@ ${commonHead({
           <li aria-hidden="true">/</li>
           <li><span aria-current="page">${escapeHTML(title)}</span></li>
         </ol>
-      </div>
     </nav>
-
-    <article class="post" itemscope itemtype="https://schema.org/BlogPosting">
-
-      <header class="post__header">
-        <div class="container">
-          <div class="post__header-inner">
-
-            <a href="/blog/" id="post-back-link" class="post__back" aria-label="Volver al blog">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-              Volver al blog
-            </a>
 
 
             <div class="post__meta">
@@ -470,7 +462,7 @@ ${commonHead({
         ${postCTAHTML()}
 
         <footer class="post__footer">
-          <a href="/blog/" class="btn btn--ghost">← Volver al blog</a>
+          <a href="/blog/" id="post-back-link" class="btn btn--ghost">Volver al blog</a>
         </footer>
       </div>
 
@@ -482,7 +474,7 @@ ${commonHead({
 
   ${cookieBannerHTML()}
 
-  <script src="/js/main.min.js?${ASSET_VER}" defer></script>
+  ${indentPartial(expandIncludes(loadPartial('scripts-internas')), '  ')}
 
 </body>
 </html>`;
@@ -627,7 +619,7 @@ function renderBlogList(posts, pageNum, totalPages, tagList = [], activeTag = nu
         </nav>` : '';
 
   const heroLabel    = activeTag ? 'Etiqueta del blog' : 'Nuestro blog';
-  const heroTitle    = activeTag ? activeTag.name : 'Blog';
+  const heroTitle    = activeTag ? activeTag.name : 'Lo que vamos aprendiendo';
   const heroSubtitle = activeTag
     ? `Artículos sobre <strong>${escapeHTML(activeTag.name)}</strong>${posts.length ? ` (${activeTag.count} ${activeTag.count === 1 ? 'artículo' : 'artículos'})` : ''}.`
     : 'Ideas, novedades y reflexiones sobre software, diseño web y digitalización.';
@@ -641,8 +633,7 @@ function renderBlogList(posts, pageNum, totalPages, tagList = [], activeTag = nu
     : 'Ideas y novedades sobre software, diseño web y digitalización desde Pindia Software en Santander. Tecnología, construcción y empresa.';
 
   const breadcrumbHTML = `
-    <nav class="post__breadcrumb" aria-label="Ruta de navegación">
-      <div class="container">
+    <nav class="in-migas" aria-label="Ruta de navegación">
         <ol>
           <li><a href="/">Inicio</a></li>
           <li aria-hidden="true">/</li>
@@ -652,7 +643,6 @@ function renderBlogList(posts, pageNum, totalPages, tagList = [], activeTag = nu
           <li><span aria-current="page">${escapeHTML(activeTag.name)}${isFirst ? '' : ` · página ${pageNum}`}</span></li>`
             : `<li><span aria-current="page">Blog${isFirst ? '' : ` · página ${pageNum}`}</span></li>`}
         </ol>
-      </div>
     </nav>`;
 
   return `<!DOCTYPE html>
@@ -669,7 +659,7 @@ ${commonHead({
   })}
 </head>
 
-<body>
+<body class="in">
 
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
 
@@ -677,37 +667,31 @@ ${commonHead({
 
   <main id="main">
 
-    <!-- BREADCRUMB -->${breadcrumbHTML}
-
     <!-- HERO -->
-    <section class="seccion-oscura" style="padding-block:var(--sp-12) var(--sp-6);background:var(--bg-main)" aria-labelledby="blog-hero-title">
-      <div class="container">
-        <div style="max-width:640px" data-reveal>
-          <span class="section__label">${escapeHTML(heroLabel)}</span>
-          <h1 id="blog-hero-title" class="section__headline" style="font-size:clamp(1.8rem,4vw,3rem)">${escapeHTML(heroTitle)}</h1>
-          <p class="section__sub">${heroSubtitle}</p>
+    <section class="ar-hero in-hero in-hero--blog in-hero--cartas" id="hero" data-nav="claro" aria-labelledby="blog-hero-title">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+        ${breadcrumbHTML}
+        <p class="ar-hero__kick">${escapeHTML(heroLabel)}</p>
+        <h1 id="blog-hero-title" class="ar-hero__title in-hero__title in-hero__title--linea">${escapeHTML(heroTitle)}</h1>
+        <p class="ar-hero__sub">${heroSubtitle}</p>
+        ${renderTagBar(tagList, activeTag)}
+        <!-- Los artículos son las cartas del hero; los tres primeros se ven al entrar -->
+        <div class="blog-grid in-baraja">
+          ${cards.replace(/loading="lazy"/g, (m, pos) => cards.slice(0, pos).split('loading="lazy"').length <= 3 ? 'loading="eager"' : m)}
         </div>
       </div>
     </section>
 
-    <!-- FILTRO POR TAGS -->${renderTagBar(tagList, activeTag)}
-
-    <!-- ARTÍCULOS -->
-    <section class="section" style="padding-top:var(--sp-8)" aria-label="Artículos del blog${activeTag ? ` etiquetados con ${activeTag.name}` : ''}${isFirst ? '' : `, página ${pageNum}`}">
+    <div class="section">
       <div class="container">
-
-        <div class="blog-grid" data-reveal-group>
-
-          ${cards}
-
-        </div>
 
         ${paginationHTML}
 
         ${postCTAHTML()}
 
       </div>
-    </section>
+    </div>
 
   </main>
 
@@ -715,7 +699,7 @@ ${commonHead({
 
   ${cookieBannerHTML()}
 
-  <script src="/js/main.min.js?${ASSET_VER}" defer></script>
+  ${indentPartial(expandIncludes(loadPartial('scripts-internas')), '  ')}
 
 </body>
 </html>`;

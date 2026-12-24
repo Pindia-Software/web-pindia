@@ -130,6 +130,11 @@
   /* El toggle es naranja; sobre la banda coral del hero no se ve. Mientras el
      toggle caiga sobre el slab (coral en escritorio, transparente en móvil), blanco. */
   function sobreBandaCoral() {
+    /* En las páginas interiores hay más fondos corales: paneles e intro */
+    const t = toggle.getBoundingClientRect();
+    const debajo = document.elementsFromPoint(t.left + t.width / 2, t.top + t.height / 2)
+      .find(e => !barra.contains(e) && !menu.contains(e) && !toggle.contains(e));
+    if (debajo && debajo.closest('.in-panel, .in-intro[data-nav="oscuro"]')) return true;
     const slab = document.querySelector('.ar-hero__slab');
     if (!slab || getComputedStyle(slab).backgroundColor === 'rgba(0, 0, 0, 0)') return false;
     const hero = slab.closest('.ar-hero') || slab.parentElement;
@@ -154,7 +159,7 @@
   /* Se mide con la sección siguiente: en móvil el hero es sticky y su
      offsetTop cambia al bajar. */
   const trasHero = heroHome && heroHome.nextElementSibling;
-  const umbral = () => trasHero
+  const umbral = () => trasHero && !heroHome.matches('.in-hero--cartas')
     ? Math.max(40, trasHero.offsetTop - window.innerHeight)
     : 40;
   const cristal = () => barra.classList.toggle('is-cristal', window.scrollY > umbral());
@@ -625,7 +630,7 @@ document.addEventListener('click', (e) => {
           form.innerHTML = `
             <div class="form-success" role="status">
               <div class="form-success__image">
-                <img src="/assets/img/form-success-robot.webp" alt="Robot de Pindia celebrando" width="280" height="280" loading="eager">
+                <img src="/assets/img/servicios/redis-3.webp" alt="" width="280" height="280" loading="eager">
               </div>
               <div class="form-success__content">
                 <h3>¡Mensaje recibido!</h3>

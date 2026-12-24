@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Planes de mantenimiento web desde 99 €/mes: actualizaciones, copias, monitorización y soporte real.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/og-home.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -74,7 +74,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -90,26 +90,29 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/servicios/" style="color:var(--text-3);text-decoration:none;">Servicios</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Mantenimiento web</li>
+    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/servicios/">Servicios</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Mantenimiento web</li>
           </ol>
         </nav>
-        <div data-reveal style="max-width:760px">
-          <span class="section__label">Mantenimiento web · Empresas</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
-            Mantenimiento web que <span class="text-accent">no te deja tirado</span>
+        <div>
+          <span class="ar-hero__kick">Mantenimiento web · Empresas</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--l">
+            Mantenimiento web
+            <!-- @include in-hero-ventana a="/assets/img/servicios/mant-1.webp" b="/assets/img/servicios/mant-2.webp" c="/assets/img/servicios/mant-3.webp" -->
+            que <span class="text-accent">no te deja tirado</span>
           </h1>
-          <p class="section__sub">
+          <p class="ar-hero__sub">
             Tu web es software, y como cualquier software se rompe si nadie la cuida. Nosotros la mantenemos actualizada, segura y rápida, con copias que se prueban de verdad y una persona a la que llamar cuando algo va mal. Somos una empresa de desarrollo, no un revendedor de hosting.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="/contacto/?asunto=mantenimiento" class="btn btn--primary btn--lg">Auditoría gratuita de tu web</a>
             <a href="#planes" class="btn btn--secondary btn--lg">Ver planes y precios</a>
           </div>
@@ -117,12 +120,14 @@
       </div>
     </section>
 
+    <!-- @include in-intro frase="Nosotros la cuidamos. Tú, a lo tuyo." a="/assets/img/servicios/mant-1.webp" b="/assets/img/servicios/mant-2.webp" c="/assets/img/servicios/mant-3.webp" d="/assets/img/servicios/software-2.webp" -->
+
     <!-- ── ¿QUÉ INCLUYE? ─────────────────────────────────────── -->
     <section class="section section--alt" aria-labelledby="incluye-title">
       <div class="container">
 
         <div data-reveal>
-          <span class="section__label">El servicio completo</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="incluye-title" class="section__headline">¿Qué incluye un buen mantenimiento web?</h2>
           <p class="section__sub">Cuatro cosas que no pueden faltar, más las mejoras del día a día. Si tu plan no toca ninguna, no es mantenimiento: es solo una factura.</p>
         </div>
@@ -229,17 +234,7 @@
           </div>
 
           <div data-reveal="right">
-            <div class="browser-frame">
-              <div class="browser-frame__bar" aria-hidden="true">
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__url"></div>
-              </div>
-              <div class="browser-frame__content">
-                <img src="/assets/img/mantenimiento-robot.webp" width="1254" height="1254" alt="Robot de Pindia dando mantenimiento a un servidor web" loading="lazy" decoding="async">
-              </div>
-            </div>
+            <img class="in-foto" src="/assets/img/servicios/mant-2.webp" width="1000" height="1241" alt="Una mano con guante sacando brillo a una esfera coral" loading="lazy" decoding="async">
           </div>
 
         </div>
@@ -250,7 +245,7 @@
     <section class="section section--alt testimonios" aria-labelledby="mw-resenas-title">
       <div class="container">
         <div class="text-center" data-reveal>
-          <span class="section__label">Reseñas en Google</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="mw-resenas-title" class="section__headline">5,0 de 5 en Google</h2>
           <!-- @include estrellas-google -->
           <p class="section__sub" style="max-width:600px;margin-inline:auto">Entre ellas, la de un cliente de mantenimiento web. Están publicadas en nuestra ficha de Google, así que puedes comprobarlas.</p>
@@ -276,7 +271,7 @@
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Planes y precios</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="planes-title" class="section__headline">Cuánto cuesta el mantenimiento web</h2>
           <p class="section__sub" style="margin-inline:auto">
             Precios claros y cerrados, sin sorpresas. No somos los más baratos: somos los que responden cuando algo se rompe. Elige tu plan y ajustamos los detalles a tu web.
@@ -345,7 +340,7 @@
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Nuestra diferencia</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="porq-title" class="section__headline">Por qué confiarnos tu web</h2>
           <p class="section__sub" style="margin-inline:auto">Mantenemos webs de pymes y empresas industriales en Cantabria, Asturias y País Vasco y tenemos producto propio en marcha.<br><strong>La misma gente que sostiene eso cuida tu web.</strong></p>
         </div>
@@ -384,7 +379,7 @@
     <section class="section" aria-labelledby="mw-blog-title">
       <div class="container container--sm">
         <div class="text-center" data-reveal>
-          <span class="section__label">Sigue aprendiendo</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="mw-blog-title" class="section__headline">Más sobre mantenimiento y rendimiento en el blog</h2>
         </div>
         <ul class="blog-links" data-reveal-group>
@@ -426,7 +421,7 @@
   ============================================================ -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

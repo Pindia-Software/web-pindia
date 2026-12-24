@@ -14,7 +14,7 @@
   <meta property="og:locale"      content="es_ES">
   <meta property="og:site_name"   content="Pindia Software">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <style>
     .legal-body {
@@ -133,7 +133,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -148,24 +148,24 @@
   ============================================================ -->
   <main id="main">
 
-    <!-- ── BREADCRUMB ──────────────────────────────────────────── -->
-    <nav aria-label="Ruta de navegación" style="padding-block:var(--sp-4);background:var(--bg-main)">
-      <div class="container">
-        <ol style="display:flex;flex-wrap:wrap;gap:var(--sp-2);list-style:none;padding:0;margin:0;font-size:var(--text-sm);color:var(--text-3)">
-          <li><a href="/" style="color:var(--text-3);text-decoration:none">Inicio</a></li>
-          <li style="padding-inline:var(--sp-1)" aria-hidden="true">/</li>
-          <li><span style="color:var(--text-1);font-weight:var(--w-med)" aria-current="page">Política de Privacidad</span></li>
-        </ol>
+    <header class="ar-hero in-hero in-hero--legal" id="hero" data-nav="oscuro">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación"><ol>
+          <li><a href="/">Inicio</a></li>
+          <li aria-hidden="true">/</li>
+          <li><span aria-current="page">Política de Privacidad</span></li>
+        </ol></nav>
+        <h1 id="privacidad-title" class="ar-hero__title in-hero__title">Política de Privacidad</h1>
+        <p class="ar-hero__sub">Última actualización: diciembre de 2026</p>
       </div>
-    </nav>
+    </header>
 
     <!-- ── CONTENIDO LEGAL ───────────────────────────────────── -->
     <section style="background:var(--bg-main)" aria-labelledby="privacidad-title">
       <div class="container">
         <div class="legal-body">
 
-          <h1 id="privacidad-title">Política de Privacidad</h1>
-          <p class="updated">Última actualización: diciembre de 2026</p>
 
           <!-- 1. Responsable del tratamiento -->
           <h2>1. Responsable del tratamiento</h2>
@@ -277,7 +277,7 @@
   <!-- Cookie Banner -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

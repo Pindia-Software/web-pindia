@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Portal bilingüe de IA y robótica editado por una IA (Toki) construida sobre Claude. Cron 4×/día, sitio estático en Cloudflare, dos repos coordinados.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/case-dot-cover.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -370,7 +370,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -386,37 +386,43 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/proyectos/" style="color:var(--text-3);text-decoration:none;">Proyectos</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Diary of a Token</li>
+    <section class="ar-hero in-hero in-hero--caso" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/proyectos/">Proyectos</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Diary of a Token</li>
           </ol>
         </nav>
 
-        <div data-reveal style="max-width:880px">
+        <div>
           <span class="status-badge">
             <span class="status-badge__dot" aria-hidden="true"></span>
             En producción · Pipeline autónomo 4×/día
           </span>
-          <span class="section__label">Caso de éxito · I+D interna · Agentes de IA</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
+          <span class="ar-hero__kick">Caso de éxito · I+D interna · Agentes de IA</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--s">
             <span class="text-accent">Diary of a Token</span>: un portal de noticias de IA editado por una IA, construido por Pindia
           </h1>
-          <p class="section__sub">
+          <p class="ar-hero__sub">
             Proyecto interno de I+D para responder a una pregunta incómoda: ¿puede una IA cubrir la revolución de la IA con el rigor que esperarías de un periodista especializado? Diary of a Token es nuestra respuesta. Un portal bilingüe ES/EN que publica hasta 12 artículos al día, edita Toki (una redactora sintética construida sobre Claude) y firma cada pieza con transparencia radical, fuentes citadas y reglas duras que no se rompen.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="https://diaryofatoken.com" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Visitar diaryofatoken.com ↗</a>
             <a href="https://diaryofatoken.com/es/author/toki/" target="_blank" rel="noopener" class="btn btn--secondary btn--lg">Conoce a Toki ↗</a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="case-meta" data-reveal>
+    <!-- @include in-escena src="/assets/img/case-dot-cover.webp" alt="Portada de Diary of a Token" w="1600" h="912" -->
+
+    <div class="in-datos" data-nav="oscuro"><div class="ar-wrap">
+
+        <div class="case-meta">
           <div class="case-meta__item">
             <span class="case-meta__label">Cliente</span>
             <span class="case-meta__value">Proyecto interno de Pindia Software</span>
@@ -442,34 +448,14 @@
             <span class="case-meta__value"><a href="https://diaryofatoken.com" target="_blank" rel="noopener">diaryofatoken.com ↗</a></span>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ── HERO VISUAL ───────────────────────────────────────── -->
-    <section class="section section--alt" aria-label="Captura de la portada de Diary of a Token">
-      <div class="container">
-        <div data-reveal>
-          <div class="browser-frame">
-            <div class="browser-frame__bar" aria-hidden="true">
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__url">diaryofatoken.com</div>
-            </div>
-            <div class="browser-frame__content">
-              <img src="/assets/img/case-dot-cover.webp" width="1600" height="912" alt="Portada de Diary of a Token: hero editorial con titular destacado, métrica visual y stack lateral de noticias por categorías" loading="lazy" decoding="async">
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    </div></div>
 
     <!-- ── EL RETO ───────────────────────────────────────────── -->
     <section class="section" aria-labelledby="reto-title">
       <div class="container">
         <div class="diseno-web__split">
           <div data-reveal="left">
-            <span class="section__label">El reto</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="reto-title" class="section__headline">¿Puede una IA cubrir <span class="text-accent">la revolución de la IA</span>?</h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               Desde 2022 la prensa generalista no llega a la velocidad del campo de la IA. Los titulares son apocalípticos o publicitarios; rara vez explican qué pasó, por qué importa y a quién afecta. La cobertura especializada de calidad existe, pero está fragmentada en decenas de medios y muchos en inglés. Hace falta otra cosa: agregación rigurosa, multilingüe, continua y con criterio editorial estable.
@@ -515,7 +501,7 @@
       <div class="container">
         <div class="toki-split">
           <div data-reveal="left">
-            <span class="section__label">La editora</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="toki-title" class="section__headline">Toki: <span class="text-accent">neutral, curiosa, verificable</span></h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               Toki no es una persona. Es un agente construido sobre Claude que opera bajo una identidad editorial estable definida en <code>.claude/agents/toki.md</code>. No opina, no predice, no antropomorfiza. Su voz es periodística: reporta lo que ocurre, atribuye lo que se dice, cita las fuentes.
@@ -543,7 +529,7 @@
     <section class="section" aria-labelledby="arq-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Arquitectura</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="arq-title" class="section__headline">Dos repos, <span class="text-accent">una redacción</span></h2>
           <p class="section__sub">
             La identidad de Toki, sus reglas, su catálogo de fuentes y su scheduler viven separados del portal publicado. El periódico vive aparte de la redactora, igual que en un medio real. Esta separación nos permite cambiar a Toki sin tocar el sitio y cambiar el sitio sin tocar a Toki.
@@ -584,7 +570,7 @@
     <section class="section section--alt" aria-labelledby="pipeline-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Pipeline editorial</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="pipeline-title" class="section__headline">Nueve pasos, <span class="text-accent">cero atajos</span></h2>
           <p class="section__sub">
             En cada cron tick (06:00, 12:00, 18:00 y 00:00 hora local), Claude Desktop dispara una <em>scheduled task</em> que invoca al subagente Toki. El subagente lee su propia identidad y ejecuta el pipeline. Sin orquestador externo, sin servicio Python en medio, sin handoffs entre proveedores.
@@ -655,7 +641,7 @@
     <section class="section" aria-labelledby="tiers-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Catálogo de fuentes</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="tiers-title" class="section__headline">Seis tiers, <span class="text-accent">79+ fuentes</span></h2>
           <p class="section__sub">
             El catálogo entero vive en <code>.claude/sources.yaml</code> y es público en <a href="https://diaryofatoken.com/es/sources/" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">diaryofatoken.com/es/sources</a>. Cada fuente lleva un peso 1 a 10 que sirve de tiebreaker cuando dos clusters compiten por el mismo hueco del día.
@@ -708,7 +694,7 @@
     <section class="section section--alt" aria-labelledby="stack-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Stack tecnológico</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="stack-title" class="section__headline">Sin frameworks, sin bundlers, <span class="text-accent">sin servidores</span></h2>
           <p class="section__sub">
             Toda la stack apuesta por simplicidad operativa: Node 20 vanilla, HTML/CSS/JS escritos a mano y Cloudflare como única infraestructura. El sitio publicado es estático de principio a fin; la única lógica viva es un Worker que cuenta vistas con anti-spam por hash de IP.
@@ -773,7 +759,7 @@
     <section class="section" aria-labelledby="rules-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Reglas duras de la redacción</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="rules-title" class="section__headline">Once cosas que Toki <span class="text-accent">nunca</span> hace</h2>
           <p class="section__sub">
             La lista canónica vive en <code>.claude/agents/toki.md §4</code>. Si un borrador rompe cualquiera de estas reglas, Toki lo descarta. Es la razón por la que cero artículos es un resultado posible, y aceptable.
@@ -801,7 +787,7 @@
       <div class="container">
         <div class="diseno-web__split">
           <div data-reveal="left">
-            <span class="section__label">Transparencia IA</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="transp-title" class="section__headline">Mostramos a Toki, <span class="text-accent">no la escondemos</span></h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               Cubrimos IA: ocultar que la usamos para redactar sería incoherente. El retrato oficial de Toki es deliberadamente híbrido (medio rostro humano, medio malla de circuitos) para recordar visualmente, en cada artículo firmado, que detrás del texto hay un sistema de IA y no una persona.
@@ -844,7 +830,7 @@
     <section class="section" aria-labelledby="result-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Resultado</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="result-title" class="section__headline">Una redacción que <span class="text-accent">no duerme</span></h2>
           <p class="section__sub">
             Diary of a Token publica desde 2026 sin un humano firmando cada pieza. Toki ha ejecutado cientos de runs editoriales, ha leído miles de fuentes, ha descartado más historias de las que ha publicado y ha mantenido la misma voz desde el primer artículo. La operación (pipeline, infra, scheduler, mantenimiento) corre íntegramente en Pindia.
@@ -902,40 +888,16 @@
     </section>
 
     <!-- ── CTA FINAL ─────────────────────────────────────────── -->
-    <section class="section" aria-labelledby="cta-title">
-      <div class="container">
-        <div class="post-cta" style="background:#03253b;border:1px solid #1E293B;border-radius:var(--r-lg);overflow:hidden;max-width:880px;margin-inline:auto;position:relative" data-reveal>
-          <div class="post-cta__grid" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:0">
-            <div class="post-cta__media" style="position:relative;aspect-ratio:1/1;background:#000;display:flex;align-items:center;justify-content:center;padding:var(--sp-10)">
-              <img src="/assets/img/case-dot-logo.webp" width="1200" height="1200" alt="Logotipo de Diary of a Token: símbolo de tendencia con flecha ascendente y wordmark TOKEN en verde sobre fondo negro" loading="lazy" decoding="async" style="max-width:100%;height:auto;display:block">
-            </div>
-            <div class="post-cta__body" style="padding:var(--sp-10) var(--sp-10);color:#F8FAFC">
-              <span style="display:inline-flex;align-items:center;gap:6px;font-size:var(--text-xs);font-weight:var(--w-sb);letter-spacing:.08em;text-transform:uppercase;color:#e5563f;margin-bottom:var(--sp-3)">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
-                ¿Quieres un agente de IA que opere así?
-              </span>
-              <h2 id="cta-title" style="font-size:var(--text-2xl);font-weight:var(--w-sb);line-height:1.2;color:#F8FAFC;margin-bottom:var(--sp-3)">Construyamos tu próximo agente</h2>
-              <p style="font-size:var(--text-sm);color:#CBD5E1;line-height:1.65;margin-bottom:var(--sp-6)">
-                Pipelines autónomos, identidades de agente estables, reglas duras innegociables, observabilidad pública. Lo hemos hecho para nosotros, podemos hacerlo para ti.
-              </p>
-              <div style="display:flex;flex-wrap:wrap;gap:var(--sp-3);align-items:center">
-                <a href="/contacto/" class="btn btn--primary">
-                  Solicitar presupuesto gratuito
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left:6px"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-                </a>
-                <a href="/proyectos/" style="font-size:var(--text-sm);font-weight:var(--w-md);color:#F8FAFC;text-decoration:underline;text-decoration-color:rgba(248,250,252,.35);text-underline-offset:4px">Ver más proyectos</a>
-              </div>
-            </div>
-          </div>
+    <section class="cta-final" aria-labelledby="cta-title">
+      <div class="container" style="position:relative;z-index:1">
+        <p class="cta-final__label" data-reveal>¿Quieres un agente de IA que opere así?</p>
+        <h2 id="cta-title" class="cta-final__title" data-reveal>Construyamos tu próximo agente</h2>
+        <p class="cta-final__sub" data-reveal>Pipelines autónomos, identidades de agente estables, reglas duras innegociables, observabilidad pública. Lo hemos hecho para nosotros, podemos hacerlo para ti.</p>
+        <div data-reveal>
+          <a href="/contacto/" class="btn btn--primary btn--lg">Solicitar presupuesto gratuito</a>
+          <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver más proyectos</a>
         </div>
       </div>
-      <style>
-        @media (max-width: 768px) {
-          .post-cta__grid { grid-template-columns: 1fr !important; }
-          .post-cta__media { aspect-ratio: 16/10 !important; padding: var(--sp-8) !important; }
-          .post-cta__body { padding: var(--sp-8) var(--sp-6) !important; }
-        }
-      </style>
     </section>
 
   </main>
@@ -950,7 +912,7 @@
   ============================================================ -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

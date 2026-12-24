@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Web multiidioma para un profesor de esquí entre dos hemisferios: selector de nivel que abre WhatsApp, escena WebGL con el sol real e Instagram en vivo.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/case-romeroski/og.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -163,7 +163,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -179,33 +179,39 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/proyectos/" style="color:var(--text-3);text-decoration:none;">Proyectos</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Lautaro Romero</li>
+    <section class="ar-hero in-hero in-hero--caso" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/proyectos/">Proyectos</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Lautaro Romero</li>
           </ol>
         </nav>
 
-        <div data-reveal style="max-width:820px">
-          <span class="section__label">Caso de éxito · Deporte</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
+        <div>
+          <span class="ar-hero__kick">Caso de éxito · Deporte</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--m">
             <span class="text-accent">Lautaro Romero</span>: dos montañas, un invierno sin fin
           </h1>
-          <p class="section__sub">
-            Lautaro Romero es profesor de esquí en Baqueira Beret y en Cerro Catedral, para todas las edades y todos los niveles. Le hicimos el <a href="/servicios/diseno-web" style="color:var(--orange-h);text-decoration:underline;text-underline-offset:3px;">diseño y desarrollo web a medida</a>: una landing personal y multiidioma que vive al ritmo de la montaña. Su lema lo resume: «Vivo de invierno en invierno».
+          <p class="ar-hero__sub">
+            Lautaro Romero es profesor de esquí en Baqueira Beret y en Cerro Catedral, para todas las edades y todos los niveles. Le hicimos el <a href="/servicios/diseno-web">diseño y desarrollo web a medida</a>: una landing personal y multiidioma que vive al ritmo de la montaña. Su lema lo resume: «Vivo de invierno en invierno».
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="/contacto/" class="btn btn--primary btn--lg">Quiero algo así</a>
             <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver más proyectos</a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="case-meta" data-reveal>
+    <!-- @include in-escena src="/assets/img/case-romeroski/web-hero.webp" alt="Home de la web de Lautaro Romero, con su nombre a toda pantalla sobre la montaña" w="1800" h="1125" -->
+
+    <div class="in-datos" data-nav="oscuro"><div class="ar-wrap">
+
+        <div class="case-meta">
           <div class="case-meta__item">
             <span class="case-meta__label">Cliente</span>
             <span class="case-meta__value">Lautaro Romero</span>
@@ -231,26 +237,13 @@
             <span class="case-meta__value">En desarrollo</span>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ── HERO VISUAL ───────────────────────────────────────── -->
-    <section class="section section--alt" aria-label="La montaña">
-      <div class="container">
-        <div data-reveal>
-          <figure class="shot">
-            <img src="/assets/img/case-romeroski/baqueira.webp" width="2800" height="1389" alt="Amanecer sobre las pistas de Baqueira Beret" loading="lazy" decoding="async">
-            <figcaption>Baqueira Beret, de diciembre a abril</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
+    </div></div>
 
     <!-- ── EL RETO ───────────────────────────────────────────── -->
     <section class="section" aria-labelledby="reto-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">El reto</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="reto-title" class="section__headline">Vender clases privadas <span class="text-accent">sin temporada baja</span></h2>
           <p class="section__sub">
             Lautaro da clases privadas siguiendo el invierno entre dos hemisferios: de diciembre a abril en Baqueira Beret y de junio a octubre en Cerro Catedral, en Bariloche. Su público es internacional y su calendario no para nunca. La web tenía que sostener las dos estaciones y los cuatro idiomas sin convertirse en dos sitios pegados.
@@ -272,7 +265,7 @@
     <section class="section section--alt" aria-labelledby="diseno-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">El diseño</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="diseno-title" class="section__headline">Una landing personal y <span class="text-accent">sin miedo</span></h2>
           <p class="section__sub">
             Nada de catálogo de escuela. La página es de Lautaro: tipografía display pesada (Anybody) junto a una Instrument Sans de lectura, la montaña a sangre y una paleta de nieve y tinta con un acento frambuesa. El tono lo pone su segundo lema: «El esquí es para ti. También si te da miedo».
@@ -291,7 +284,7 @@
       <div class="container">
 
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Lo que construimos</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="construimos-title" class="section__headline">Más una <span class="text-accent">pequeña app</span> que una página</h2>
           <p class="section__sub">
             Es el proyecto más ambicioso del portfolio. Por fuera parece una landing; por dentro trabaja con datos en vivo (el tiempo, la luz del día, las redes) y reacciona a cada visitante. Estas son las piezas que la hacen especial.
@@ -357,25 +350,25 @@
       <div class="container">
 
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Dos montañas</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="montanas-title" class="section__headline">Un invierno <span class="text-accent">sin fin</span></h2>
           <p class="section__sub">
             Cuando en el Pirineo se funde la nieve, en los Andes empieza a caer. La web acompaña a Lautaro de una estación a la otra sin cambiar de piel: la misma marca, los mismos idiomas, otro hemisferio.
           </p>
         </div>
 
-        <div class="mock-grid" data-reveal-group>
+        <div class="in-capturas" data-reveal-group>
           <figure class="shot">
-            <img src="/assets/img/case-romeroski/lautaro.webp" width="1440" height="1600" alt="Lautaro Romero, profesor de esquí" loading="lazy" decoding="async">
-            <figcaption>Clases privadas, todas las edades y todos los niveles</figcaption>
+            <img src="/assets/img/case-romeroski/web-invierno.webp" width="1800" height="1125" alt="Sección «Vivo de invierno en invierno» de la web" loading="lazy" decoding="async">
+            <figcaption>«Vivo de invierno en invierno»: las dos montañas</figcaption>
           </figure>
           <figure class="shot">
-            <img src="/assets/img/case-romeroski/catedral.webp" width="2000" height="1500" alt="Cerro Catedral, en Bariloche" loading="lazy" decoding="async">
-            <figcaption>Cerro Catedral (Bariloche), de junio a octubre</figcaption>
+            <img src="/assets/img/case-romeroski/web-horas.webp" width="1800" height="1125" alt="Sección de la web con las clases privadas de dos, tres y seis horas" loading="lazy" decoding="async">
+            <figcaption>Clases privadas: dos, tres o seis horas</figcaption>
           </figure>
-          <figure class="shot">
-            <img src="/assets/img/case-romeroski/lautaro-perfil.webp" width="1440" height="1800" alt="Lautaro Romero esquiando" loading="lazy" decoding="async">
-            <figcaption>«Vivo de invierno en invierno»</figcaption>
+          <figure class="shot shot--movil">
+            <img src="/assets/img/case-romeroski/web-movil-invierno.webp" width="780" height="1688" alt="La sección de las dos montañas en el móvil" loading="lazy" decoding="async">
+            <figcaption>El mismo invierno, en el móvil</figcaption>
           </figure>
         </div>
       </div>
@@ -385,7 +378,7 @@
     <section class="section" aria-labelledby="stack-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Stack tecnológico</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="stack-title" class="section__headline">Vanilla por fuera, un Worker por dentro</h2>
           <p class="section__sub">
             HTML, CSS y JavaScript escritos a mano, sin framework ni gestor de contenidos, con un build propio y sin dependencias que compila las fuentes a la carpeta de publicación. Un Worker de Cloudflare se encarga de lo que necesita servidor: los idiomas, el tiempo y el puente con Instagram. Todo desplegado en Cloudflare Workers.
@@ -453,7 +446,7 @@
   ============================================================ -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

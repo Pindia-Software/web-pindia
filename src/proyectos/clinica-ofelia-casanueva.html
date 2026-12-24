@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Web propia para clínica de medicina estética en Santander. WordPress + Elementor, hero en vídeo y SEO local.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/case-ofelia-cover.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -177,7 +177,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -193,33 +193,39 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/proyectos/" style="color:var(--text-3);text-decoration:none;">Proyectos</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Clínica Ofelia Casanueva</li>
+    <section class="ar-hero in-hero in-hero--caso" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/proyectos/">Proyectos</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Clínica Ofelia Casanueva</li>
           </ol>
         </nav>
 
-        <div data-reveal style="max-width:820px">
-          <span class="section__label">Caso de éxito · Web corporativa</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
+        <div>
+          <span class="ar-hero__kick">Caso de éxito · Web corporativa</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--m">
             <span class="text-accent">Clínica Ofelia Casanueva</span>: una web a la altura de la clínica
           </h1>
-          <p class="section__sub">
-            Una clínica de medicina estética con un Instagram impecable y un canal de WhatsApp ya consolidado pidió dar el salto a presencia web propia. Un proyecto de <a href="/servicios/diseno-web" style="color:var(--orange-h);text-decoration:underline;text-underline-offset:3px;">diseño web a medida en Santander</a>: diseño, desarrollo y mantenimiento integral, con foco en posicionamiento local, respeto absoluto al canal de captación que ya funcionaba y un nivel de detalle visual coherente con la marca.
+          <p class="ar-hero__sub">
+            Una clínica de medicina estética con un Instagram impecable y un canal de WhatsApp ya consolidado pidió dar el salto a presencia web propia. Un proyecto de <a href="/servicios/diseno-web">diseño web a medida en Santander</a>: diseño, desarrollo y mantenimiento integral, con foco en posicionamiento local, respeto absoluto al canal de captación que ya funcionaba y un nivel de detalle visual coherente con la marca.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="https://clinicaofeliacasanueva.com" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Visitar web ↗</a>
             <a href="/contacto/" class="btn btn--secondary btn--lg">Quiero algo así</a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="case-meta" data-reveal>
+    <!-- @include in-escena src="/assets/img/case-ofelia-cover.webp" alt="Home de la web de Clínica Ofelia Casanueva" w="1920" h="1283" -->
+
+    <div class="in-datos" data-nav="oscuro"><div class="ar-wrap">
+
+        <div class="case-meta">
           <div class="case-meta__item">
             <span class="case-meta__label">Cliente</span>
             <span class="case-meta__value">Clínica Ofelia Casanueva</span>
@@ -249,14 +255,13 @@
             <span class="case-meta__value"><a href="https://clinicaofeliacasanueva.com" target="_blank" rel="noopener">clinicaofeliacasanueva.com ↗</a></span>
           </div>
         </div>
-      </div>
-    </section>
+    </div></div>
 
     <!-- ── EL RETO ───────────────────────────────────────────── -->
     <section class="section" aria-labelledby="reto-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">El reto</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="reto-title" class="section__headline">De Instagram-only a <span class="text-accent">presencia web propia</span></h2>
           <p class="section__sub">
             La clínica partía de una situación poco frecuente: un perfil de Instagram (<a href="https://www.instagram.com/clinicaofeliacasanueva/" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">@clinicaofeliacasanueva</a>) muy cuidado y elaborado y un canal de WhatsApp que ya funcionaba como vía principal de captación y de gestión de citas. No había web. La pregunta no era <em>cómo construir una</em>, sino <em>cómo construir una sin romper lo que ya iba bien</em>.
@@ -273,31 +278,12 @@
       </div>
     </section>
 
-    <!-- ── HERO VISUAL ───────────────────────────────────────── -->
-    <section class="section section--alt" aria-label="Captura de la web">
-      <div class="container">
-        <div data-reveal>
-          <div class="browser-frame">
-            <div class="browser-frame__bar" aria-hidden="true">
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__url">clinicaofeliacasanueva.com</div>
-            </div>
-            <div class="browser-frame__content">
-              <img src="/assets/img/case-ofelia-cover.webp" width="1920" height="1283" alt="Captura de la home de Clínica Ofelia Casanueva: hero con vídeo y navegación principal" loading="lazy" decoding="async">
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ── DECISIONES DE DISEÑO Y UX ─────────────────────────── -->
     <section class="section" aria-labelledby="decisiones-title">
       <div class="container">
 
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Solución · Decisiones de diseño y UX</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="decisiones-title" class="section__headline">Cinco decisiones que definen la web</h2>
           <p class="section__sub">
             La web no es una plantilla rellena con texto. Cada decisión responde a una realidad concreta de la clínica: cómo trabaja, cómo atiende, cómo la encuentran sus pacientes y qué tono debe transmitir desde el primer scroll.
@@ -363,7 +349,7 @@
       <div class="container">
         <div class="diseno-web__split">
           <div data-reveal="left">
-            <span class="section__label">Decisión consciente</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="sinblog-title" class="section__headline">Sin blog, <span class="text-accent">por decisión expresa de la clienta</span></h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               No todos los proyectos necesitan blog. La clínica ya transmite contenido de manera continua a través de Instagram, donde el formato visual y la relación con la audiencia funcionan mejor que un feed RSS. Recomendamos no introducir un canal de contenido que iba a quedar abandonado o competir con el que ya rendía.
@@ -386,11 +372,11 @@
     </section>
 
     <!-- ── RECORRIDO DEL SITIO ───────────────────────────────── -->
-    <section class="section" aria-labelledby="recorrido-title">
+    <section class="proceso section" aria-labelledby="recorrido-title">
       <div class="container">
 
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Recorrido del sitio</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="recorrido-title" class="section__headline">Arquitectura de información</h2>
           <p class="section__sub">
             Nueve entradas principales de menú diseñadas para que cualquier paciente (ya sea por procedimiento, por especialidad o por interés en el equipo) encuentre la página correcta sin más de dos clics.
@@ -448,7 +434,7 @@
     <section class="section section--alt" aria-labelledby="stack-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Stack tecnológico</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="stack-title" class="section__headline">WordPress, controlado y mantenible</h2>
           <p class="section__sub">
             WordPress con tema hijo propio sobre Hello Elementor y Elementor Pro como editor visual. La clienta puede mantener cambios menores de copy y galería sin intervención de Pindia, y el resto se gestiona desde el contrato de mantenimiento.
@@ -471,7 +457,7 @@
     <section class="section section--alt" aria-labelledby="testimonio-title">
       <div class="container">
         <div data-reveal style="max-width:820px;margin-inline:auto">
-          <span class="section__label">Testimonio</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="testimonio-title" class="section__headline">La voz de la clienta</h2>
 
           <div class="testimonial-card" style="margin-top:var(--sp-8)">
@@ -538,7 +524,7 @@
   ============================================================ -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

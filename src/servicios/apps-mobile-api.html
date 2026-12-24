@@ -13,7 +13,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Apps Móviles y APIs | Pindia Software Santander">
   <meta name="twitter:description" content="Desarrollo de apps móviles iOS, Android y Windows, y APIs REST en Santander.">
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
     {"@type":"ListItem","position":1,"name":"Inicio","item":"https://pindia.es/"},
@@ -22,7 +22,7 @@
   ]}
   </script>
 </head>
-<body>
+<body class="in">
 
 <a href="#main" class="skip-link">Saltar al contenido principal</a>
 
@@ -30,29 +30,34 @@
 
 <main id="main">
 
-  <section style="padding-top:calc(var(--nav-h) + var(--sp-20));padding-bottom:var(--sp-20);background:var(--navy-900)" aria-labelledby="hero-title">
-    <div class="container">
-      <nav aria-label="Breadcrumb" style="margin-bottom:var(--sp-6)">
-        <ol style="display:flex;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3);list-style:none">
-          <li><a href="/" style="color:var(--text-3);transition:color var(--dur-fast)" onmouseover="this.style.color='var(--text-1)'" onmouseout="this.style.color='var(--text-3)'">Inicio</a></li>
-          <li aria-hidden="true" style="color:var(--text-3)">/</li>
-          <li><a href="/servicios/" style="color:var(--text-3);transition:color var(--dur-fast)" onmouseover="this.style.color='var(--text-1)'" onmouseout="this.style.color='var(--text-3)'">Servicios</a></li>
-          <li aria-hidden="true" style="color:var(--text-3)">/</li>
-          <li style="color:var(--text-2)" aria-current="page">Apps móviles y APIs</li>
+  <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="hero-title">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+      <nav class="in-migas" aria-label="Ruta de navegación">
+        <ol>
+          <li><a href="/">Inicio</a></li>
+          <li aria-hidden="true">/</li>
+          <li><a href="/servicios/">Servicios</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Apps móviles y APIs</li>
         </ol>
       </nav>
-      <div data-reveal style="max-width:680px">
-        <span class="section__label">Apps y APIs</span>
-        <h1 class="section__headline">Apps móviles y APIs para empresas</h1>
-        <p class="section__sub">iOS, Android y Windows. APIs REST robustas. Conectamos tus sistemas y llevamos tu negocio al bolsillo de tus clientes y empleados.</p>
-        <div style="margin-top:var(--sp-8);display:flex;flex-wrap:wrap;gap:var(--sp-4)">
+      <div>
+        <span class="ar-hero__kick">Apps y APIs</span>
+        <h1 id="hero-title" class="ar-hero__title in-hero__title in-hero__title--l">Apps móviles
+            <!-- @include in-hero-ventana a="/assets/img/servicios/apps-1.webp" b="/assets/img/servicios/apps-2.webp" c="/assets/img/servicios/apps-3.webp" -->
+            y APIs para empresas</h1>
+        <p class="ar-hero__sub">iOS, Android y Windows. APIs REST robustas. Conectamos tus sistemas y llevamos tu negocio al bolsillo de tus clientes y empleados.</p>
+        <div class="ar-hero__acts">
           <a href="/contacto/" class="btn btn--primary btn--lg">Solicitar presupuesto</a>
           <a href="/servicios/" class="btn btn--secondary btn--lg">Ver todos los servicios</a>
         </div>
-        <p class="cta-note">Presupuesto gratuito en 48 horas, sin compromiso.</p>
+        <p class="in-nota">Presupuesto gratuito en 48 horas, sin compromiso.</p>
       </div>
     </div>
   </section>
+
+    <!-- @include in-intro frase="Tu negocio, en el bolsillo." a="/assets/img/servicios/apps-1.webp" b="/assets/img/servicios/apps-2.webp" c="/assets/img/servicios/apps-3.webp" d="/assets/img/capturas/planfutbol-movil.webp" -->
 
   <section class="section diseno-web" aria-labelledby="enfoque-apps-title">
     <div class="container">
@@ -101,17 +106,7 @@
         </div>
 
         <div data-reveal="right">
-          <div class="browser-frame">
-            <div class="browser-frame__bar" aria-hidden="true">
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__dot"></div>
-              <div class="browser-frame__url"></div>
-            </div>
-            <div class="browser-frame__content">
-              <img src="/assets/img/apps-robot.webp" width="1254" height="1254" alt="Robot de Pindia presentando una app móvil multiplataforma" loading="lazy" decoding="async">
-            </div>
-          </div>
+          <img class="in-foto" src="/assets/img/servicios/apps-3.webp" width="1000" height="1241" alt="Un portátil, una tableta y un móvil en equilibrio" loading="lazy" decoding="async">
         </div>
 
       </div>
@@ -121,7 +116,7 @@
   <section class="section" aria-labelledby="apps-title">
     <div class="container">
       <div data-reveal>
-        <span class="section__label">Apps móviles</span>
+        <span class="in-linea" aria-hidden="true"></span>
         <h2 id="apps-title" class="section__headline">Tu negocio en cualquier dispositivo</h2>
         <p class="section__sub">Desarrollamos aplicaciones nativas y multiplataforma para iOS, Android y Windows. Diseño intuitivo, sincronización en la nube y rendimiento en campo.</p>
       </div>
@@ -154,7 +149,7 @@
   <section class="section section--alt" aria-labelledby="api-title">
     <div class="container">
       <div data-reveal>
-        <span class="section__label">APIs e integraciones</span>
+        <span class="in-linea" aria-hidden="true"></span>
         <h2 id="api-title" class="section__headline">Conectamos todos tus sistemas</h2>
         <p class="section__sub">REST APIs, webhooks e integraciones con ERP, CRM, pasarelas de pago y servicios de terceros. Todos tus sistemas trabajando juntos.</p>
       </div>
@@ -188,7 +183,7 @@
   <section class="section" aria-labelledby="am-blog-title">
     <div class="container container--sm">
       <div class="text-center" data-reveal>
-        <span class="section__label">Sigue aprendiendo</span>
+        <span class="in-linea" aria-hidden="true"></span>
         <h2 id="am-blog-title" class="section__headline">Más sobre apps y APIs en el blog</h2>
       </div>
       <ul class="blog-links" data-reveal-group>
@@ -218,6 +213,6 @@
 
 <!-- @include cookie-banner -->
 
-<!-- @include scripts -->
+<!-- @include scripts-internas -->
 </body>
 </html>

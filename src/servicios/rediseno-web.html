@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Rehacemos la web de tu empresa a medida sin perder el posicionamiento que ya tienes en Google.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/og-home.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Schema: Service + FAQPage + BreadcrumbList -->
   <script type="application/ld+json">
@@ -105,7 +105,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -121,41 +121,46 @@
   <main id="main">
 
     <!-- ── HERO ──────────────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/servicios/" style="color:var(--text-3);text-decoration:none;">Servicios</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/servicios/diseno-web" style="color:var(--text-3);text-decoration:none;">Diseño web</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Rediseño web</li>
+    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/servicios/">Servicios</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/servicios/diseno-web">Diseño web</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Rediseño web</li>
           </ol>
         </nav>
-        <div data-reveal style="max-width:760px">
-          <span class="section__label">Rediseño web · Santander y Cantabria</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
-            Rediseño web sin perder <span class="text-accent">lo que ya funciona</span>
+        <div>
+          <span class="ar-hero__kick">Rediseño web · Santander y Cantabria</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--l">
+            Rediseño web
+            <!-- @include in-hero-ventana a="/assets/img/servicios/redis-1.webp" b="/assets/img/servicios/redis-2.webp" c="/assets/img/servicios/redis-3.webp" -->
+            sin perder <span class="text-accent">lo que ya funciona</span>
           </h1>
-          <p class="section__sub">
+          <p class="ar-hero__sub">
             Rehacemos la web de tu empresa para que cargue rápido en el móvil, explique a la primera lo que hacéis y te traiga contactos. Y lo hacemos conservando el posicionamiento que ya tienes en Google, que es lo primero que se pierde en un rediseño mal planteado.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="/contacto/?asunto=rediseno" class="btn btn--primary btn--lg">Solicitar presupuesto</a>
             <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver proyectos</a>
           </div>
-          <p class="cta-note">Presupuesto cerrado en 48 horas, sin compromiso.</p>
+          <p class="in-nota">Presupuesto cerrado en 48 horas, sin compromiso.</p>
         </div>
       </div>
     </section>
+
+    <!-- @include in-intro frase="Tu web merece otra vida." a="/assets/img/servicios/redis-1.webp" b="/assets/img/servicios/redis-2.webp" c="/assets/img/servicios/redis-3.webp" d="/assets/img/case-giraldo/web-movil-hero.webp" -->
 
     <!-- ── SEÑALES ───────────────────────────────────────────── -->
     <section class="section" aria-labelledby="senales-title">
       <div class="container">
         <div data-reveal>
-          <span class="section__label">Cuándo toca</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="senales-title" class="section__headline">Señales de que tu web pide un rediseño</h2>
           <p class="section__sub">Si te reconoces en dos o tres, merece la pena hablarlo.</p>
         </div>
@@ -200,7 +205,7 @@
     <section class="section section--alt" aria-labelledby="perder-title">
       <div class="container container--sm">
         <div data-reveal>
-          <span class="section__label">El riesgo de rediseñar</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="perder-title" class="section__headline">Lo que una web nueva no puede perder</h2>
           <p style="font-size:var(--text-lg);color:var(--text-2);line-height:var(--lh-base);max-width:720px;margin-top:var(--sp-5)">
             Tu web actual, aunque no te guste, tiene cosas que valen dinero: páginas que Google lleva años enseñando, enlaces de otras webs que apuntan a ellas, formularios conectados a vuestro correo y datos de visitas acumulados. Un rediseño que no las tiene en cuenta las tira a la basura sin que nadie se dé cuenta hasta que dejan de llegar consultas.
@@ -219,7 +224,7 @@
     <section class="section" aria-labelledby="como-title">
       <div class="container">
         <div data-reveal>
-          <span class="section__label">Cómo trabajamos</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="como-title" class="section__headline">Un rediseño en cuatro fases</h2>
         </div>
 
@@ -253,7 +258,7 @@
     <section class="section section--alt testimonios" aria-labelledby="rd-resenas-title">
       <div class="container">
         <div class="text-center" data-reveal>
-          <span class="section__label">Reseñas en Google</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="rd-resenas-title" class="section__headline">5,0 de 5 en Google</h2>
           <!-- @include estrellas-google -->
           <p class="section__sub" style="max-width:600px;margin-inline:auto">Lo que cuentan las empresas que ya han hecho su web con nosotros. Están publicadas en nuestra ficha de Google, así que puedes comprobarlas.</p>
@@ -271,7 +276,7 @@
     <section class="section" aria-labelledby="precio-title">
       <div class="container container--sm">
         <div data-reveal>
-          <span class="section__label">Precio</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="precio-title" class="section__headline">Cuánto cuesta un rediseño</h2>
           <p style="font-size:var(--text-lg);color:var(--text-2);line-height:var(--lh-base);max-width:720px;margin-top:var(--sp-5)">
             Un rediseño a medida cuesta lo mismo que una web corporativa nueva, que parte de <strong>unos 3.000 €</strong>. Lo que lo sube o lo baja es cuántas páginas hay que rehacer, cuánto contenido se conserva y si la web está conectada con otros sistemas, como un ERP o un programa de reservas.
@@ -288,7 +293,7 @@
       <div class="container container--sm">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Preguntas frecuentes</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="faq-title" class="section__headline">Rediseño web: dudas habituales</h2>
         </div>
 
@@ -328,7 +333,7 @@
     <section class="section" aria-labelledby="rd-blog-title">
       <div class="container container--sm">
         <div class="text-center" data-reveal>
-          <span class="section__label">Sigue aprendiendo</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="rd-blog-title" class="section__headline">Más sobre rediseño en el blog</h2>
         </div>
         <ul class="blog-links" data-reveal-group>
@@ -366,7 +371,7 @@
   <!-- @include footer -->
 
   <!-- @include cookie-banner -->
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

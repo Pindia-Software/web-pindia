@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Agencia de diseño web en Santander y Cantabria. Webs mobile-first, SEO técnico y rendimiento real.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/og-home.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Schema: Service + FAQPage + BreadcrumbList -->
   <script type="application/ld+json">
@@ -175,7 +175,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -191,33 +191,38 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/servicios/" style="color:var(--text-3);text-decoration:none;">Servicios</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Diseño web</li>
+    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/servicios/">Servicios</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Diseño web</li>
           </ol>
         </nav>
-        <div data-reveal style="max-width:760px">
-          <span class="section__label">Agencia de diseño web · Santander y Cantabria</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
-            Diseño web en Santander y Cantabria que <span class="text-accent">genera impacto</span>
+        <div>
+          <span class="ar-hero__kick">Agencia de diseño web · Santander y Cantabria</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--m">
+            Diseño web
+            <!-- @include in-hero-ventana a="/assets/img/servicios/diseno-1.webp" b="/assets/img/servicios/diseno-2.webp" c="/assets/img/servicios/diseno-3.webp" -->
+            en Santander y Cantabria que <span class="text-accent">genera impacto</span>
           </h1>
-          <p class="section__sub">
+          <p class="ar-hero__sub">
             Somos una agencia de diseño web en Cantabria. Hacemos webs que se encuentran en Google y convierten visitas en clientes, con SEO técnico, velocidad real y accesibilidad desde el primer día, para empresas de Santander, Torrelavega y toda España.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="/contacto/" class="btn btn--primary btn--lg">Solicitar presupuesto</a>
             <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver proyectos web</a>
           </div>
-          <p class="cta-note">Presupuesto gratuito en 48 horas, sin compromiso.</p>
+          <p class="in-nota">Presupuesto gratuito en 48 horas, sin compromiso.</p>
         </div>
       </div>
     </section>
+
+    <!-- @include in-intro frase="Tu web, hecha a tu medida." a="/assets/img/servicios/diseno-1.webp" b="/assets/img/servicios/diseno-2.webp" c="/assets/img/servicios/diseno-3.webp" d="/assets/img/case-romeroski/web-movil-hero.webp" -->
 
     <!-- ── DISEÑO WEB FEATURED ───────────────────────────────── -->
     <section class="section diseno-web" aria-labelledby="dw-title">
@@ -268,17 +273,7 @@
           </div>
 
           <div data-reveal="right">
-            <div class="browser-frame">
-              <div class="browser-frame__bar" aria-hidden="true">
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__url"></div>
-              </div>
-              <div class="browser-frame__content">
-                <img src="/assets/img/diseno-web-portfolio.webp" width="1672" height="941" alt="Portfolio de webs diseñadas por Pindia Software" loading="lazy" decoding="async">
-              </div>
-            </div>
+            <img class="in-foto" src="/assets/img/servicios/diseno-2.webp" width="1000" height="1241" alt="Abanico de muestras de color en coral y blanco" loading="lazy" decoding="async">
           </div>
 
         </div>
@@ -289,7 +284,7 @@
     <section class="section" aria-labelledby="local-title">
       <div class="container">
         <div data-reveal>
-          <span class="section__label">Cerca de ti</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="local-title" class="section__headline">Diseño de páginas web en Santander y Cantabria</h2>
           <p style="font-size:var(--text-lg);color:var(--text-2);line-height:var(--lh-base);max-width:720px;margin-top:var(--sp-5)">
             Trabajamos desde Santa Cruz de Bezana, a diez minutos de Santander. Podemos vernos en persona cuando hace falta, respondemos rápido y hablas con una persona del equipo técnico, no con un formulario.
@@ -318,7 +313,7 @@
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Trabajo entregado, no maquetas</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="casos-title" class="section__headline">Webs que hemos diseñado en Cantabria</h2>
           <p class="section__sub" style="max-width:720px;margin-inline:auto">
             Tres proyectos reales, con cliente, sector y plazo. Puedes abrir cada web y juzgarla tú: se cargan rápido, se leen en el móvil y cada una resuelve un problema distinto.
@@ -400,7 +395,7 @@
     <section class="section" aria-labelledby="perfiles-title">
       <div class="container">
         <div data-reveal>
-          <span class="section__label">Tejido empresarial de la región</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="perfiles-title" class="section__headline">No toda empresa de Santander necesita la misma web</h2>
           <p class="section__sub">Es la conversación de la primera reunión, y la que decide el presupuesto.</p>
         </div>
@@ -446,7 +441,7 @@
       <div class="container">
 
         <div data-reveal>
-          <span class="section__label">El servicio completo</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="incluye-title" class="section__headline">¿Qué incluye el diseño web?</h2>
           <p class="section__sub">Todo lo que necesitas para tener una presencia online que funcione de verdad.</p>
         </div>
@@ -510,7 +505,7 @@
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Cómo trabajamos</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="proceso-title" class="section__headline">Nuestro proceso de diseño</h2>
           <p class="section__sub" style="margin-inline:auto">
             Cuatro pasos claros. Apruebas cada etapa antes de pasar a la siguiente.
@@ -560,7 +555,7 @@
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Lo que dicen nuestros clientes</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="dw-test-title" class="section__headline">Reseñas de clientes en Google</h2>
           <!-- @include estrellas-google -->
           <p class="section__sub" style="max-width:600px;margin-inline:auto">
@@ -584,7 +579,7 @@
       <div class="container container--sm">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Preguntas frecuentes</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="faq-title" class="section__headline">Preguntas frecuentes sobre diseño web</h2>
         </div>
 
@@ -632,7 +627,7 @@
     <section class="section" aria-labelledby="dw-blog-title">
       <div class="container container--sm">
         <div class="text-center" data-reveal>
-          <span class="section__label">Sigue aprendiendo</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="dw-blog-title" class="section__headline">Más sobre diseño web en el blog</h2>
         </div>
         <ul class="blog-links" data-reveal-group>
@@ -674,7 +669,7 @@
   ============================================================ -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="SEO técnico, SEO local y contenidos para posicionar tu web en Google. Posicionamiento web en Santander y Cantabria.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/og-home.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -119,7 +119,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -135,32 +135,37 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/servicios/" style="color:var(--text-3);text-decoration:none;">Servicios</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Posicionamiento web</li>
+    <section class="ar-hero in-hero" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-hero__grid" aria-hidden="true"></div>
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/servicios/">Servicios</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Posicionamiento web</li>
           </ol>
         </nav>
-        <div data-reveal style="max-width:760px">
-          <span class="section__label">Posicionamiento web · Santander</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
-            Posicionamiento web en Santander <span class="text-accent">que trae clientes</span>
+        <div>
+          <span class="ar-hero__kick">Posicionamiento web · Santander</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--m">
+            Posicionamiento web
+            <!-- @include in-hero-ventana a="/assets/img/servicios/seo-1.webp" b="/assets/img/servicios/seo-2.webp" c="/assets/img/servicios/seo-3.webp" -->
+            en Santander <span class="text-accent">que trae clientes</span>
           </h1>
-          <p class="section__sub">
+          <p class="ar-hero__sub">
             De poco sirve una web preciosa si nadie la encuentra. Trabajamos el posicionamiento web y el SEO local en Santander y Cantabria para que aparezcas en Google cuando tus clientes te buscan, y para que esas visitas se conviertan en presupuestos. Sin humo ni promesas imposibles: trabajo técnico y datos.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="/contacto/" class="btn btn--primary btn--lg">Auditoría SEO gratuita</a>
             <a href="#servicio" class="btn btn--secondary btn--lg">Qué incluye</a>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- @include in-intro frase="Que te encuentren a ti primero." a="/assets/img/servicios/seo-1.webp" b="/assets/img/servicios/seo-2.webp" c="/assets/img/servicios/seo-3.webp" d="/assets/img/capturas/gaudi-movil.webp" -->
 
     <!-- ── ENFOQUE (bloque destacado) ─────────────────────────── -->
     <section class="section diseno-web" aria-labelledby="enfoque-seo-title">
@@ -210,17 +215,7 @@
           </div>
 
           <div data-reveal="right">
-            <div class="browser-frame">
-              <div class="browser-frame__bar" aria-hidden="true">
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__dot"></div>
-                <div class="browser-frame__url"></div>
-              </div>
-              <div class="browser-frame__content">
-                <img src="/assets/img/seo-robot.webp" width="1254" height="1254" alt="Robot de Pindia analizando el posicionamiento con una lupa" loading="lazy" decoding="async">
-              </div>
-            </div>
+            <img class="in-foto" src="/assets/img/servicios/seo-3.webp" width="1000" height="1241" alt="Una chincheta coral que sobresale entre decenas de chinchetas azules" loading="lazy" decoding="async">
           </div>
 
         </div>
@@ -232,7 +227,7 @@
       <div class="container">
 
         <div data-reveal>
-          <span class="section__label">El servicio completo</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="incluye-title" class="section__headline">Qué incluye nuestro posicionamiento web</h2>
           <p class="section__sub">El SEO no es meter palabras clave. Es trabajo en varios frentes que se refuerzan entre sí. Estos son los que tocamos en cada proyecto.</p>
         </div>
@@ -296,7 +291,7 @@
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Nuestra diferencia</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="porq-title" class="section__headline">SEO hecho por quien construye la web</h2>
           <p class="section__sub" style="margin-inline:auto">La mayoría de agencias SEO no tocan el código: piden cambios y esperan. Nosotros somos la empresa de desarrollo. El SEO técnico lo aplicamos nosotros mismos, sin intermediarios ni esperas.</p>
         </div>
@@ -336,7 +331,7 @@
       <div class="container">
 
         <div class="text-center" data-reveal>
-          <span class="section__label">Clientes</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="pw-resenas-title" class="section__headline">Reseñas de clientes en Google</h2>
           <!-- @include estrellas-google -->
           <p class="section__sub" style="max-width:600px;margin-inline:auto">Están publicadas en nuestra ficha, así que puedes comprobarlas sin fiarte de nosotros.</p>
@@ -357,7 +352,7 @@
       <div class="container">
 
         <div data-reveal>
-          <span class="section__label">Preguntas frecuentes</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="faq-title" class="section__headline">Posicionamiento web: dudas habituales</h2>
           <p class="section__sub">Lo que más nos preguntan las empresas antes de empezar a trabajar el SEO.</p>
         </div>
@@ -402,7 +397,7 @@
     <section class="section" aria-labelledby="pw-blog-title">
       <div class="container container--sm">
         <div class="text-center" data-reveal>
-          <span class="section__label">Sigue aprendiendo</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="pw-blog-title" class="section__headline">Más sobre posicionamiento en el blog</h2>
         </div>
         <ul class="blog-links" data-reveal-group>
@@ -442,7 +437,7 @@
   ============================================================ -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

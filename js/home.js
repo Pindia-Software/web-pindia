@@ -101,7 +101,7 @@
       cursor.style.setProperty('--cy', `${cy}px`);
       if (activo || Math.abs(x - cx) > 0.5 || Math.abs(y - cy) > 0.5) requestAnimationFrame(mover);
     };
-    document.querySelectorAll('.ar-proy__panel').forEach(panel => {
+    document.querySelectorAll('.ar-proy__panel, .in-galeria__fila a').forEach(panel => {
       panel.addEventListener('pointerenter', (e) => {
         x = cx = e.clientX; y = cy = e.clientY;
         activo = true; cursor.classList.add('is-on'); requestAnimationFrame(mover);

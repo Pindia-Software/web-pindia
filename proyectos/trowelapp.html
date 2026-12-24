@@ -33,7 +33,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261224c">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225a">
+  <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
+  <link rel="stylesheet" href="/css/home.css?v=20261225a">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225a">
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -317,7 +320,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -369,37 +372,48 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/proyectos/" style="color:var(--text-3);text-decoration:none;">Proyectos</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">TrowelApp</li>
+    <section class="ar-hero in-hero in-hero--caso" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/proyectos/">Proyectos</a></li>
+            <li aria-hidden="true">/</li>
+            <li>TrowelApp</li>
           </ol>
         </nav>
 
-        <div data-reveal style="max-width:880px">
+        <div>
           <span class="status-badge">
             <span class="status-badge__dot" aria-hidden="true"></span>
             En producción · +5.000 usuarios activos
           </span>
-          <span class="section__label">Caso de éxito · SaaS multiplataforma</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
+          <span class="ar-hero__kick">Caso de éxito · SaaS multiplataforma</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--s">
             <span class="text-accent">TrowelApp</span>: el SaaS que digitaliza el sector construcción, desarrollado de cero por Pindia
           </h1>
-          <p class="section__sub">
+          <p class="ar-hero__sub">
             Diseño, desarrollo y operación end-to-end del producto TrowelApp: infraestructura en Microsoft Azure, backend en .NET Core, panel web en Angular y aplicaciones nativas para iOS, Android y Windows con .NET MAUI. Un único equipo, un único producto, todas las capas. En producción y creciendo desde 2018.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="https://trowelapp.com" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Ir a trowelapp.com ↗</a>
             <a href="/trowelapp/" class="btn btn--secondary btn--lg">Ver ficha de producto</a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="case-meta" data-reveal>
+    <!-- Captura a pantalla completa: crece con el scroll (js/internas.js) -->
+    <section class="in-escena" data-nav="oscuro" aria-label="Captura de la web">
+      <div class="in-escena__fijo">
+        <img class="in-escena__img" src="/assets/img/capturas/trowel.webp" alt="Home de trowelapp.com" width="1800" height="1125">
+      </div>
+    </section>
+
+    <div class="in-datos" data-nav="oscuro"><div class="ar-wrap">
+
+        <div class="case-meta">
           <div class="case-meta__item">
             <span class="case-meta__label">Cliente</span>
             <span class="case-meta__value">Trowel Technologies S.L. (producto del grupo)</span>
@@ -425,15 +439,14 @@
             <span class="case-meta__value">Pindia Software</span>
           </div>
         </div>
-      </div>
-    </section>
+    </div></div>
 
     <!-- ── EL RETO ───────────────────────────────────────────── -->
     <section class="section" aria-labelledby="reto-title">
       <div class="container">
         <div class="diseno-web__split">
           <div data-reveal="left">
-            <span class="section__label">El reto</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="reto-title" class="section__headline">Digitalizar un sector que aún <span class="text-accent">funciona en papel</span></h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               La construcción es uno de los sectores menos digitalizados de la economía. Presupuestos en Excel, partes de obra en papel, planos enviados por WhatsApp y desviaciones económicas que solo se ven cuando ya es demasiado tarde. TrowelApp nace para conectar oficina y obra en un único sistema, accesible desde el navegador y desde el móvil, en la oficina y a pie de tajo.
@@ -489,7 +502,7 @@
     <section class="section" aria-labelledby="alcance-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Alcance</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="alcance-title" class="section__headline">Producto completo, no <span class="text-accent">integración de piezas</span></h2>
           <p class="section__sub">
             El equipo de Pindia ha desarrollado TrowelApp en su totalidad: arquitectura cloud, base de datos, API, panel web, apps móviles, integraciones con sistemas externos, despliegue continuo, observabilidad y soporte de producción. No hay subcontratación ni stack heredado: cada capa la firma el mismo equipo.
@@ -531,7 +544,7 @@
       <div class="container">
 
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Stack tecnológico</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="stack-title" class="section__headline">Una stack <span class="text-accent">.NET coherente</span> de extremo a extremo</h2>
           <p class="section__sub">
             Apostamos por una stack alineada alrededor de .NET y Microsoft Azure. La consecuencia: un único lenguaje (C#) en backend y móvil, un único proveedor cloud, herramientas de observabilidad integradas y la capacidad de mover personas entre capas sin curva de reaprendizaje.
@@ -593,7 +606,7 @@
     <section class="section" aria-labelledby="multi-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Multiplataforma</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="multi-title" class="section__headline">Mismo producto, <span class="text-accent">cuatro plataformas</span></h2>
           <p class="section__sub">
             La misma cuenta funciona en el navegador del jefe de obra, en el iPhone del encargado, en el Android del operario y en el portátil Windows del administrativo. Sincronización en tiempo real, modo offline para cuando la obra está sin cobertura y conflictos resueltos por servidor de forma determinista.
@@ -634,7 +647,7 @@
     <section class="section section--alt" aria-labelledby="modulos-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Módulos del producto</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="modulos-title" class="section__headline">12 módulos integrados, <span class="text-accent">una sola plataforma</span></h2>
           <p class="section__sub">
             Cada módulo está pensado para un rol concreto de la empresa constructora, desde el operario que ficha en la obra hasta el gerente que firma la facturación final. Todos comparten el mismo dato y se comunican en tiempo real.
@@ -724,7 +737,7 @@
       <div class="container">
         <div class="diseno-web__split">
           <div data-reveal="left">
-            <span class="section__label">Integraciones</span>
+            <span class="in-linea" aria-hidden="true"></span>
             <h2 id="integ-title" class="section__headline">Conectado al ecosistema <span class="text-accent">del cliente</span></h2>
             <p class="section__sub" style="margin-bottom:var(--sp-6)">
               Una constructora no opera sola. Tiene contabilidad, fiscalidad, ERPs y herramientas de oficina que ya estaban antes de TrowelApp. Por eso construimos integraciones bidireccionales con los sistemas de mayor uso del sector, en lugar de pedirles que abandonen lo que ya funciona.
@@ -765,7 +778,7 @@
     <section class="section section--alt" aria-labelledby="academy-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Formación de usuario</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="academy-title" class="section__headline">TrowelApp <span class="text-accent">Academy</span></h2>
           <p class="section__sub">
             Construir el producto es la mitad del trabajo: la otra mitad es que el operario, el capataz y el jefe de obra lo usen sin fricción. Por eso desarrollamos <a href="https://academy.trowelapp.com" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none">academy.trowelapp.com</a>, el portal de formación y documentación oficial de TrowelApp.
@@ -784,7 +797,7 @@
     <section class="section" aria-labelledby="traccion-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Tracción</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="traccion-title" class="section__headline">Producto vivo, en <span class="text-accent">producción real</span></h2>
           <p class="section__sub">
             TrowelApp no es un side project ni una demo. Es producto de pago, con clientes recurrentes, soporte, SLA y una hoja de ruta pública.
@@ -842,40 +855,16 @@
     </section>
 
     <!-- ── CTA FINAL ─────────────────────────────────────────── -->
-    <section class="section" aria-labelledby="cta-title">
-      <div class="container">
-        <div class="post-cta" style="background:#03253b;border:1px solid #1E293B;border-radius:var(--r-lg);overflow:hidden;max-width:880px;margin-inline:auto;position:relative" data-reveal>
-          <div class="post-cta__grid" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:0">
-            <div class="post-cta__media" style="position:relative;aspect-ratio:1/1;background:#03253b">
-              <img src="/assets/img/cta-trowel-robot.webp" alt="Robot de Pindia equipado de obra: casco, brocha y herramientas, con una grúa y andamios al fondo" loading="lazy" decoding="async" width="1254" height="1254" style="width:100%;height:100%;object-fit:cover;display:block">
-            </div>
-            <div class="post-cta__body" style="padding:var(--sp-10) var(--sp-10);color:#F8FAFC">
-              <span style="display:inline-flex;align-items:center;gap:6px;font-size:var(--text-xs);font-weight:var(--w-sb);letter-spacing:.08em;text-transform:uppercase;color:#e5563f;margin-bottom:var(--sp-3)">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
-                ¿Tienes un producto SaaS en mente?
-              </span>
-              <h2 id="cta-title" style="font-size:var(--text-2xl);font-weight:var(--w-sb);line-height:1.2;color:#F8FAFC;margin-bottom:var(--sp-3)">Construyamos tu próxima plataforma</h2>
-              <p style="font-size:var(--text-sm);color:#CBD5E1;line-height:1.65;margin-bottom:var(--sp-6)">
-                Diseño, desarrollo y operación end-to-end. Mismo equipo de cero a producción. Presupuesto en menos de 48 horas, sin compromiso.
-              </p>
-              <div style="display:flex;flex-wrap:wrap;gap:var(--sp-3);align-items:center">
-                <a href="/contacto/" class="btn btn--primary">
-                  Solicitar presupuesto gratuito
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-left:6px"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-                </a>
-                <a href="/proyectos/" style="font-size:var(--text-sm);font-weight:var(--w-md);color:#F8FAFC;text-decoration:underline;text-decoration-color:rgba(248,250,252,.35);text-underline-offset:4px">Ver más proyectos</a>
-              </div>
-            </div>
-          </div>
+    <section class="cta-final" aria-labelledby="cta-trowel-title">
+      <div class="container" style="position:relative;z-index:1">
+        <p class="cta-final__label" data-reveal>¿Tienes un producto SaaS en mente?</p>
+        <h2 id="cta-trowel-title" class="cta-final__title" data-reveal>Construyamos tu<br>próxima plataforma</h2>
+        <p class="cta-final__sub" data-reveal>Diseño, desarrollo y operación end-to-end. Mismo equipo de cero a producción. Presupuesto en menos de 48 horas, sin compromiso.</p>
+        <div data-reveal>
+          <a href="/contacto/" class="btn btn--primary btn--lg">Solicitar presupuesto gratuito</a>
+          <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver más proyectos</a>
         </div>
       </div>
-      <style>
-        @media (max-width: 768px) {
-          .post-cta__grid { grid-template-columns: 1fr !important; }
-          .post-cta__media { aspect-ratio: 16/10 !important; }
-          .post-cta__body { padding: var(--sp-8) var(--sp-6) !important; }
-        }
-      </style>
     </section>
 
   </main>
@@ -883,74 +872,58 @@
   <!-- ============================================================
        FOOTER
   ============================================================ -->
-  <footer class="footer" role="contentinfo">
-    <div class="container">
+  <footer class="ar-pie" data-nav="claro">
+    <div class="ar-pie__arriba">
+      <p class="ar-marca ar-pie__marca" aria-hidden="true">Pindia</p>
+      <div class="ar-pie__donde">
+        <p><span class="ar-punto" aria-hidden="true"></span>Estamos en Santa Cruz de Bezana y trabajamos con toda España.</p>
+      </div>
+    </div>
+    <p class="ar-serif ar-pie__serif" aria-hidden="true">Diseño web<br><span>y software a medida</span></p>
 
-      <div class="footer__grid">
+    <div class="ar-pie__rejilla">
+      <nav class="ar-pie__nav in-pie__nav" aria-label="Pie">
+        <ul>
+          <li><a href="/servicios/">Servicios</a></li>
+          <li><a href="/proyectos/">Proyectos</a></li>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/trowelapp/">TrowelApp</a></li>
+          <li><a href="/contacto/">Contacto</a></li>
+        </ul>
+        <ul>
+          <li><a href="/servicios/diseno-web">Diseño web</a></li>
+          <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
+          <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+          <li><a href="/servicios/posicionamiento-web">Posicionamiento web</a></li>
+          <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
+          <li><a href="/servicios/desarrollo-software">Desarrollo de software</a></li>
+          <li><a href="/servicios/apps-mobile-api">Apps móviles y APIs</a></li>
+        </ul>
+        <ul>
+          <li><a href="/aviso-legal/">Aviso legal</a></li>
+          <li><a href="/politica-privacidad/">Política de privacidad</a></li>
+          <li><a href="/politica-cookies/">Política de cookies</a></li>
+          <li><a href="#" data-cookie-settings>Preferencias de cookies</a></li>
+        </ul>
+        <address>
+          Calle Ramón Ramírez 5, 1º<br>39100 Santa Cruz de Bezana, Cantabria
+          <a class="ar-pie__tel" href="tel:+34679551518">679 55 15 18</a>
+        </address>
+      </nav>
 
-        <div class="footer__brand">
-          <img src="/assets/icons/logo-nav.svg" alt="Pindia Software" class="footer__logo" width="120" height="48" loading="lazy">
-          <p>Agencia de software a medida y diseño web en Santander. Construimos tu presencia digital desde Cantabria para toda España.</p>
-        </div>
-
-        <nav class="footer__col" aria-label="Servicios">
-          <h3>Servicios</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="/servicios/desarrollo-software">Desarrollo software</a></li>
-            <li><a href="/servicios/diseno-web">Diseño web</a></li>
-            <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
-            <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
-            <li><a href="/servicios/apps-mobile-api">Apps móviles</a></li>
-            <li><a href="/servicios/apps-mobile-api">APIs e integraciones</a></li>
-            <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
-          </ul>
-        </nav>
-
-        <nav class="footer__col" aria-label="Empresa">
-          <h3>Empresa</h3>
-          <ul class="footer__links" role="list">
-            <li><a href="/proyectos/">Proyectos</a></li>
-            <li><a href="/trowelapp/">TrowelApp</a></li>
-            <li><a href="/trowelapp/">Trowel + KIT Digital</a></li>
-            <li><a href="/blog/">Blog</a></li>
-            <li><a href="/contacto/">Contacto</a></li>
-          </ul>
-        </nav>
-
-        <div class="footer__col footer__nap">
-          <h3>Contacto</h3>
-          <address>
-            <a href="tel:+34679551518" class="footer__nap-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
-              +34 679 55 15 18
-            </a>
-            <a href="mailto:info@pindia.es" class="footer__nap-item">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              info@pindia.es
-            </a>
-            <a href="https://wa.me/34679551518" target="_blank" rel="noopener nofollow" class="footer__nap-item">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="color:var(--accent)"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-              WhatsApp Business
-            </a>
-            <span class="footer__nap-item" style="cursor:default">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span>Calle Ramón Ramírez 5, 1º, 39100 Santa Cruz de Bezana</span>
-            </span>
-          </address>
-        </div>
-
+      <div class="ar-pie__hablemos">
+        <p class="ar-pie__h">¿Hablamos?</p>
+        <p>Cuéntanos qué necesitas y te respondemos en menos de 24 horas.</p>
+        <a class="ar-btn ar-btn--coral" href="/contacto/">Escríbenos</a>
+        <p class="ar-pie__legal">© 2026 Pindia Software S.L. · CIF B67353748</p>
       </div>
 
-      <div class="footer__bottom">
-        <p class="footer__copy">© 2024 PINDIA SOFTWARE S.L. · CIF B67353748</p>
-        <nav class="footer__legal" aria-label="Páginas legales">
-          <a href="/aviso-legal/">Aviso legal</a>
-          <a href="/politica-privacidad/">Política de privacidad</a>
-          <a href="/politica-cookies/">Política de cookies</a>
-          <a href="#" data-cookie-settings>Preferencias de cookies</a>
-        </nav>
-      </div>
-
+      <ul class="ar-pie__redes">
+        <li><a href="https://wa.me/34679551518" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="tel:+34679551518">Teléfono</a></li>
+        <li><a href="mailto:info@pindia.es">Email</a></li>
+        <li><a href="/contacto/?asunto=reunion">Reunión</a></li>
+      </ul>
     </div>
   </footer>
 
@@ -1166,7 +1139,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261224c" defer></script>
+  <script src="/js/main.min.js?v=20261225a" defer></script>
+  <script src="/js/home.js?v=20261225a" defer></script>
+  <script src="/js/internas.js?v=20261225a" defer></script>
 
 </body>
 </html>

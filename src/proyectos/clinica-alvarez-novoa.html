@@ -21,7 +21,7 @@
   <meta name="twitter:description" content="Web de odontología para la Clínica Álvarez-Nóvoa (Santander): dirección editorial, diagnóstico digital, blog y cero cookies.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/case-alvarez-novoa/og.webp">
 
-  <!-- @include head-assets -->
+  <!-- @include head-internas -->
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -163,7 +163,7 @@
   </script>
 </head>
 
-<body>
+<body class="in">
 
   <!-- Skip link (accesibilidad) -->
   <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -179,33 +179,39 @@
   <main id="main">
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
-    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
-      <div class="container">
-        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
-          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
-            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li><a href="/proyectos/" style="color:var(--text-3);text-decoration:none;">Proyectos</a></li>
-            <li aria-hidden="true" style="color:var(--text-4)">/</li>
-            <li style="color:var(--text-1)">Clínica Álvarez-Nóvoa</li>
+    <section class="ar-hero in-hero in-hero--caso" id="hero" data-nav="oscuro" aria-labelledby="page-hero-title">
+      <div class="ar-wrap ar-hero__in">
+        <nav class="in-migas" aria-label="Ruta de navegación">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/proyectos/">Proyectos</a></li>
+            <li aria-hidden="true">/</li>
+            <li>Clínica Álvarez-Nóvoa</li>
           </ol>
         </nav>
 
-        <div data-reveal style="max-width:820px">
-          <span class="section__label">Caso de éxito · Odontología</span>
-          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
+        <div>
+          <span class="ar-hero__kick">Caso de éxito · Odontología</span>
+          <h1 id="page-hero-title" class="ar-hero__title in-hero__title in-hero__title--m">
             40 años <span class="text-accent">cuidando sonrisas</span>. Toda una vida avanzando en odontología.
           </h1>
-          <p class="section__sub">
-            Especialistas en periodoncia, implantes y estética dental. Primero diagnosticar con rigor y conservar siempre que sea posible. Para una clínica fundada en 1986, hicimos el <a href="/servicios/diseno-web" style="color:var(--orange-h);text-decoration:underline;text-underline-offset:3px;">diseño y desarrollo web a medida en Santander</a>: diseño, desarrollo, SEO y blog, con una dirección editorial a la altura de sus 40 años de historia.
+          <p class="ar-hero__sub">
+            Especialistas en periodoncia, implantes y estética dental. Primero diagnosticar con rigor y conservar siempre que sea posible. Para una clínica fundada en 1986, hicimos el <a href="/servicios/diseno-web">diseño y desarrollo web a medida en Santander</a>: diseño, desarrollo, SEO y blog, con una dirección editorial a la altura de sus 40 años de historia.
           </p>
-          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+          <div class="ar-hero__acts">
             <a href="/contacto/" class="btn btn--primary btn--lg">Quiero algo así</a>
             <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver más proyectos</a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="case-meta" data-reveal>
+    <!-- @include in-escena src="/assets/img/case-alvarez-novoa/web-hero.webp" alt="Home de la web de la Clínica Álvarez-Nóvoa, con el titular «40 años cuidando sonrisas»" w="1800" h="1125" -->
+
+    <div class="in-datos" data-nav="oscuro"><div class="ar-wrap">
+
+        <div class="case-meta">
           <div class="case-meta__item">
             <span class="case-meta__label">Cliente</span>
             <span class="case-meta__value">Clínica Dental Álvarez-Nóvoa</span>
@@ -231,24 +237,13 @@
             <span class="case-meta__value">En desarrollo</span>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ── HERO VISUAL ───────────────────────────────────────── -->
-    <section class="section section--alt" aria-label="Interior de la clínica">
-      <div class="container">
-        <figure class="shot" data-reveal>
-          <img src="/assets/img/case-alvarez-novoa/hero.webp" width="1280" height="720" alt="Interior de la Clínica Dental Álvarez-Nóvoa en Santander" loading="lazy" decoding="async">
-          <figcaption>El interior de la clínica, en un fotograma del vídeo real que abre la home.</figcaption>
-        </figure>
-      </div>
-    </section>
+    </div></div>
 
     <!-- ── EL RETO ───────────────────────────────────────────── -->
     <section class="section" aria-labelledby="reto-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">El reto</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="reto-title" class="section__headline">Una web <span class="text-accent">a la altura</span> de 40 años</h2>
           <p class="section__sub">
             La Clínica Dental Álvarez-Nóvoa abrió en 1986 y hoy la lleva la segunda generación de la familia (el Dr. Juan Pablo Álvarez-Nóvoa y las Dras. Carmen y Marta). Cuatro décadas de consulta, formación y tecnología que su web anterior no contaba: una presencia anticuada, muy lejos del nivel de la clínica. El reto era construir una web a la altura de esos 40 años, sin perder el posicionamiento que ya tenían ganado en Google.
@@ -270,7 +265,7 @@
     <section class="section section--alt" aria-labelledby="diseno-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Solución · Dirección de diseño</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="diseno-title" class="section__headline">Odontología de autor, con aire <span class="text-accent">de documental</span></h2>
           <p class="section__sub">
             Elegimos una dirección editorial de aire documental contemporáneo: fotografía real de la clínica, mucho aire y una tipografía con carácter (Newsreader en los titulares, Manrope en el texto). La home abre con un vídeo real de la clínica, no con un banco de imágenes.
@@ -279,10 +274,12 @@
             El resultado respira calma y rigor, los dos valores con los que trabaja el equipo: primero diagnosticar, y conservar el diente siempre que sea posible. Una web que no parece de clínica dental de catálogo, porque la clínica tampoco lo es.
           </p>
         </div>
-        <figure class="shot" data-reveal style="max-width:720px;margin-top:var(--sp-10);margin-left:auto;margin-right:auto">
-          <img src="/assets/img/case-alvarez-novoa/equipo.webp" width="1600" height="1600" alt="Equipo de la Clínica Dental Álvarez-Nóvoa" loading="lazy" decoding="async">
-          <figcaption>El equipo que lleva hoy la clínica, segunda generación de la familia Álvarez-Nóvoa.</figcaption>
-        </figure>
+        <div data-reveal style="margin-top:var(--sp-10)">
+          <figure class="shot">
+            <img src="/assets/img/case-alvarez-novoa/web-tratamientos.webp" width="1800" height="1125" alt="Sección de la web «Tres especialidades, un mismo criterio»" loading="lazy" decoding="async">
+            <figcaption>Tres especialidades y un solo criterio, en la home.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -291,7 +288,7 @@
       <div class="container">
 
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Solución · Lo que construimos</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="construimos-title" class="section__headline">Seis piezas que sostienen la web</h2>
           <p class="section__sub">
             La web no parte de una plantilla rellena con texto. Cada pieza responde a cómo trabaja la clínica y a cómo busca un paciente antes de pedir cita.
@@ -353,29 +350,29 @@
     </section>
 
     <!-- ── GALERÍA ───────────────────────────────────────────── -->
-    <section class="section section--alt" aria-label="Fotografías de la clínica">
+    <section class="section section--alt" aria-label="Capturas de la web">
       <div class="container">
 
         <div data-reveal style="max-width:820px">
-          <span class="section__label">La clínica, por dentro</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 class="section__headline">Fotografía real, de principio a fin</h2>
           <p class="section__sub">
             Ni stock ni renders: la web se construye con fotografía de la clínica, su gente y su tecnología. Es lo que separa una web que parece de verdad de otra que parece de plantilla.
           </p>
         </div>
 
-        <div class="mock-grid" data-reveal-group>
+        <div class="in-capturas" data-reveal-group>
           <figure class="shot">
-            <img src="/assets/img/case-alvarez-novoa/quirofano.webp" width="1600" height="1600" alt="Equipo médico de la Clínica Álvarez-Nóvoa en el gabinete" loading="lazy" decoding="async">
-            <figcaption>El equipo médico en el gabinete</figcaption>
+            <img src="/assets/img/case-alvarez-novoa/web-tecnologia.webp" width="1800" height="1125" alt="Sección de la web sobre tecnología de diagnóstico" loading="lazy" decoding="async">
+            <figcaption>La tecnología, explicada con dibujos en movimiento</figcaption>
           </figure>
           <figure class="shot">
-            <img src="/assets/img/case-alvarez-novoa/escaner.webp" width="1600" height="1600" alt="Diagnóstico digital con escáner intraoral 3Shape" loading="lazy" decoding="async">
-            <figcaption>Diagnóstico digital con escáner intraoral 3Shape</figcaption>
+            <img src="/assets/img/case-alvarez-novoa/web-historia.webp" width="1800" height="1125" alt="Sección de la web sobre la historia de la clínica desde 1986" loading="lazy" decoding="async">
+            <figcaption>La historia de la clínica, desde 1986</figcaption>
           </figure>
-          <figure class="shot">
-            <img src="/assets/img/case-alvarez-novoa/sala.webp" width="1600" height="1600" alt="Sala de tratamiento de la Clínica Álvarez-Nóvoa" loading="lazy" decoding="async">
-            <figcaption>Una de las salas de tratamiento</figcaption>
+          <figure class="shot shot--movil">
+            <img src="/assets/img/case-alvarez-novoa/web-movil-tratamientos.webp" width="780" height="1688" alt="La sección de especialidades en el móvil" loading="lazy" decoding="async">
+            <figcaption>Las especialidades, en el móvil</figcaption>
           </figure>
         </div>
       </div>
@@ -385,7 +382,7 @@
     <section class="section" aria-labelledby="stack-title">
       <div class="container">
         <div data-reveal style="max-width:820px">
-          <span class="section__label">Stack tecnológico</span>
+          <span class="in-linea" aria-hidden="true"></span>
           <h2 id="stack-title" class="section__headline">HTML a medida, servido por Cloudflare</h2>
           <p class="section__sub">
             La web está escrita a mano, sin framework ni gestor de contenidos: HTML, CSS y JavaScript, con un sistema de build en Node que compila las páginas desde partials y el blog desde Markdown, y minifica el CSS y el JavaScript. Se sirve como static assets en Cloudflare Workers, con las fuentes autoalojadas, cero cookies y una política de seguridad de contenidos estricta.
@@ -455,7 +452,7 @@
   ============================================================ -->
   <!-- @include cookie-banner -->
 
-  <!-- @include scripts -->
+  <!-- @include scripts-internas -->
 
 </body>
 </html>

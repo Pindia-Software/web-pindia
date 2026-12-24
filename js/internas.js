@@ -1,0 +1,61 @@
+/* Páginas interiores: efectos de scroll propios. El resto (círculo coral,
+   fotos flotantes, cursor, cabecera móvil, marca del pie) sale de home.js. */
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  /* Paso del hero al contenido: al bajar un 20 % de pantalla cambia todo el
+     fondo de golpe y el contenido entra con un fundido (css/internas.css). */
+  const hero = document.querySelector('.in-hero:not(.in-hero--legal)');
+  const tras = hero && hero.nextElementSibling;
+  if (tras) {
+    hero.classList.add('is-paso');
+    const aNegro = tras.matches('.in-paneles');
+    const navHero = hero.dataset.nav;
+    const intro = tras.matches('.in-intro');
+    const paso = () => {
+      const si = scrollY > innerHeight * 0.2;
+      hero.classList.toggle(aNegro ? 'is-negro' : 'is-claro', si);
+      if (aNegro) return;
+      hero.dataset.nav = si ? 'claro' : navHero;
+      /* La cabecera lleva velo sobre blanco, y no sobre el círculo coral ya
+         abierto (en móvil lo está desde el principio) */
+      const abierto = intro && (innerWidth <= 720 || parseFloat(tras.style.getPropertyValue('--p')) > 0.95);
+      if (tras.matches('.in-escena, .in-intro')) tras.dataset.nav = si && !abierto ? 'claro' : 'oscuro';
+    };
+    addEventListener('scroll', paso, { passive: true });
+    paso();
+    if (tras.matches('.section') && tras.firstElementChild) {
+      const cont = tras.firstElementChild;
+      cont.classList.add('in-asoma');
+      new IntersectionObserver((es, io) => {
+        if (es.some(e => e.isIntersecting)) { cont.classList.add('is-visto'); io.disconnect(); }
+      }, { rootMargin: '0px 0px -25% 0px' }).observe(tras);
+    }
+  }
+
+  const clamp = (v) => Math.min(1, Math.max(0, v));
+  const escenas = [...document.querySelectorAll('.in-escena')];
+  const titulares = [...document.querySelectorAll('.section .section__headline, .cta-final__title')];
+  if (!escenas.length && !titulares.length) return;
+  let pend = false;
+  const pintar = () => {
+    pend = false;
+    const vh = innerHeight;
+    /* La captura pasa de recuadro a pantalla completa mientras está fija */
+    escenas.forEach(e => {
+      const r = e.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > vh) return;
+      e.style.setProperty('--p', clamp(r.height > vh ? (vh * 0.35 - r.top) / (r.height - vh * 0.9) : (vh - r.top) / (vh * 0.7) - 0.3).toFixed(3));
+    });
+    /* Titulares gigantes: crecen al entrar, como «qué hacemos» en la home */
+    titulares.forEach(t => {
+      const r = t.parentElement.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > vh * 1.2) return;
+      t.style.transform = `scale(${(0.5 + 0.5 * clamp((vh - r.top) / (vh * 0.65))).toFixed(4)})`;
+    });
+  };
+  const pedir = () => { if (!pend) { pend = true; requestAnimationFrame(pintar); } };
+  addEventListener('scroll', pedir, { passive: true });
+  addEventListener('resize', pedir);
+  pintar();
+})();
