@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- Form styles -->
   <style>
@@ -157,7 +157,7 @@
 
     <!-- ── HERO ─────────────────────────────────────────────── -->
     <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:28;--hueco:26" aria-labelledby="contacto-title">
-      <img class="in-objeto" src="/assets/img/hero/contacto.webp" width="756" height="874" alt="" decoding="async">
+      <img class="in-objeto" fetchpriority="high" src="/assets/img/hero/contacto.webp" width="756" height="874" alt="" decoding="async">
       <div class="ar-wrap ar-hero__in">
         <nav class="in-migas" aria-label="Ruta de navegación"><ol>
           <li><a href="/">Inicio</a></li>
@@ -787,9 +787,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

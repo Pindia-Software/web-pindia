@@ -13,6 +13,9 @@
 /servicios/apps-mobile-api.html     /servicios/apps-mobile-api     301
 /servicios/mantenimiento-web.html   /servicios/mantenimiento-web   301
 /servicios/posicionamiento-web.html /servicios/posicionamiento-web 301
+/servicios/rediseno-web.html  /servicios/rediseno-web  301
+/servicios/tienda-online.html  /servicios/tienda-online  301
+/servicios/diseno-web-torrelavega.html  /servicios/diseno-web-torrelavega  301
 # Proyectos
 /proyectos/clinica-ofelia-casanueva.html  /proyectos/clinica-ofelia-casanueva  301
 /proyectos/diaryofatoken.html       /proyectos/diaryofatoken       301
@@ -24,6 +27,9 @@
 /proyectos/uro-capital.html         /proyectos/uro-capital         301
 /proyectos/web-pindia.html          /proyectos/web-pindia          301
 /proyectos/web-trowelapp.html       /proyectos/web-trowelapp       301
+/proyectos/clinica-alvarez-novoa.html  /proyectos/clinica-alvarez-novoa  301
+/proyectos/clinica-giraldo.html  /proyectos/clinica-giraldo  301
+/proyectos/romero-ski.html  /proyectos/romero-ski  301
 
 # --- Paginación del blog sin número: raíz -> listado (Google la infiere y da 404) ---
 /blog/page/   /blog/   301
@@ -44,22 +50,54 @@
 #     Las de seo-local-cantabria apuntaban antes a seo-local-santander; se
 #     reapuntan al destino final para no encadenar dos 301. ---
 /blog/posts/seo-local-cantabria/   /blog/posts/posicionamiento-web-santander/  301
-/blog/posts/seo-local-cantabria    /blog/posts/posicionamiento-web-santander   301
+/blog/posts/seo-local-cantabria    /blog/posts/posicionamiento-web-santander/   301
 /blog/posts/seo-local-santander/   /blog/posts/posicionamiento-web-santander/  301
-/blog/posts/seo-local-santander    /blog/posts/posicionamiento-web-santander   301
+/blog/posts/seo-local-santander    /blog/posts/posicionamiento-web-santander/   301
 
 # --- Fusión de contenido (sep 2026): tres posts finos se integraron en las piezas
 #     que ya cubrían la misma intención, para dejar de repartir señales.
 #     301 para conservar la autoridad acumulada desde enero-mayo 2026. ---
 /blog/posts/rgpd-cookies-web-cantabria/        /blog/posts/tu-web-cumple-ley/        301
-/blog/posts/rgpd-cookies-web-cantabria         /blog/posts/tu-web-cumple-ley         301
+/blog/posts/rgpd-cookies-web-cantabria         /blog/posts/tu-web-cumple-ley/         301
 /blog/posts/velocidad-web-rendimiento-cantabria/  /blog/posts/core-web-vitals-que-son/  301
-/blog/posts/velocidad-web-rendimiento-cantabria   /blog/posts/core-web-vitals-que-son   301
+/blog/posts/velocidad-web-rendimiento-cantabria   /blog/posts/core-web-vitals-que-son/   301
 /blog/posts/web-pyme-santander/                /blog/posts/diseno-web-a-medida/      301
-/blog/posts/web-pyme-santander                 /blog/posts/diseno-web-a-medida       301
+/blog/posts/web-pyme-santander                 /blog/posts/diseno-web-a-medida/       301
 
 # --- Contenido retirado (dic 2026): Pindia deja de ofrecer webs para hostelería
 #     y restaurantes; los sectores objetivo son construcción, hoteles y clínicas
 #     de estética. 301 a la página comercial para no dejar el enlace roto. ---
 /blog/posts/web-restaurante-hosteleria-cantabria/  /servicios/diseno-web  301
 /blog/posts/web-restaurante-hosteleria-cantabria   /servicios/diseno-web  301
+
+# --- Barra final: Cloudflare la corrige con un 307 (temporal). Con esto es 301. ---
+/servicios  /servicios/  301
+/servicios/apps-mobile-api/  /servicios/apps-mobile-api  301
+/servicios/desarrollo-software/  /servicios/desarrollo-software  301
+/servicios/diseno-web-torrelavega/  /servicios/diseno-web-torrelavega  301
+/servicios/diseno-web/  /servicios/diseno-web  301
+/servicios/mantenimiento-web/  /servicios/mantenimiento-web  301
+/servicios/posicionamiento-web/  /servicios/posicionamiento-web  301
+/servicios/rediseno-web/  /servicios/rediseno-web  301
+/servicios/tienda-online/  /servicios/tienda-online  301
+/proyectos  /proyectos/  301
+/proyectos/clinica-alvarez-novoa/  /proyectos/clinica-alvarez-novoa  301
+/proyectos/clinica-giraldo/  /proyectos/clinica-giraldo  301
+/proyectos/clinica-ofelia-casanueva/  /proyectos/clinica-ofelia-casanueva  301
+/proyectos/diaryofatoken/  /proyectos/diaryofatoken  301
+/proyectos/el-camino-de-gaudi/  /proyectos/el-camino-de-gaudi  301
+/proyectos/fundanet/  /proyectos/fundanet  301
+/proyectos/limon-hoteles/  /proyectos/limon-hoteles  301
+/proyectos/planfutbol/  /proyectos/planfutbol  301
+/proyectos/romero-ski/  /proyectos/romero-ski  301
+/proyectos/trowelapp/  /proyectos/trowelapp  301
+/proyectos/uro-capital/  /proyectos/uro-capital  301
+/proyectos/web-pindia/  /proyectos/web-pindia  301
+/proyectos/web-trowelapp/  /proyectos/web-trowelapp  301
+/contacto  /contacto/  301
+/trowelapp  /trowelapp/  301
+/blog  /blog/  301
+/aviso-legal  /aviso-legal/  301
+/politica-cookies  /politica-cookies/  301
+/politica-privacidad  /politica-privacidad/  301
+/index.html  /  301

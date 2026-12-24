@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Clínica Álvarez-Nóvoa: web de odontología en Santander | Pindia Software</title>
-  <meta name="description" content="Rediseño editorial de la web de la Clínica Dental Álvarez-Nóvoa, odontología en Santander desde 1986: especialidades, equipo médico, diagnóstico digital, blog y cero cookies.">
+  <title>Clínica Álvarez-Nóvoa: web de odontología en Santander | Pindia</title>
+  <meta name="description" content="Rediseño de la web de la Clínica Dental Álvarez-Nóvoa, odontología en Santander desde 1986: especialidades, equipo médico, blog y cero cookies.">
   <link rel="canonical" href="https://pindia.es/proyectos/clinica-alvarez-novoa">
 
   <!-- Open Graph -->
@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -262,7 +262,7 @@
     <!-- Captura a pantalla completa: crece con el scroll (js/internas.js) -->
     <section class="in-escena" data-nav="oscuro" aria-label="Captura de la web">
       <div class="in-escena__fijo">
-        <img class="in-escena__img" src="/assets/img/case-alvarez-novoa/web-hero.webp" alt="Home de la web de la Clínica Álvarez-Nóvoa, con el titular «40 años cuidando sonrisas»" width="1800" height="1125">
+        <img class="in-escena__img" src="/assets/img/case-alvarez-novoa/web-hero.webp" alt="Home de la web de la Clínica Álvarez-Nóvoa, con el titular «40 años cuidando sonrisas»" sizes="100vw" width="1800" height="1125" srcset="/assets/img/case-alvarez-novoa/web-hero-800.webp 800w, /assets/img/case-alvarez-novoa/web-hero-1200.webp 1200w, /assets/img/case-alvarez-novoa/web-hero.webp 1800w">
       </div>
     </section>
 
@@ -333,7 +333,7 @@
         </div>
         <div data-reveal style="margin-top:var(--sp-10)">
           <figure class="shot">
-            <img src="/assets/img/case-alvarez-novoa/web-tratamientos.webp" width="1800" height="1125" alt="Sección de la web «Tres especialidades, un mismo criterio»" loading="lazy" decoding="async">
+            <img src="/assets/img/case-alvarez-novoa/web-tratamientos.webp" width="1800" height="1125" alt="Sección de la web «Tres especialidades, un mismo criterio»" loading="lazy" decoding="async" srcset="/assets/img/case-alvarez-novoa/web-tratamientos-800.webp 800w, /assets/img/case-alvarez-novoa/web-tratamientos-1200.webp 1200w, /assets/img/case-alvarez-novoa/web-tratamientos.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <figcaption>Tres especialidades y un solo criterio, en la home.</figcaption>
           </figure>
         </div>
@@ -420,11 +420,11 @@
 
         <div class="in-capturas" data-reveal-group>
           <figure class="shot">
-            <img src="/assets/img/case-alvarez-novoa/web-tecnologia.webp" width="1800" height="1125" alt="Sección de la web sobre tecnología de diagnóstico" loading="lazy" decoding="async">
+            <img src="/assets/img/case-alvarez-novoa/web-tecnologia.webp" width="1800" height="1125" alt="Sección de la web sobre tecnología de diagnóstico" loading="lazy" decoding="async" srcset="/assets/img/case-alvarez-novoa/web-tecnologia-800.webp 800w, /assets/img/case-alvarez-novoa/web-tecnologia-1200.webp 1200w, /assets/img/case-alvarez-novoa/web-tecnologia.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <figcaption>La tecnología, explicada con dibujos en movimiento</figcaption>
           </figure>
           <figure class="shot">
-            <img src="/assets/img/case-alvarez-novoa/web-historia.webp" width="1800" height="1125" alt="Sección de la web sobre la historia de la clínica desde 1986" loading="lazy" decoding="async">
+            <img src="/assets/img/case-alvarez-novoa/web-historia.webp" width="1800" height="1125" alt="Sección de la web sobre la historia de la clínica desde 1986" loading="lazy" decoding="async" srcset="/assets/img/case-alvarez-novoa/web-historia-800.webp 800w, /assets/img/case-alvarez-novoa/web-historia-1200.webp 1200w, /assets/img/case-alvarez-novoa/web-historia.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <figcaption>La historia de la clínica, desde 1986</figcaption>
           </figure>
           <figure class="shot shot--movil">
@@ -746,9 +746,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

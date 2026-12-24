@@ -4,11 +4,12 @@
   "scripts": {
     "build:pages": "node scripts/build-pages.mjs",
     "build:blog": "node scripts/build-blog.mjs",
-    "minify:css": "csso -i css/styles.css -o css/styles.min.css",
-    "minify:js": "terser js/main.js -c passes=2 -m --comments=false -o js/main.min.js",
+    "minify:css": "for f in styles home internas; do csso --no-restructure -i css/$f.css -o css/$f.min.css || exit 1; done",
+    "minify:js": "for f in main home internas; do terser js/$f.js -c passes=2 -m --comments=false -o js/$f.min.js || exit 1; done",
     "minify": "npm run minify:css && npm run minify:js",
     "build": "npm run build:pages && npm run build:blog && npm run minify",
-    "check:precios": "node scripts/check-precios.mjs"
+    "check:precios": "node scripts/check-precios.mjs",
+    "img": "sh -c 'for f; do for a in 800 1200; do cwebp -quiet -q 78 -m 6 -resize $a 0 \"$f\" -o \"${f%.webp}-$a.webp\"; done; done' --"
   },
   "devDependencies": {
     "csso-cli": "^4.0.2",

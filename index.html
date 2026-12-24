@@ -10,7 +10,7 @@
   <!-- Open Graph -->
   <meta property="og:type"        content="website">
   <meta property="og:title"       content="Pindia Software | Agencia de Diseño Web y Desarrollo en Santander">
-  <meta property="og:description" content="Agencia de software a medida y diseño web en Santander. Desarrollamos aplicaciones .NET, webs de alto impacto y apps móviles.">
+  <meta property="og:description" content="Agencia de diseño web a medida y software en Santander. Webs sin plantilla, con el SEO trabajado desde el primer día.">
   <meta property="og:image"       content="https://pindia.es/assets/img/og-home.webp">
   <meta property="og:url"         content="https://pindia.es/">
   <meta property="og:locale"      content="es_ES">
@@ -19,7 +19,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card"        content="summary_large_image">
   <meta name="twitter:title"       content="Pindia Software | Agencia de Diseño Web y Desarrollo en Santander">
-  <meta name="twitter:description" content="Agencia de software a medida y diseño web en Santander.">
+  <meta name="twitter:description" content="Agencia de diseño web a medida y software en Santander. Webs sin plantilla, con el SEO trabajado desde el primer día.">
   <meta name="twitter:image"       content="https://pindia.es/assets/img/og-home.webp">
 
   <!-- Favicons -->
@@ -29,15 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
-  <script src="/js/intro-gate.js?v=20261225o"></script>
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
+  <script src="/js/intro-gate.js?v=20261225p"></script>
   <!-- Estilos propios de la home (rediseño de diciembre de 2026) y su tipografía -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
 
 
   <!-- Schema: WebSite -->
@@ -68,7 +67,7 @@
     "url": "https://pindia.es",
     "logo": "https://pindia.es/assets/icons/logo-nav.svg",
     "image": "https://pindia.es/assets/img/og-home.webp",
-    "description": "Agencia de software a medida y diseño web en Santander. Desarrollo .NET, aplicaciones web, móviles y presencia digital.",
+    "description": "Agencia de diseño web a medida y software en Santander. Webs, tiendas online, aplicaciones de gestión y apps móviles.",
     "telephone": "+34679551518",
     "email": "info@pindia.es",
     "sameAs": [],
@@ -225,7 +224,7 @@
   <main id="main">
 
     <section class="ar-hero ar-hero--home" id="hero" data-nav="tinta" aria-label="Nosotros diseñamos tu historia">
-      <img class="ar-hero__objeto" src="/assets/img/hero/home.webp" width="1300" height="1614" alt="" decoding="async">
+      <img class="ar-hero__objeto" fetchpriority="high" src="/assets/img/hero/home.webp" width="1300" height="1614" alt="" decoding="async">
       <div class="ar-hero__in">
         <p class="ar-hero__kick">«Una web la hace cualquiera»</p>
         <p class="ar-hero__title"><span class="ar-hero__linea">Nosotros diseñamos tu</span> <span class="ar-hero__rot"><span id="hero-kw">historia</span></span></p>
@@ -238,7 +237,7 @@
           <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver proyectos</a>
         </div>
         <div class="ar-hero__meta">
-          <a class="ar-hero__rating" href="#resenas" aria-label="5,0 de nota en Google. Ver las reseñas">
+          <a class="ar-hero__rating" href="#resenas" aria-label="5,0 en Google, ver las reseñas">
             <span class="ar-hero__stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></span>
             <span><strong>5,0</strong> en Google</span>
           </a>
@@ -262,7 +261,7 @@
       <h2 id="proy-title" class="sr-only">Proyectos destacados</h2>
 
       <a class="ar-proy__panel" href="/proyectos/el-camino-de-gaudi">
-        <video style="--x:43%" class="ar-proy__video" data-src="/assets/videos/casos/caso-gaudi.mp4" poster="/assets/videos/casos/caso-gaudi.webp" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
+        <video style="--x:43%" class="ar-proy__video" data-src="/assets/videos/casos/caso-gaudi.mp4" data-poster="/assets/videos/casos/caso-gaudi.webp" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
         <span class="ar-proy__txt">
           <strong class="ar-proy__nombre">El Camino de Gaudí</strong>
           <span class="ar-proy__linea" aria-hidden="true"></span>
@@ -272,7 +271,7 @@
       </a>
 
       <a class="ar-proy__panel" href="/proyectos/limon-hoteles">
-        <video class="ar-proy__video" data-src="/assets/videos/casos/caso-limon.mp4" poster="/assets/videos/casos/caso-limon.webp" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
+        <video class="ar-proy__video" data-src="/assets/videos/casos/caso-limon.mp4" data-poster="/assets/videos/casos/caso-limon.webp" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
         <span class="ar-proy__txt">
           <strong class="ar-proy__nombre">Limón Hoteles</strong>
           <span class="ar-proy__linea" aria-hidden="true"></span>
@@ -282,7 +281,7 @@
       </a>
 
       <a class="ar-proy__panel" href="/proyectos/clinica-ofelia-casanueva">
-        <video style="--x:67%" class="ar-proy__video" data-src="/assets/videos/casos/caso-ofelia.mp4" poster="/assets/videos/casos/caso-ofelia.webp" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
+        <video style="--x:67%" class="ar-proy__video" data-src="/assets/videos/casos/caso-ofelia.mp4" data-poster="/assets/videos/casos/caso-ofelia.webp" muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
         <span class="ar-proy__txt">
           <strong class="ar-proy__nombre">Clínica Ofelia Casanueva</strong>
           <span class="ar-proy__linea" aria-hidden="true"></span>
@@ -299,15 +298,15 @@
           <span class="ar-proy__desc">Webs, marcas y software para empresas de Cantabria y de fuera</span>
         </span>
         <span class="ar-proy__cinta" aria-hidden="true">
-          <img style="--i:-4" src="/assets/img/case-pindia/inicio.webp" alt="" loading="lazy" decoding="async">
-          <img style="--i:-3" src="/assets/img/case-giraldo/web-hero.webp" alt="" loading="lazy" decoding="async">
-          <img style="--i:-2" src="/assets/img/case-planfutbol/app.webp" alt="" loading="lazy" decoding="async">
-          <img style="--i:-1" src="/assets/img/capturas/uro.webp" alt="" loading="lazy" decoding="async">
-          <img style="--i:0" src="/assets/img/case-romeroski/web-hero.webp" alt="" loading="lazy" decoding="async">
-          <img style="--i:1" src="/assets/img/capturas/trowel.webp" alt="" loading="lazy" decoding="async">
-          <img style="--i:2" src="/assets/img/case-alvarez-novoa/web-hero.webp" alt="" loading="lazy" decoding="async">
-          <img style="--i:3" src="/assets/img/capturas/academy.webp" alt="" loading="lazy" decoding="async">
-          <img style="--i:4" src="/assets/img/case-dot-cover.webp" alt="" loading="lazy" decoding="async">
+          <img style="--i:-4" sizes="(max-width: 768px) 54vw, 31vw" src="/assets/img/case-pindia/inicio.webp" alt="" loading="lazy" decoding="async" width="1800" height="1125" srcset="/assets/img/case-pindia/inicio-800.webp 800w, /assets/img/case-pindia/inicio-1200.webp 1200w, /assets/img/case-pindia/inicio.webp 1800w">
+          <img style="--i:-3" sizes="(max-width: 768px) 54vw, 31vw" src="/assets/img/case-giraldo/web-hero.webp" alt="" loading="lazy" decoding="async" width="1800" height="1125" srcset="/assets/img/case-giraldo/web-hero-800.webp 800w, /assets/img/case-giraldo/web-hero-1200.webp 1200w, /assets/img/case-giraldo/web-hero.webp 1800w">
+          <img style="--i:-2" sizes="(max-width: 768px) 54vw, 31vw" src="/assets/img/case-planfutbol/app.webp" alt="" loading="lazy" decoding="async" width="1920" height="1080" srcset="/assets/img/case-planfutbol/app-800.webp 800w, /assets/img/case-planfutbol/app-1200.webp 1200w, /assets/img/case-planfutbol/app.webp 1920w">
+          <img style="--i:-1" sizes="(max-width: 768px) 54vw, 31vw" src="/assets/img/capturas/uro.webp" alt="" loading="lazy" decoding="async" width="1800" height="1125" srcset="/assets/img/capturas/uro-800.webp 800w, /assets/img/capturas/uro-1200.webp 1200w, /assets/img/capturas/uro.webp 1800w">
+          <img style="--i:0" sizes="(max-width: 768px) 54vw, 31vw" src="/assets/img/case-romeroski/web-hero.webp" alt="" loading="lazy" decoding="async" width="1800" height="1125" srcset="/assets/img/case-romeroski/web-hero-800.webp 800w, /assets/img/case-romeroski/web-hero-1200.webp 1200w, /assets/img/case-romeroski/web-hero.webp 1800w">
+          <img style="--i:1" sizes="(max-width: 768px) 54vw, 31vw" src="/assets/img/capturas/trowel.webp" alt="" loading="lazy" decoding="async" width="1800" height="1125" srcset="/assets/img/capturas/trowel-800.webp 800w, /assets/img/capturas/trowel-1200.webp 1200w, /assets/img/capturas/trowel.webp 1800w">
+          <img style="--i:2" sizes="(max-width: 768px) 54vw, 31vw" src="/assets/img/case-alvarez-novoa/web-hero.webp" alt="" loading="lazy" decoding="async" width="1800" height="1125" srcset="/assets/img/case-alvarez-novoa/web-hero-800.webp 800w, /assets/img/case-alvarez-novoa/web-hero-1200.webp 1200w, /assets/img/case-alvarez-novoa/web-hero.webp 1800w">
+          <img style="--i:3" sizes="(max-width: 768px) 54vw, 31vw" src="/assets/img/capturas/academy.webp" alt="" loading="lazy" decoding="async" width="1800" height="1125" srcset="/assets/img/capturas/academy-800.webp 800w, /assets/img/capturas/academy-1200.webp 1200w, /assets/img/capturas/academy.webp 1800w">
+          <img style="--i:4" sizes="(max-width: 768px) 54vw, 31vw" src="/assets/img/case-dot-cover.webp" alt="" loading="lazy" decoding="async" width="1600" height="912" srcset="/assets/img/case-dot-cover-800.webp 800w, /assets/img/case-dot-cover-1200.webp 1200w, /assets/img/case-dot-cover.webp 1600w">
         </span>
         <span class="ar-proy__mas">Ver más</span>
       </a>
@@ -412,7 +411,7 @@
           </article>
 
           <article class="bx bx--c bx--foto">
-            <img src="/assets/img/flotantes/ofelia-recepcion.webp" alt="" loading="lazy" decoding="async">
+            <img src="/assets/img/flotantes/ofelia-recepcion.webp" alt="" loading="lazy" decoding="async" width="1000" height="1250" srcset="/assets/img/flotantes/ofelia-recepcion-800.webp 800w, /assets/img/flotantes/ofelia-recepcion.webp 1000w" sizes="(max-width: 768px) 100vw, 60vw">
             <div class="bx__pie">
               <h3 class="bx__h"><span class="bx__aro" aria-hidden="true"></span>Mantenimiento con persona real</h3>
               <p class="bx__p">Si mañana surge una duda, te atiende alguien que conoce tu web.</p>
@@ -479,7 +478,7 @@
 
       <ul class="ar-resenas__fila" aria-label="Reseñas de clientes en Google">
         <li class="ar-res ar-res--foto">
-          <img src="/assets/img/flotantes/gaudi-torre.webp" alt="" loading="lazy" decoding="async">
+          <img src="/assets/img/flotantes/gaudi-torre.webp" alt="" loading="lazy" decoding="async" width="1000" height="1250" srcset="/assets/img/flotantes/gaudi-torre-800.webp 800w, /assets/img/flotantes/gaudi-torre.webp 1000w" sizes="(max-width: 768px) 100vw, 60vw">
           <blockquote>He trabajado con ellos varias veces. Cuando quieres buen trabajo pero sobre todo encontrarte con buenas personas, pues este es el lugar.</blockquote>
           <div class="ar-res__pie">
             <p class="ar-res__nombre">Carlos M.</p>
@@ -852,8 +851,8 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

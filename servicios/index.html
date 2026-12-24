@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Desarrollo Software y Diseño Web | Pindia Software</title>
+  <title>Servicios de diseño web y software en Santander | Pindia</title>
   <meta name="description" content="Servicios de desarrollo software a medida, diseño web, apps móviles y APIs en Santander. Equipo técnico senior con más de 10 años de experiencia.">
   <link rel="canonical" href="https://pindia.es/servicios/">
 
@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -118,7 +118,7 @@
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
     <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:27;--hueco:27" aria-labelledby="page-hero-title">
-      <img class="in-objeto" src="/assets/img/hero/servicios.webp" width="984" height="1010" alt="" decoding="async">
+      <img class="in-objeto" fetchpriority="high" sizes="(max-width: 768px) 65vw, 50vw" src="/assets/img/hero/servicios.webp" width="984" height="1010" alt="" decoding="async" srcset="/assets/img/hero/servicios-800.webp 800w, /assets/img/hero/servicios.webp 984w">
       <div class="ar-wrap ar-hero__in">
         <nav class="in-migas" aria-label="Ruta de navegación">
           <ol>
@@ -173,7 +173,7 @@
         </div>
       </article>
       <article class="in-panel in-panel--hueso in-panel--der" data-nav="tinta" style="--t:10.4">
-        <img class="in-panel__img in-panel__img--software-3" src="/assets/img/servicios/cartel-software-3.webp" width="1300" height="1614" alt="" loading="lazy" decoding="async">
+        <img class="in-panel__img in-panel__img--software-3" src="/assets/img/servicios/cartel-software-3.webp" width="1300" height="1614" alt="" loading="lazy" decoding="async" srcset="/assets/img/servicios/cartel-software-3-800.webp 800w, /assets/img/servicios/cartel-software-3.webp 1300w" sizes="(max-width: 768px) 100vw, 60vw">
         <h3 class="in-panel__h">Software a medida</h3>
         <div class="in-panel__pie">
           <p class="in-panel__p">Aplicaciones .NET a medida para escritorio, web y servicios, con integraciones y Azure. Software que encaja con la forma en que trabaja tu empresa.</p>
@@ -189,7 +189,7 @@
         </div>
       </article>
       <article class="in-panel in-panel--navy in-panel--todo" data-nav="oscuro" style="--t:9.6">
-        <img class="in-panel__img in-panel__img--apps-2" src="/assets/img/servicios/cartel-apps-2.webp" width="1856" height="2304" alt="" loading="lazy" decoding="async">
+        <img class="in-panel__img in-panel__img--apps-2" src="/assets/img/servicios/cartel-apps-2.webp" width="1856" height="2304" alt="" loading="lazy" decoding="async" srcset="/assets/img/servicios/cartel-apps-2-800.webp 800w, /assets/img/servicios/cartel-apps-2-1200.webp 1200w, /assets/img/servicios/cartel-apps-2.webp 1856w" sizes="(max-width: 768px) 100vw, 60vw">
         <h3 class="in-panel__h">APIs e<br>integraciones</h3>
         <div class="in-panel__pie">
           <p class="in-panel__p">Hacemos que tus programas hablen entre sí: ERP, CRM, pasarelas de pago u otros servicios externos que use tu negocio.</p>
@@ -251,7 +251,7 @@
           <h3 class="blog-card__title"><a href="/blog/posts/precio-pagina-web-cantabria/">Cuánto cuesta una página web en Cantabria</a></h3>
         </article>
         <article class="blog-card tinta-navy">
-          <a href="/blog/posts/ejemplos-paginas-web-empresas-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/ejemplos-paginas-web-empresas-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada-800.webp 800w, /assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada-1200.webp 1200w, /assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/ejemplos-paginas-web-empresas-cantabria/">Ejemplos de páginas web de empresas: seis proyectos reales</a></h3>
         </article>
         <article class="blog-card tinta-arena">
@@ -526,9 +526,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

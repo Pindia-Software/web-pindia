@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>PlanFútbol: app de entrenamientos de fútbol base | Pindia Software</title>
-  <meta name="description" content="PlanFútbol, producto propio de Pindia: app web para entrenadores y clubes de fútbol base y sala. Sesiones generadas y explicadas, modo campo sin cobertura, convocatorias y cuadrante.">
+  <title>PlanFútbol: app de entrenamientos de fútbol base | Pindia</title>
+  <meta name="description" content="PlanFútbol, producto propio de Pindia: app web para entrenadores y clubes de fútbol base y sala, con sesiones generadas, convocatorias y cuadrante.">
   <link rel="canonical" href="https://pindia.es/proyectos/planfutbol">
 
   <!-- Open Graph -->
@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -262,7 +262,7 @@
     <!-- Captura a pantalla completa: crece con el scroll (js/internas.js) -->
     <section class="in-escena" data-nav="oscuro" aria-label="Captura de la web">
       <div class="in-escena__fijo">
-        <img class="in-escena__img" src="/assets/img/case-planfutbol/app.webp" alt="La app de PlanFútbol en el ordenador" width="1920" height="1080">
+        <img class="in-escena__img" src="/assets/img/case-planfutbol/app.webp" alt="La app de PlanFútbol en el ordenador" sizes="100vw" width="1920" height="1080" srcset="/assets/img/case-planfutbol/app-800.webp 800w, /assets/img/case-planfutbol/app-1200.webp 1200w, /assets/img/case-planfutbol/app.webp 1920w">
       </div>
     </section>
 
@@ -406,7 +406,7 @@
                 <div class="browser-frame__url">planfutbol.app</div>
               </div>
               <div class="browser-frame__content">
-                <img src="/assets/img/case-planfutbol/generador.webp" width="1920" height="1080" alt="Página del generador de entrenamientos de PlanFútbol: el generador propone la sesión y el planificador deja fijar bloques" loading="lazy" decoding="async">
+                <img src="/assets/img/case-planfutbol/generador.webp" width="1920" height="1080" alt="Página del generador de entrenamientos de PlanFútbol: el generador propone la sesión y el planificador deja fijar bloques" loading="lazy" decoding="async" srcset="/assets/img/case-planfutbol/generador-800.webp 800w, /assets/img/case-planfutbol/generador-1200.webp 1200w, /assets/img/case-planfutbol/generador.webp 1920w" sizes="(max-width: 768px) 100vw, 60vw">
               </div>
             </div>
             <figcaption>Martes: el generador propone la sesión</figcaption>
@@ -420,7 +420,7 @@
                 <div class="browser-frame__url">planfutbol.app</div>
               </div>
               <div class="browser-frame__content">
-                <img src="/assets/img/case-planfutbol/dirigir.webp" width="1920" height="1080" alt="Modo entrenamiento de PlanFútbol con el diagrama de un rondo 4 contra 1 y el cronómetro del bloque" loading="lazy" decoding="async">
+                <img src="/assets/img/case-planfutbol/dirigir.webp" width="1920" height="1080" alt="Modo entrenamiento de PlanFútbol con el diagrama de un rondo 4 contra 1 y el cronómetro del bloque" loading="lazy" decoding="async" srcset="/assets/img/case-planfutbol/dirigir-800.webp 800w, /assets/img/case-planfutbol/dirigir-1200.webp 1200w, /assets/img/case-planfutbol/dirigir.webp 1920w" sizes="(max-width: 768px) 100vw, 60vw">
               </div>
             </div>
             <figcaption>Jueves: cronómetro y diagrama en el campo</figcaption>
@@ -434,7 +434,7 @@
                 <div class="browser-frame__url">planfutbol.app</div>
               </div>
               <div class="browser-frame__content">
-                <img src="/assets/img/case-planfutbol/convocatorias.webp" width="1920" height="1080" alt="Reparto de minutos de PlanFútbol: tarjeta «cada uno juega entre 30 y 35 minutos» con los cambios por tramo" loading="lazy" decoding="async">
+                <img src="/assets/img/case-planfutbol/convocatorias.webp" width="1920" height="1080" alt="Reparto de minutos de PlanFútbol: tarjeta «cada uno juega entre 30 y 35 minutos» con los cambios por tramo" loading="lazy" decoding="async" srcset="/assets/img/case-planfutbol/convocatorias-800.webp 800w, /assets/img/case-planfutbol/convocatorias-1200.webp 1200w, /assets/img/case-planfutbol/convocatorias.webp 1920w" sizes="(max-width: 768px) 100vw, 60vw">
               </div>
             </div>
             <figcaption>Sábado: convocatoria y reparto de minutos</figcaption>
@@ -448,7 +448,7 @@
                 <div class="browser-frame__url">planfutbol.app</div>
               </div>
               <div class="browser-frame__content">
-                <img src="/assets/img/case-planfutbol/instalaciones.webp" width="1920" height="1080" alt="Cuadrante de instalaciones de PlanFútbol: un campo municipal partido en zonas con los equipos de cada franja y los choques en rojo" loading="lazy" decoding="async">
+                <img src="/assets/img/case-planfutbol/instalaciones.webp" width="1920" height="1080" alt="Cuadrante de instalaciones de PlanFútbol: un campo municipal partido en zonas con los equipos de cada franja y los choques en rojo" loading="lazy" decoding="async" srcset="/assets/img/case-planfutbol/instalaciones-800.webp 800w, /assets/img/case-planfutbol/instalaciones-1200.webp 1200w, /assets/img/case-planfutbol/instalaciones.webp 1920w" sizes="(max-width: 768px) 100vw, 60vw">
               </div>
             </div>
             <figcaption>El club: cuadrante de instalaciones</figcaption>
@@ -782,9 +782,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

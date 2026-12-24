@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Proyectos de Diseño Web y Software a Medida | Pindia Software Santander</title>
+  <title>Proyectos de Diseño Web y Software a Medida | Pindia</title>
   <meta name="description" content="Portfolio de proyectos de Pindia Software: diseño web, software a medida .NET y apps móviles para empresas en Santander y toda España.">
   <link rel="canonical" href="https://pindia.es/proyectos/">
 
@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <style>
     /* Stretched link: toda la project-card es clicable cuando hay link en el título */
@@ -155,7 +155,7 @@
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
     <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:25;--hueco:29" aria-labelledby="page-hero-title">
-      <img class="in-objeto" src="/assets/img/hero/proyectos.webp" width="988" height="894" alt="" decoding="async">
+      <img class="in-objeto" fetchpriority="high" src="/assets/img/hero/proyectos.webp" width="988" height="894" alt="" decoding="async">
       <div class="ar-wrap ar-hero__in">
         <nav class="in-migas" aria-label="Ruta de navegación">
           <ol>
@@ -180,7 +180,7 @@
       <div class="ar-wrap">
         <div class="in-galeria__fila">
           <a href="/proyectos/web-pindia" style="--r:1.6">
-            <img src="/assets/img/case-pindia/inicio.webp" alt="" width="1800" height="1125" decoding="async">
+            <img src="/assets/img/case-pindia/inicio.webp" alt="" width="1800" height="1125" decoding="async" srcset="/assets/img/case-pindia/inicio-800.webp 800w, /assets/img/case-pindia/inicio-1200.webp 1200w, /assets/img/case-pindia/inicio.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <h2>pindia.es</h2>
             <p>Nuestra propia web, hecha con carácter y sin frameworks</p>
           </a>
@@ -207,26 +207,26 @@
             <p>Web a medida de medicina estética</p>
           </a>
           <a href="/proyectos/clinica-giraldo" style="--r:1.6">
-            <img src="/assets/img/case-giraldo/web-hero.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async">
+            <img src="/assets/img/case-giraldo/web-hero.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async" srcset="/assets/img/case-giraldo/web-hero-800.webp 800w, /assets/img/case-giraldo/web-hero-1200.webp 1200w, /assets/img/case-giraldo/web-hero.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <h2>Clínica Giraldo</h2>
             <p>Fisioterapia con criterio, contada con fotografía real</p>
           </a>
         </div>
         <div class="in-galeria__fila">
           <a href="/proyectos/uro-capital" style="--r:1.6">
-            <img src="/assets/img/capturas/uro.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async">
+            <img src="/assets/img/capturas/uro.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async" srcset="/assets/img/capturas/uro-800.webp 800w, /assets/img/capturas/uro-1200.webp 1200w, /assets/img/capturas/uro.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <h2>Uro Capital</h2>
             <p>Web de una firma que invierte en pymes, sin una sola cookie</p>
           </a>
           <a href="/proyectos/fundanet" style="--r:1.6">
-            <img src="/assets/img/capturas/academy.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async">
+            <img src="/assets/img/capturas/academy.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async" srcset="/assets/img/capturas/academy-800.webp 800w, /assets/img/capturas/academy-1200.webp 1200w, /assets/img/capturas/academy.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <h2>Fundanet</h2>
             <p>Dos webs: software de investigación y academia</p>
           </a>
         </div>
         <div class="in-galeria__fila">
           <a href="/proyectos/romero-ski" style="--r:1.6">
-            <img src="/assets/img/case-romeroski/web-hero.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async">
+            <img src="/assets/img/case-romeroski/web-hero.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async" srcset="/assets/img/case-romeroski/web-hero-800.webp 800w, /assets/img/case-romeroski/web-hero-1200.webp 1200w, /assets/img/case-romeroski/web-hero.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <h2>Lautaro Romero</h2>
             <p>La web de un profesor de esquí que sigue el invierno de un hemisferio a otro</p>
           </a>
@@ -243,12 +243,12 @@
         </div>
         <div class="in-galeria__fila">
           <a href="/proyectos/diaryofatoken" style="--r:1">
-            <img src="/assets/img/case-dot-toki.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async">
+            <img src="/assets/img/case-dot-toki.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async" srcset="/assets/img/case-dot-toki-800.webp 800w, /assets/img/case-dot-toki.webp 1024w" sizes="(max-width: 768px) 100vw, 60vw">
             <h2>Diary of a Token</h2>
             <p>Un portal de noticias editado por una IA</p>
           </a>
           <a href="/proyectos/web-trowelapp" style="--r:1.6">
-            <img src="/assets/img/capturas/trowel.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async">
+            <img src="/assets/img/capturas/trowel.webp" alt="" width="1800" height="1125" loading="lazy" decoding="async" srcset="/assets/img/capturas/trowel-800.webp 800w, /assets/img/capturas/trowel-1200.webp 1200w, /assets/img/capturas/trowel.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <h2>Web de TrowelApp</h2>
             <p>Web comercial en 9 versiones de idioma y país</p>
           </a>
@@ -523,9 +523,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

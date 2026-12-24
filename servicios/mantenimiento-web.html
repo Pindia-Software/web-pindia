@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Mantenimiento web para empresas: planes desde 99 €/mes | Pindia Software</title>
+  <title>Mantenimiento web para empresas: planes desde 99 €/mes | Pindia</title>
   <meta name="description" content="Mantenimiento web para empresas: actualizaciones, copias de seguridad, monitorización y soporte con persona real. Planes desde 99 €/mes. Auditoría gratuita.">
   <link rel="canonical" href="https://pindia.es/servicios/mantenimiento-web">
 
@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -201,7 +201,7 @@
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
     <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:31;--hueco:30;--g:11.6;--gm:11.4" aria-labelledby="page-hero-title">
-      <img class="in-objeto" src="/assets/img/hero/mantenimiento.webp" width="1108" height="1195" alt="" decoding="async">
+      <img class="in-objeto" fetchpriority="high" sizes="(max-width: 768px) 65vw, 50vw" src="/assets/img/hero/mantenimiento.webp" width="1108" height="1195" alt="" decoding="async" srcset="/assets/img/hero/mantenimiento-800.webp 800w, /assets/img/hero/mantenimiento.webp 1108w">
       <div class="ar-wrap ar-hero__in">
         <nav class="in-migas" aria-label="Ruta de navegación">
           <ol>
@@ -315,7 +315,7 @@
           </div>
 
           <div data-reveal="right">
-            <img class="in-foto" src="/assets/img/servicios/mant-2.webp" width="1000" height="1241" alt="Una mano con guante sacando brillo a una esfera coral" loading="lazy" decoding="async">
+            <img class="in-foto" src="/assets/img/servicios/mant-2.webp" width="1000" height="1241" alt="Una mano con guante sacando brillo a una esfera coral" loading="lazy" decoding="async" srcset="/assets/img/servicios/mant-2-800.webp 800w, /assets/img/servicios/mant-2.webp 1000w" sizes="(max-width: 768px) 100vw, 60vw">
           </div>
 
         </div>
@@ -576,11 +576,11 @@
       <h2 id="mw-blog-title" class="in-lecturas__h">Más sobre mantenimiento y rendimiento en el blog</h2>
       <div class="in-lecturas__fila">
         <article class="blog-card tinta-coral">
-          <a href="/blog/posts/mantenimiento-web-empresas-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/mantenimiento-web-empresas-cantabria/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/mantenimiento-web-empresas-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/mantenimiento-web-empresas-cantabria/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/mantenimiento-web-empresas-cantabria/portada-800.webp 800w, /assets/img/blog/mantenimiento-web-empresas-cantabria/portada-1200.webp 1200w, /assets/img/blog/mantenimiento-web-empresas-cantabria/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/mantenimiento-web-empresas-cantabria/">Mantenimiento web para empresas: qué incluye y cuánto cuesta de verdad</a></h3>
         </article>
         <article class="blog-card tinta-navy">
-          <a href="/blog/posts/core-web-vitals-que-son/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/core-web-vitals-que-son/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/core-web-vitals-que-son/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/core-web-vitals-que-son/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/core-web-vitals-que-son/portada-800.webp 800w, /assets/img/blog/core-web-vitals-que-son/portada-1200.webp 1200w, /assets/img/blog/core-web-vitals-que-son/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/core-web-vitals-que-son/">Core Web Vitals: qué son y por qué una web lenta pierde clientes</a></h3>
         </article>
         <article class="blog-card tinta-navy">
@@ -855,9 +855,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

@@ -32,14 +32,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -128,7 +128,7 @@
       
       <figure class="post__cover-wrap">
         <div class="container">
-          <img class="post__cover" src="/assets/img/blog/tu-web-cumple-ley/portada.webp" alt="Firma de documentos legales en una mesa de oficina junto al portátil" itemprop="image" loading="eager" fetchpriority="high">
+          <img class="post__cover" src="/assets/img/blog/tu-web-cumple-ley/portada.webp" alt="Firma de documentos legales en una mesa de oficina junto al portátil" itemprop="image" loading="eager" fetchpriority="high" width="1600" height="900">
         </div>
       </figure>
 
@@ -321,7 +321,7 @@
             <article class="blog-card tinta-coral">
             
             <a href="/blog/posts/errores-comunes-web-empresa/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/errores-comunes-web-empresa/portada.webp" alt="Empresario preocupado delante del portátil en su oficina" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/errores-comunes-web-empresa/portada.webp" alt="Empresario preocupado delante del portátil en su oficina" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450" srcset="/assets/img/blog/errores-comunes-web-empresa/portada-800.webp 800w, /assets/img/blog/errores-comunes-web-empresa/portada-1200.webp 1200w, /assets/img/blog/errores-comunes-web-empresa/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -343,7 +343,7 @@
             <article class="blog-card tinta-coral">
             
             <a href="/blog/posts/accesibilidad-web-empresas-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/accesibilidad-web-empresas-cantabria/portada.webp" alt="Persona escribiendo en un teclado braille conectado al ordenador" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/accesibilidad-web-empresas-cantabria/portada.webp" alt="Persona escribiendo en un teclado braille conectado al ordenador" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450" srcset="/assets/img/blog/accesibilidad-web-empresas-cantabria/portada-800.webp 800w, /assets/img/blog/accesibilidad-web-empresas-cantabria/portada-1200.webp 1200w, /assets/img/blog/accesibilidad-web-empresas-cantabria/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -365,7 +365,7 @@
             <article class="blog-card tinta-navy">
             
             <a href="/blog/posts/cana-digital-2021/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/cana-digital-2021/cover.webp" alt="Equipo de Pindia Software en la primera edición de Caña Digital, organizada por la Oficina Acelera PYME de CEOE-CEPYME Cantabria" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/cana-digital-2021/cover.webp" alt="Equipo de Pindia Software en la primera edición de Caña Digital, organizada por la Oficina Acelera PYME de CEOE-CEPYME Cantabria" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450" srcset="/assets/img/blog/cana-digital-2021/cover-800.webp 800w, /assets/img/blog/cana-digital-2021/cover.webp 980w" sizes="(max-width: 768px) 100vw, 60vw">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -649,9 +649,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

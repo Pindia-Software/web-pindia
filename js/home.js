@@ -69,6 +69,15 @@
      pantalla. En móvil, la versión vertical (…-movil.mp4), que pesa mucho
      menos. Con movimiento reducido o ahorro de datos queda el fotograma. */
   const videosProy = [...document.querySelectorAll('.ar-proy__video')];
+  /* El fotograma también se carga al acercarse: si no, compite con el hero */
+  if ('IntersectionObserver' in window) {
+    const ioPoster = new IntersectionObserver((entradas) => entradas.forEach(({ target: v, isIntersecting }) => {
+      if (!isIntersecting) return;
+      v.poster = v.dataset.poster;
+      ioPoster.unobserve(v);
+    }), { rootMargin: '150% 0px' });
+    videosProy.forEach(v => ioPoster.observe(v));
+  } else videosProy.forEach(v => { v.poster = v.dataset.poster; });
   const movil = matchMedia('(max-width: 767px)').matches;
   if (videosProy.length && !reducido && !(navigator.connection && navigator.connection.saveData) && 'IntersectionObserver' in window) {
     const io = new IntersectionObserver((entradas) => {

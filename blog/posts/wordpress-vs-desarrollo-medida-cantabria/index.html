@@ -32,14 +32,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -128,7 +128,7 @@
       
       <figure class="post__cover-wrap">
         <div class="container">
-          <img class="post__cover" src="/assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/portada.webp" alt="Desarrollador programando con varios monitores en una oficina luminosa" itemprop="image" loading="eager" fetchpriority="high">
+          <img class="post__cover" src="/assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/portada.webp" alt="Desarrollador programando con varios monitores en una oficina luminosa" itemprop="image" loading="eager" fetchpriority="high" sizes="100vw" width="1600" height="900" srcset="/assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/portada-800.webp 800w, /assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/portada-1200.webp 1200w, /assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/portada.webp 1600w">
         </div>
       </figure>
 
@@ -333,7 +333,7 @@
             <article class="blog-card tinta-navy">
             
             <a href="/blog/posts/ejemplos-paginas-web-empresas-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada.webp" alt="Recepcionistas de hotel atendiendo reservas en el mostrador" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada.webp" alt="Recepcionistas de hotel atendiendo reservas en el mostrador" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450" srcset="/assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada-800.webp 800w, /assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada-1200.webp 1200w, /assets/img/blog/ejemplos-paginas-web-empresas-cantabria/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -355,7 +355,7 @@
             <article class="blog-card tinta-turquesa">
             
             <a href="/blog/posts/empresa-diseno-web-santander/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/empresa-diseno-web-santander/portada.webp" alt="Playa de la Magdalena y bahía de Santander vistas desde lo alto" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/empresa-diseno-web-santander/portada.webp" alt="Playa de la Magdalena y bahía de Santander vistas desde lo alto" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450" srcset="/assets/img/blog/empresa-diseno-web-santander/portada-800.webp 800w, /assets/img/blog/empresa-diseno-web-santander/portada-1200.webp 1200w, /assets/img/blog/empresa-diseno-web-santander/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -377,7 +377,7 @@
             <article class="blog-card tinta-turquesa">
             
             <a href="/blog/posts/tienda-online-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/tienda-online-cantabria/portada.webp" alt="Operario de almacén precintando una caja para enviar un pedido" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/tienda-online-cantabria/portada.webp" alt="Operario de almacén precintando una caja para enviar un pedido" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450" srcset="/assets/img/blog/tienda-online-cantabria/portada-800.webp 800w, /assets/img/blog/tienda-online-cantabria/portada-1200.webp 1200w, /assets/img/blog/tienda-online-cantabria/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -661,9 +661,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

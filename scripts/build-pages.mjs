@@ -18,6 +18,7 @@
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, statSync } from 'fs';
 import { join, dirname, relative } from 'path';
 import { fileURLToPath } from 'url';
+import { imagenes } from './imagenes.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT      = join(__dirname, '..');
@@ -112,7 +113,7 @@ function build() {
     const rel    = relative(SRC_DIR, srcPath);
     const out    = join(OUT_DIR, rel);
     const input  = readFileSync(srcPath, 'utf8');
-    const output = expand(input);
+    const output = imagenes(expand(input));
 
     // Aviso si quedan placeholders sin sustituir
     const stale = output.match(/\{\{[\w-]+\}\}/g);

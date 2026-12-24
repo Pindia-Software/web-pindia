@@ -1286,7 +1286,7 @@ ul, ol { list-style: none; }
   font-size: var(--text-xs);
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(234 231 224 / 0.45);
+  color: rgba(234 231 224 / 0.62);
 }
 @media (max-width: 639px) {
   .intro__cursor { display: none; }

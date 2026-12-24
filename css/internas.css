@@ -7,6 +7,8 @@ body.in { background: #fff; color: var(--tinta); }
 /* Todo lo interior va sobre blanco: los tokens semánticos de styles.css
    (pensados para fondo navy) pasan a sus valores claros. */
 .in main {
+  background: #fff; /* opaco: main.js tiñe el <body> para Safari y se veía a través */
+  overflow-x: clip; /* los data-reveal asoman por la derecha y ensanchaban la página en móvil */
   --bg-main: #fff; --bg: #fff; --bg-alt: #f1f1f0; --bg-card: #f1f1f0; --bg-card-h: #f1f1f0;
   --border: var(--linea); --divider: var(--linea); --accent: #B5402B; --accent-h: var(--coral-d); --orange-h: #B5402B; /* coral legible como texto sobre claro */
   --text-1: var(--ink-1); --text-2: var(--ink-2); --text-3: var(--ink-3);

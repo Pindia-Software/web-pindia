@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Diseño web en Santander y Cantabria | Agencia | Pindia Software</title>
+  <title>Diseño web en Santander y Cantabria | Agencia | Pindia</title>
   <meta name="description" content="Agencia de diseño web en Santander y Cantabria. Webs mobile-first, SEO técnico, Core Web Vitals y accesibilidad WCAG. Presupuesto gratuito en 48 h.">
   <link rel="canonical" href="https://pindia.es/servicios/diseno-web">
 
@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- Schema: Service + FAQPage + BreadcrumbList -->
   <script type="application/ld+json">
@@ -244,7 +244,7 @@
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
     <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:22;--hueco:32" aria-labelledby="page-hero-title">
-      <img class="in-objeto" src="/assets/img/hero/diseno.webp" width="1126" height="811" alt="" decoding="async">
+      <img class="in-objeto" fetchpriority="high" src="/assets/img/hero/diseno.webp" width="1126" height="811" alt="" decoding="async">
       <div class="ar-wrap ar-hero__in">
         <nav class="in-migas" aria-label="Ruta de navegación">
           <ol>
@@ -364,7 +364,7 @@
 
           <article class="project-card" style="position:relative">
             <div class="project-card__thumb">
-              <img src="/assets/img/case-ofelia-cover.webp" width="1920" height="1283" alt="Home de Clínica Ofelia Casanueva, clínica de medicina estética en Santander" loading="lazy" decoding="async">
+              <img src="/assets/img/case-ofelia-cover.webp" width="1920" height="1283" alt="Home de Clínica Ofelia Casanueva, clínica de medicina estética en Santander" loading="lazy" decoding="async" srcset="/assets/img/case-ofelia-cover-800.webp 800w, /assets/img/case-ofelia-cover-1200.webp 1200w, /assets/img/case-ofelia-cover.webp 1920w" sizes="(max-width: 768px) 100vw, 60vw">
               <div class="project-card__overlay">
                 <span class="btn btn--primary">Ver caso de éxito</span>
               </div>
@@ -384,7 +384,7 @@
 
           <article class="project-card" style="position:relative">
             <div class="project-card__thumb">
-              <img src="/assets/img/case-limon-cover.webp" width="1920" height="1080" alt="Home de limonhoteles.com con la bahía de Santander" loading="lazy" decoding="async">
+              <img src="/assets/img/case-limon-cover.webp" width="1920" height="1080" alt="Home de limonhoteles.com con la bahía de Santander" loading="lazy" decoding="async" srcset="/assets/img/case-limon-cover-800.webp 800w, /assets/img/case-limon-cover-1200.webp 1200w, /assets/img/case-limon-cover.webp 1920w" sizes="(max-width: 768px) 100vw, 60vw">
               <div class="project-card__overlay">
                 <span class="btn btn--primary">Ver caso de éxito</span>
               </div>
@@ -404,7 +404,7 @@
 
           <article class="project-card" style="position:relative">
             <div class="project-card__thumb" style="background:#8b6f47">
-              <img src="/assets/img/case-camino-gaudi-cover.webp" width="1920" height="1283" alt="Home de elcaminodegaudi.com con el claim Sigue las huellas de su legado" loading="lazy" decoding="async">
+              <img src="/assets/img/case-camino-gaudi-cover.webp" width="1920" height="1283" alt="Home de elcaminodegaudi.com con el claim Sigue las huellas de su legado" loading="lazy" decoding="async" srcset="/assets/img/case-camino-gaudi-cover-800.webp 800w, /assets/img/case-camino-gaudi-cover-1200.webp 1200w, /assets/img/case-camino-gaudi-cover.webp 1920w" sizes="(max-width: 768px) 100vw, 60vw">
               <div class="project-card__overlay">
                 <span class="btn btn--primary">Ver caso de éxito</span>
               </div>
@@ -776,7 +776,7 @@
       <h2 id="dw-blog-title" class="in-lecturas__h">Más sobre diseño web en el blog</h2>
       <div class="in-lecturas__fila">
         <article class="blog-card tinta-coral">
-          <a href="/blog/posts/diseno-web-profesional/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/diseno-web-profesional/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/diseno-web-profesional/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/diseno-web-profesional/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/diseno-web-profesional/portada-800.webp 800w, /assets/img/blog/diseno-web-profesional/portada-1200.webp 1200w, /assets/img/blog/diseno-web-profesional/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/diseno-web-profesional/">Diseño web profesional: qué es y cómo saber si tu web lo tiene</a></h3>
         </article>
         <article class="blog-card tinta-arena">
@@ -784,7 +784,7 @@
           <h3 class="blog-card__title"><a href="/blog/posts/diseno-web-a-medida/">Diseño web a medida: qué es, qué incluye y cuánto cuesta</a></h3>
         </article>
         <article class="blog-card tinta-turquesa">
-          <a href="/blog/posts/empresa-diseno-web-santander/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/empresa-diseno-web-santander/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/empresa-diseno-web-santander/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/empresa-diseno-web-santander/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/empresa-diseno-web-santander/portada-800.webp 800w, /assets/img/blog/empresa-diseno-web-santander/portada-1200.webp 1200w, /assets/img/blog/empresa-diseno-web-santander/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/empresa-diseno-web-santander/">Cómo elegir empresa de diseño web en Santander</a></h3>
         </article>
       </div>
@@ -1055,9 +1055,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

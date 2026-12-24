@@ -25,6 +25,7 @@
  */
 
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, rmSync } from 'fs';
+import { imagenes } from './imagenes.mjs';
 import { execFileSync } from 'child_process';
 import { join, basename, dirname } from 'path';
 import { fileURLToPath } from 'url';
@@ -44,7 +45,7 @@ const BLOG_OUT  = join(ROOT, 'blog');
 const PARTIALS  = join(ROOT, 'src', 'partials');
 const SITE_URL  = 'https://pindia.es';
 const PER_PAGE  = 6;
-const ASSET_VER = 'v=20261225o';
+const ASSET_VER = 'v=20261225p';
 
 // Autora de referencia del blog. Su perfil se enlaza desde el schema (Person.sameAs)
 // y desde la caja de autor al final de cada post: es señal de E-E-A-T, que Google
@@ -441,7 +442,7 @@ ${commonHead({
       ${cover ? `
       <figure class="post__cover-wrap">
         <div class="container">
-          <img class="post__cover" src="${escapeHTML(cover)}" alt="${escapeHTML(coverAlt)}" itemprop="image" loading="eager" fetchpriority="high">
+          <img class="post__cover" src="${escapeHTML(cover)}" alt="${escapeHTML(coverAlt)}" itemprop="image" loading="eager" fetchpriority="high" sizes="100vw">
         </div>
       </figure>` : ''}
 
@@ -612,8 +613,8 @@ function renderBlogList(posts, pageNum, totalPages, tagList = [], activeTag = nu
   const paginationHTML = totalPages > 1 ? `
         <nav class="pagination" aria-label="Paginación del blog">
           ${pageNum > 1
-            ? `<a class="pagination__item pagination__item--prev" href="${pageHref(pageNum - 1)}" rel="prev">← Anterior</a>`
-            : `<span class="pagination__item pagination__item--disabled" aria-hidden="true">← Anterior</span>`}
+            ? `<a class="pagination__item pagination__item--prev" href="${pageHref(pageNum - 1)}" rel="prev">Anterior</a>`
+            : `<span class="pagination__item pagination__item--disabled" aria-hidden="true">Anterior</span>`}
           <ol class="pagination__pages" role="list">
             ${Array.from({ length: totalPages }, (_, i) => i + 1).map(n => {
               return n === pageNum
@@ -622,8 +623,8 @@ function renderBlogList(posts, pageNum, totalPages, tagList = [], activeTag = nu
             }).join('')}
           </ol>
           ${pageNum < totalPages
-            ? `<a class="pagination__item pagination__item--next" href="${pageHref(pageNum + 1)}" rel="next">Siguiente →</a>`
-            : `<span class="pagination__item pagination__item--disabled" aria-hidden="true">Siguiente →</span>`}
+            ? `<a class="pagination__item pagination__item--next" href="${pageHref(pageNum + 1)}" rel="next">Siguiente</a>`
+            : `<span class="pagination__item pagination__item--disabled" aria-hidden="true">Siguiente</span>`}
         </nav>` : '';
 
   const tintaPortada = activeTag ? TINTAS[(tagList.findIndex(t => t.slug === activeTag.slug) + 1) % TINTAS.length] : TINTAS[0];
@@ -633,13 +634,13 @@ function renderBlogList(posts, pageNum, totalPages, tagList = [], activeTag = nu
     ? `Artículos sobre <strong>${escapeHTML(activeTag.name)}</strong>${posts.length ? ` (${activeTag.count} ${activeTag.count === 1 ? 'artículo' : 'artículos'})` : ''}.`
     : 'Ideas, novedades y reflexiones sobre software, diseño web y digitalización.';
   const pageTitle = activeTag
-    ? `${activeTag.name} | Blog Pindia Software`
+    ? `${activeTag.name}${isFirst ? '' : ` (página ${pageNum})`} | Blog Pindia Software`
     : (isFirst
-      ? 'Blog: ideas sobre software, diseño web y digitalización | Pindia Software'
+      ? 'Blog de diseño web, SEO y software | Pindia Software'
       : `Blog (página ${pageNum}) | Pindia Software`);
   const pageDesc = activeTag
-    ? `Artículos del blog de Pindia Software etiquetados con "${activeTag.name}". Contenido sobre software, diseño web y digitalización.`
-    : 'Ideas y novedades sobre software, diseño web y digitalización desde Pindia Software en Santander. Tecnología, construcción y empresa.';
+    ? `Artículos del blog de Pindia Software etiquetados con "${activeTag.name}". Contenido sobre software, diseño web y digitalización.${isFirst ? '' : ` Página ${pageNum}.`}`
+    : `Ideas y novedades sobre software, diseño web y digitalización desde Pindia Software en Santander. Tecnología, construcción y empresa.${isFirst ? '' : ` Página ${pageNum}.`}`;
 
   const breadcrumbHTML = `
     <nav class="in-migas" aria-label="Ruta de navegación">
@@ -917,7 +918,7 @@ for (const post of posts) {
   const outDir  = join(POSTS_OUT, post.slug);
   const outFile = join(outDir, 'index.html');
   mkdirSync(outDir, { recursive: true });
-  writeFileSync(outFile, renderPost(post, posts), 'utf8');
+  writeFileSync(outFile, imagenes(renderPost(post, posts)), 'utf8');
   console.log(`✓ post: ${post.slug}`);
 }
 
@@ -928,7 +929,7 @@ for (let n = 1; n <= totalPages; n++) {
   const outDir = n === 1 ? BLOG_OUT : join(PAGE_OUT, String(n));
   const outFile = join(outDir, 'index.html');
   mkdirSync(outDir, { recursive: true });
-  writeFileSync(outFile, renderBlogList(slice, n, totalPages, tagList, null), 'utf8');
+  writeFileSync(outFile, imagenes(renderBlogList(slice, n, totalPages, tagList, null)), 'utf8');
   console.log(`✓ index página ${n}/${totalPages}`);
 }
 
@@ -947,7 +948,7 @@ for (const tag of tagList) {
       ? join(TAG_OUT, tag.slug)
       : join(TAG_OUT, tag.slug, 'page', String(n));
     mkdirSync(outDir, { recursive: true });
-    writeFileSync(join(outDir, 'index.html'), renderBlogList(slice, n, tp, tagList, tag), 'utf8');
+    writeFileSync(join(outDir, 'index.html'), imagenes(renderBlogList(slice, n, tp, tagList, tag)), 'utf8');
   }
   console.log(`✓ tag: ${tag.slug} (${tagPosts.length} post${tagPosts.length === 1 ? '' : 's'}, ${tp} pág.)`);
 }

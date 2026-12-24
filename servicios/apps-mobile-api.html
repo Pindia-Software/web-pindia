@@ -9,6 +9,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Desarrollo de apps móviles y APIs en Santander | Pindia">
   <meta property="og:description" content="Desarrollo de apps móviles iOS, Android y Windows, y APIs REST en Santander.">
+  <meta property="og:image" content="https://pindia.es/assets/img/og-home.webp">
   <meta property="og:url" content="https://pindia.es/servicios/apps-mobile-api">
   <meta property="og:locale" content="es_ES">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,14 +22,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
     {"@type":"ListItem","position":1,"name":"Inicio","item":"https://pindia.es/"},
@@ -166,7 +167,7 @@
 <main id="main">
 
   <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:36;--hueco:34;--g:22;--sangria:-.01em;--gm:27" aria-labelledby="hero-title">
-      <img class="in-objeto" src="/assets/img/hero/apps.webp" width="1246" height="1345" alt="" decoding="async">
+      <img class="in-objeto" fetchpriority="high" sizes="(max-width: 768px) 65vw, 50vw" src="/assets/img/hero/apps.webp" width="1246" height="1345" alt="" decoding="async" srcset="/assets/img/hero/apps-800.webp 800w, /assets/img/hero/apps.webp 1246w">
       <div class="ar-wrap ar-hero__in">
       <nav class="in-migas" aria-label="Ruta de navegación">
         <ol>
@@ -380,15 +381,15 @@
       <h2 id="am-blog-title" class="in-lecturas__h">Más sobre apps y APIs en el blog</h2>
       <div class="in-lecturas__fila">
         <article class="blog-card tinta-arena">
-          <a href="/blog/posts/app-nativa-hibrida-web/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/app-nativa-hibrida-web/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/app-nativa-hibrida-web/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/app-nativa-hibrida-web/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/app-nativa-hibrida-web/portada-800.webp 800w, /assets/img/blog/app-nativa-hibrida-web/portada-1200.webp 1200w, /assets/img/blog/app-nativa-hibrida-web/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/app-nativa-hibrida-web/">App nativa, híbrida o web: cuál elegir para tu empresa</a></h3>
         </article>
         <article class="blog-card tinta-coral">
-          <a href="/blog/posts/cuanto-cuesta-hacer-una-app/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/cuanto-cuesta-hacer-una-app/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/cuanto-cuesta-hacer-una-app/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/cuanto-cuesta-hacer-una-app/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/cuanto-cuesta-hacer-una-app/portada-800.webp 800w, /assets/img/blog/cuanto-cuesta-hacer-una-app/portada-1200.webp 1200w, /assets/img/blog/cuanto-cuesta-hacer-una-app/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/cuanto-cuesta-hacer-una-app/">¿Cuánto cuesta hacer una app? Precios y factores en 2026</a></h3>
         </article>
         <article class="blog-card tinta-arena">
-          <a href="/blog/posts/integracion-erp-web-empresa/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/integracion-erp-web-empresa/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/integracion-erp-web-empresa/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/integracion-erp-web-empresa/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/integracion-erp-web-empresa/portada-800.webp 800w, /assets/img/blog/integracion-erp-web-empresa/portada-1200.webp 1200w, /assets/img/blog/integracion-erp-web-empresa/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/integracion-erp-web-empresa/">Integrar tu ERP con la web: lo que sí merece la pena automatizar</a></h3>
         </article>
       </div>
@@ -647,8 +648,8 @@
 </div>
 
 <!-- JS (minified) -->
-<script src="/js/main.min.js?v=20261225o" defer></script>
-<script src="/js/home.js?v=20261225o" defer></script>
-<script src="/js/internas.js?v=20261225o" defer></script>
+<script src="/js/main.min.js?v=20261225p" defer></script>
+<script src="/js/home.min.js?v=20261225p" defer></script>
+<script src="/js/internas.min.js?v=20261225p" defer></script>
 </body>
 </html>

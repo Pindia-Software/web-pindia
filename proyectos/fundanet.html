@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Fundanet: web de software y web de formación para investigación | Pindia Software</title>
-  <meta name="description" content="Caso de éxito de Pindia: diseño y desarrollo WordPress de las dos webs de Fundanet, su software de gestión de la investigación y su academia de formación y certificación.">
+  <title>Fundanet: webs de software y formación científica | Pindia</title>
+  <meta name="description" content="Diseño y desarrollo WordPress de las dos webs de Fundanet: su software de gestión de la investigación y su academia de formación y certificación.">
   <link rel="canonical" href="https://pindia.es/proyectos/fundanet">
 
   <!-- Open Graph -->
@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -157,7 +157,7 @@
     <!-- Captura a pantalla completa: crece con el scroll (js/internas.js) -->
     <section class="in-escena" data-nav="oscuro" aria-label="Captura de la web">
       <div class="in-escena__fijo">
-        <img class="in-escena__img" src="/assets/img/capturas/academy.webp" alt="Home de Fundanet Academy" width="1800" height="1125">
+        <img class="in-escena__img" src="/assets/img/capturas/academy.webp" alt="Home de Fundanet Academy" sizes="100vw" width="1800" height="1125" srcset="/assets/img/capturas/academy-800.webp 800w, /assets/img/capturas/academy-1200.webp 1200w, /assets/img/capturas/academy.webp 1800w">
       </div>
     </section>
 
@@ -270,7 +270,7 @@
                 <div class="browser-frame__url">fundanetcloud.com</div>
               </div>
               <div class="browser-frame__content">
-                <img src="/assets/img/case-fundanet/cloud-home.webp" width="1600" height="1046" alt="Sección de localizaciones de fundanetcloud.com con el mapa de Europa y América y los puntos de sus clientes" loading="lazy" decoding="async">
+                <img src="/assets/img/case-fundanet/cloud-home.webp" width="1600" height="1046" alt="Sección de localizaciones de fundanetcloud.com con el mapa de Europa y América y los puntos de sus clientes" loading="lazy" decoding="async" srcset="/assets/img/case-fundanet/cloud-home-800.webp 800w, /assets/img/case-fundanet/cloud-home-1200.webp 1200w, /assets/img/case-fundanet/cloud-home.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw">
               </div>
             </div>
             <figcaption>fundanetcloud.com · Presencia internacional</figcaption>
@@ -284,7 +284,7 @@
                 <div class="browser-frame__url">fundanetacademy.com</div>
               </div>
               <div class="browser-frame__content">
-                <img src="/assets/img/case-fundanet/academy-home.webp" width="1600" height="1046" alt="Home de Fundanet Academy: «Facilitamos formación y certificación en Fundanet a nuestra comunidad»" loading="lazy" decoding="async">
+                <img src="/assets/img/case-fundanet/academy-home.webp" width="1600" height="1046" alt="Home de Fundanet Academy: «Facilitamos formación y certificación en Fundanet a nuestra comunidad»" loading="lazy" decoding="async" srcset="/assets/img/case-fundanet/academy-home-800.webp 800w, /assets/img/case-fundanet/academy-home-1200.webp 1200w, /assets/img/case-fundanet/academy-home.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw">
               </div>
             </div>
             <figcaption>fundanetacademy.com · Formación y certificación</figcaption>
@@ -600,9 +600,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

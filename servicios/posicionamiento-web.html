@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Posicionamiento web en Santander: agencia SEO local | Pindia Software</title>
+  <title>Posicionamiento web en Santander: agencia SEO local | Pindia</title>
   <meta name="description" content="Posicionamiento web en Santander y Cantabria: SEO técnico, SEO local y contenidos para salir en Google y atraer clientes. Auditoría SEO gratuita.">
   <link rel="canonical" href="https://pindia.es/servicios/posicionamiento-web">
 
@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- Schema: BreadcrumbList -->
   <script type="application/ld+json">
@@ -188,7 +188,7 @@
 
     <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
     <section class="ar-hero in-hero in-hero--objeto" id="hero" data-nav="tinta" style="--alto:24;--hueco:37" aria-labelledby="page-hero-title">
-      <img class="in-objeto" src="/assets/img/hero/posicionamiento.webp" width="1300" height="870" alt="" decoding="async">
+      <img class="in-objeto" fetchpriority="high" sizes="(max-width: 768px) 65vw, 50vw" src="/assets/img/hero/posicionamiento.webp" width="1300" height="870" alt="" decoding="async" srcset="/assets/img/hero/posicionamiento-800.webp 800w, /assets/img/hero/posicionamiento.webp 1300w">
       <div class="ar-wrap ar-hero__in">
         <nav class="in-migas" aria-label="Ruta de navegación">
           <ol>
@@ -257,7 +257,7 @@
           </div>
 
           <div data-reveal="right">
-            <img class="in-foto" src="/assets/img/servicios/seo-3.webp" width="1000" height="1241" alt="Una chincheta coral que sobresale entre decenas de chinchetas azules" loading="lazy" decoding="async">
+            <img class="in-foto" src="/assets/img/servicios/seo-3.webp" width="1000" height="1241" alt="Una chincheta coral que sobresale entre decenas de chinchetas azules" loading="lazy" decoding="async" srcset="/assets/img/servicios/seo-3-800.webp 800w, /assets/img/servicios/seo-3.webp 1000w" sizes="(max-width: 768px) 100vw, 60vw">
           </div>
 
         </div>
@@ -508,15 +508,15 @@
       <h2 id="pw-blog-title" class="in-lecturas__h">Más sobre posicionamiento en el blog</h2>
       <div class="in-lecturas__fila">
         <article class="blog-card tinta-arena">
-          <a href="/blog/posts/posicionamiento-web-santander/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/posicionamiento-web-santander/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/posicionamiento-web-santander/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/posicionamiento-web-santander/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/posicionamiento-web-santander/portada-800.webp 800w, /assets/img/blog/posicionamiento-web-santander/portada-1200.webp 1200w, /assets/img/blog/posicionamiento-web-santander/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/posicionamiento-web-santander/">Posicionamiento web y SEO local en Santander: qué es, cuánto cuesta y cómo elegir empresa</a></h3>
         </article>
         <article class="blog-card tinta-navy">
-          <a href="/blog/posts/migrar-web-sin-perder-seo/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/migrar-web-sin-perder-seo/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/migrar-web-sin-perder-seo/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/migrar-web-sin-perder-seo/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/migrar-web-sin-perder-seo/portada-800.webp 800w, /assets/img/blog/migrar-web-sin-perder-seo/portada-1200.webp 1200w, /assets/img/blog/migrar-web-sin-perder-seo/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/migrar-web-sin-perder-seo/">Cómo migrar tu web sin perder posicionamiento en Google</a></h3>
         </article>
         <article class="blog-card tinta-navy">
-          <a href="/blog/posts/core-web-vitals-que-son/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/core-web-vitals-que-son/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></a>
+          <a href="/blog/posts/core-web-vitals-que-son/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true"><img class="blog-card__cover" src="/assets/img/blog/core-web-vitals-que-son/portada.webp" width="1600" height="900" alt="" loading="lazy" decoding="async" srcset="/assets/img/blog/core-web-vitals-que-son/portada-800.webp 800w, /assets/img/blog/core-web-vitals-que-son/portada-1200.webp 1200w, /assets/img/blog/core-web-vitals-que-son/portada.webp 1600w" sizes="(max-width: 768px) 100vw, 60vw"></a>
           <h3 class="blog-card__title"><a href="/blog/posts/core-web-vitals-que-son/">Core Web Vitals: qué son y por qué una web lenta pierde clientes</a></h3>
         </article>
       </div>
@@ -787,9 +787,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

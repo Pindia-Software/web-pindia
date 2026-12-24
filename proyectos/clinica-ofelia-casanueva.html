@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Caso de éxito: Clínica Ofelia Casanueva: web propia | Pindia Software</title>
+  <title>Caso de éxito: Clínica Ofelia Casanueva: web propia | Pindia</title>
   <meta name="description" content="Primera web propia de Clínica Ofelia Casanueva (Santander): WordPress + Elementor, hero en vídeo, glosario de tratamientos, CTA de WhatsApp y SEO local.">
   <link rel="canonical" href="https://pindia.es/proyectos/clinica-ofelia-casanueva">
 
@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -276,7 +276,7 @@
     <!-- Captura a pantalla completa: crece con el scroll (js/internas.js) -->
     <section class="in-escena" data-nav="oscuro" aria-label="Captura de la web">
       <div class="in-escena__fijo">
-        <img class="in-escena__img" src="/assets/img/case-ofelia-cover.webp" alt="Home de la web de Clínica Ofelia Casanueva" width="1920" height="1283">
+        <img class="in-escena__img" src="/assets/img/case-ofelia-cover.webp" alt="Home de la web de Clínica Ofelia Casanueva" sizes="100vw" width="1920" height="1283" srcset="/assets/img/case-ofelia-cover-800.webp 800w, /assets/img/case-ofelia-cover-1200.webp 1200w, /assets/img/case-ofelia-cover.webp 1920w">
       </div>
     </section>
 
@@ -818,9 +818,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>

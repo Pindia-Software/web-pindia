@@ -24,12 +24,15 @@ python3 -m http.server 8080
 # Builds
 npm run build:pages   # src/**/*.html  → raíz (resuelve partials)
 npm run build:blog    # blog/src/posts/*.md → blog/{posts,page,tag,index.html,rss.xml} + sitemap.xml
-npm run minify        # css/styles.css → styles.min.css ; js/main.js → main.min.js
+npm run minify        # css/{styles,home,internas}.css y js/{main,home,internas}.js → .min
 npm run build         # los tres anteriores en orden
 
 # Solo CSS o solo JS
 npm run minify:css
 npm run minify:js
+
+# Versiones de 800 y 1200 px de una imagen grande (necesita cwebp)
+npm run img -- assets/img/…/foto.webp
 ```
 
 No abrir las páginas con `file://`, porque algunos recursos relativos fallan; usar siempre `http://localhost:8080`.
@@ -238,7 +241,7 @@ La sección siguiente (`.ar-intro--lema`) dice «Amamos las marcas con CARÁCTER
 
 ## Páginas interiores (24-dic-2026)
 
-Todas menos la home llevan `<body class="in">` y siguen su lenguaje: `css/home.css` + `css/internas.css`, `js/home.js` + `js/internas.js` (se sirven sin minificar).
+Todas menos la home llevan `<body class="in">` y siguen su lenguaje: `css/home.css` + `css/internas.css`, `js/home.js` + `js/internas.js` (se sirven minificados, como los demás).
 
 - **Hero** (24-dic-2026, `in-hero--objeto`): el de la home llevado a cada página. Fondo crema (#EFEEEA), línea pequeña en negro, el resto de la letra navy, antetítulo en serif cursiva, una línea pequeña y **una sola palabra gigante** (`in-titular__linea` + `in-gigante`), y un objeto navy con un único elemento coral (`assets/img/hero/*.webp`, fondo igualado a #EFEEEA). Coral en la palabra gigante, el botón y el detalle del objeto; la palabra gigante no debe pisar la parte coral del objeto. En el `style` de la sección: `--alto` y `--hueco` son el alto y el ancho del objeto, y `--g` / `--gm` el cuerpo de la palabra gigante en escritorio y móvil (bajarlos si la palabra es larga). La palabra gigante se lee sola: que diga algo bueno («mantenimiento», no «tirado»). `data-nav="tinta"`. Las legales van en crema sin objeto.
 - **Fichas de proyecto** (`in-hero--caso`): negro, tamaños `in-hero__title--xl|l|m|s`, y la captura de `in-escena` asoma debajo. Al bajar un 20 % de pantalla el hero y la sección siguiente pasan a blanco a la vez (`is-claro`); el blog hace lo mismo con su portada. Si se añade algo a ese hero, darle también su color en `.is-claro`. El contenido entra con `in-asoma`.
@@ -248,6 +251,8 @@ Todas menos la home llevan `<body class="in">` y siguen su lenguaje: `css/home.c
 - **Blog: revista a una tinta** (24-dic-2026). Titulares en `--serif` y cada artículo con su color (`tinta-coral|turquesa|navy|arena`, lo reparte `tinta()` en `build-blog.mjs` por antigüedad, así no cambia al publicar). Las fotos se imprimen en gris sobre ese papel (`--papel`, `--mezcla`) y recuperan el color al pasar el ratón: no hace falta tratar los originales. `bl-portada` es la portada con el último artículo y `bl-paginas` la maqueta de los otros cinco, por `:nth-child`. `data-nav="tinta"` pone logo y menú en negro (`logo-nav-tinta.svg`).
 - **Fondo blanco:** los tokens `--text-*`, `--bg-*` y `--accent` se redefinen en claro para `.in main`.
 - **Imágenes:** serie propia en `assets/img/servicios/`; capturas de webs en `assets/img/capturas/` y `assets/img/case-*/web-*.webp`. En las fichas, capturas de la web, no fotos sueltas.
+- **Velocidad** (24-dic-2026). La única fuente que se precarga es Inter Display (`head-assets`): sin eso, el texto salta al llegar la letra y el CLS se dispara. La imagen del hero lleva `fetchpriority="high"`; los pósters de los vídeos van en `data-poster` y los pone `js/home.js` al acercarse. `scripts/imagenes.mjs` añade en el build `width`/`height` a los `<img>` que no lo tengan y el `srcset` si existen `foto-800.webp` y `foto-1200.webp`: toda imagen de más de 950 px y 40 KB debe tenerlas (`npm run img`).
+- **`.in main` lleva fondo opaco a propósito:** `tenirSafari()` tiñe el `<body>` en táctil y, sin él, el texto de los artículos quedaba sobre navy o turquesa.
 - **`?v=`** vive también en `head-internas.html`, `scripts-internas.html` y `src/index.html`.
 
 ---

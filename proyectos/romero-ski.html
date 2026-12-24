@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Lautaro Romero, profesor de esquí: web multiidioma | Pindia Software</title>
-  <meta name="description" content="Web multiidioma para Lautaro Romero, profesor de esquí en Baqueira Beret y Cerro Catedral: selector de nivel que abre WhatsApp, escena WebGL con el sol real e Instagram en vivo.">
+  <title>Lautaro Romero, profesor de esquí: web multiidioma | Pindia</title>
+  <meta name="description" content="Web multiidioma para Lautaro Romero, profesor de esquí en Baqueira Beret y Cerro Catedral: selector de nivel que abre WhatsApp y escena 3D con el sol real.">
   <link rel="canonical" href="https://pindia.es/proyectos/romero-ski">
 
   <!-- Open Graph -->
@@ -29,14 +29,14 @@
   <link rel="manifest"         href="/manifest.webmanifest">
   <meta name="theme-color"     content="#03253b">
 
-  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
-  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+  <!-- Inter Display propia (variable, alfabeto latino): es la letra de toda la web. Sin precarga, el texto salta al llegar (CLS) -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-display-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225o">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225p">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225o">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225o">
+  <link rel="stylesheet" href="/css/home.min.css?v=20261225p">
+  <link rel="stylesheet" href="/css/internas.min.css?v=20261225p">
 
   <!-- Estilos específicos de la página de caso de éxito -->
   <style>
@@ -262,7 +262,7 @@
     <!-- Captura a pantalla completa: crece con el scroll (js/internas.js) -->
     <section class="in-escena" data-nav="oscuro" aria-label="Captura de la web">
       <div class="in-escena__fijo">
-        <img class="in-escena__img" src="/assets/img/case-romeroski/web-hero.webp" alt="Home de la web de Lautaro Romero, con su nombre a toda pantalla sobre la montaña" width="1800" height="1125">
+        <img class="in-escena__img" src="/assets/img/case-romeroski/web-hero.webp" alt="Home de la web de Lautaro Romero, con su nombre a toda pantalla sobre la montaña" sizes="100vw" width="1800" height="1125" srcset="/assets/img/case-romeroski/web-hero-800.webp 800w, /assets/img/case-romeroski/web-hero-1200.webp 1200w, /assets/img/case-romeroski/web-hero.webp 1800w">
       </div>
     </section>
 
@@ -416,11 +416,11 @@
 
         <div class="in-capturas" data-reveal-group>
           <figure class="shot">
-            <img src="/assets/img/case-romeroski/web-invierno.webp" width="1800" height="1125" alt="Sección «Vivo de invierno en invierno» de la web" loading="lazy" decoding="async">
+            <img src="/assets/img/case-romeroski/web-invierno.webp" width="1800" height="1125" alt="Sección «Vivo de invierno en invierno» de la web" loading="lazy" decoding="async" srcset="/assets/img/case-romeroski/web-invierno-800.webp 800w, /assets/img/case-romeroski/web-invierno-1200.webp 1200w, /assets/img/case-romeroski/web-invierno.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <figcaption>«Vivo de invierno en invierno»: las dos montañas</figcaption>
           </figure>
           <figure class="shot">
-            <img src="/assets/img/case-romeroski/web-horas.webp" width="1800" height="1125" alt="Sección de la web con las clases privadas de dos, tres y seis horas" loading="lazy" decoding="async">
+            <img src="/assets/img/case-romeroski/web-horas.webp" width="1800" height="1125" alt="Sección de la web con las clases privadas de dos, tres y seis horas" loading="lazy" decoding="async" srcset="/assets/img/case-romeroski/web-horas-800.webp 800w, /assets/img/case-romeroski/web-horas-1200.webp 1200w, /assets/img/case-romeroski/web-horas.webp 1800w" sizes="(max-width: 768px) 100vw, 60vw">
             <figcaption>Clases privadas: dos, tres o seis horas</figcaption>
           </figure>
           <figure class="shot shot--movil">
@@ -740,9 +740,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225o" defer></script>
-  <script src="/js/home.js?v=20261225o" defer></script>
-  <script src="/js/internas.js?v=20261225o" defer></script>
+  <script src="/js/main.min.js?v=20261225p" defer></script>
+  <script src="/js/home.min.js?v=20261225p" defer></script>
+  <script src="/js/internas.min.js?v=20261225p" defer></script>
 
 </body>
 </html>
