@@ -1196,21 +1196,9 @@ ul, ol { list-style: none; }
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--navy-main);
+  background: #000;
   cursor: pointer;
   transition: transform 0.7s cubic-bezier(0.7, 0, 0.2, 1);
-}
-.intro-on .intro::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(255 255 255 / 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255 255 255 / 0.04) 1px, transparent 1px);
-  background-size: 64px 64px;
-  -webkit-mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 30%, transparent 80%);
-          mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 30%, transparent 80%);
 }
 .intro.is-fuera { transform: translateY(-100%); }
 
@@ -1227,7 +1215,9 @@ ul, ol { list-style: none; }
 .intro__base { color: rgba(234 231 224 / 0.14); }
 .intro__fill {
   position: absolute;
-  inset: 0;
+  /* Más grande que la letra: si no, la máscara corta la pata y la curva de la «p» */
+  inset: 0 -0.06em -0.2em;
+  padding: 0 0.06em;
   color: var(--orange);
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 200' preserveAspectRatio='none'%3E%3Cpath d='M0 100 Q30 90 60 100 T120 100 V200 H0Z' fill='%23000'/%3E%3C/svg%3E") repeat-x;
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 200' preserveAspectRatio='none'%3E%3Cpath d='M0 100 Q30 90 60 100 T120 100 V200 H0Z' fill='%23000'/%3E%3C/svg%3E") repeat-x;
