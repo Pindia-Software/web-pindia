@@ -44,7 +44,7 @@ const BLOG_OUT  = join(ROOT, 'blog');
 const PARTIALS  = join(ROOT, 'src', 'partials');
 const SITE_URL  = 'https://pindia.es';
 const PER_PAGE  = 6;
-const ASSET_VER = 'v=20261225a';
+const ASSET_VER = 'v=20261225b';
 
 // Autora de referencia del blog. Su perfil se enlaza desde el schema (Person.sameAs)
 // y desde la caja de autor al final de cada post: es señal de E-E-A-T, que Google
@@ -405,9 +405,9 @@ ${commonHead({
 
   <main id="main">
 
-    <article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+    <article class="post ${tinta(slug)}" itemscope itemtype="https://schema.org/BlogPosting">
 
-      <header class="post__header" id="hero" data-nav="oscuro">
+      <header class="post__header" id="hero" data-nav="${tinta(slug) === 'tinta-navy' ? 'oscuro' : 'tinta'}">
         <div class="container">
           <div class="post__header-inner">
             <nav class="in-migas" aria-label="Ruta de navegación">
@@ -482,6 +482,14 @@ ${commonHead({
 
 // ── Plantilla listado / paginación ───────────────────────────────────────────
 
+// Tinta de cada artículo: las fotos se imprimen a un color (css/internas.css).
+// Va por antigüedad, así no cambia al publicar otro post y dos seguidos nunca
+// llevan la misma.
+const TINTAS = ['tinta-coral', 'tinta-turquesa', 'tinta-navy', 'tinta-arena'];
+function tinta(slug) {
+  return TINTAS[ordenTinta.indexOf(slug) % TINTAS.length] || TINTAS[0];
+}
+
 function renderBlogCard({ slug, data, content = '', hrefSuffix = '', headingLevel = 2 }) {
   const t        = data.title;
   const d        = data.description || '';
@@ -493,7 +501,7 @@ function renderBlogCard({ slug, data, content = '', hrefSuffix = '', headingLeve
   const H        = `h${headingLevel}`;
   const minutes  = content ? readingTime(content) : 0;
 
-  return `<article class="blog-card">
+  return `<article class="blog-card ${tinta(slug)}">
             ${cover ? `
             <a href="${purl}" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
               <img src="${escapeHTML(cover)}" alt="${escapeHTML(coverAlt)}" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
@@ -597,9 +605,9 @@ function renderBlogList(posts, pageNum, totalPages, tagList = [], activeTag = nu
     publisher: { '@id': `${SITE_URL}/#organization` },
   });
 
-  const cards = posts.map(({ slug, data, content }) =>
+  const [portada, ...resto] = posts.map(({ slug, data, content }) =>
     renderBlogCard({ slug, data, content, headingLevel: 2 })
-  ).join('\n\n          ');
+  );
 
   const paginationHTML = totalPages > 1 ? `
         <nav class="pagination" aria-label="Paginación del blog">
@@ -618,6 +626,7 @@ function renderBlogList(posts, pageNum, totalPages, tagList = [], activeTag = nu
             : `<span class="pagination__item pagination__item--disabled" aria-hidden="true">Siguiente →</span>`}
         </nav>` : '';
 
+  const tintaPortada = activeTag ? TINTAS[(tagList.findIndex(t => t.slug === activeTag.slug) + 1) % TINTAS.length] : TINTAS[0];
   const heroLabel    = activeTag ? 'Etiqueta del blog' : 'Nuestro blog';
   const heroTitle    = activeTag ? activeTag.name : 'Lo que vamos aprendiendo';
   const heroSubtitle = activeTag
@@ -667,24 +676,22 @@ ${commonHead({
 
   <main id="main">
 
-    <!-- HERO -->
-    <section class="ar-hero in-hero in-hero--blog in-hero--cartas" id="hero" data-nav="claro" aria-labelledby="blog-hero-title">
-      <div class="ar-hero__grid" aria-hidden="true"></div>
-      <div class="ar-wrap ar-hero__in">
+    <!-- PORTADA: a una tinta, con el artículo más reciente impreso en ella -->
+    <section class="bl-portada ${tintaPortada}" id="hero" data-nav="${tintaPortada === 'tinta-navy' ? 'oscuro' : 'tinta'}" aria-labelledby="blog-hero-title">
+      <div class="ar-wrap">
         ${breadcrumbHTML}
-        <p class="ar-hero__kick">${escapeHTML(heroLabel)}</p>
-        <h1 id="blog-hero-title" class="ar-hero__title in-hero__title in-hero__title--linea">${escapeHTML(heroTitle)}</h1>
-        <p class="ar-hero__sub">${heroSubtitle}</p>
-        ${renderTagBar(tagList, activeTag)}
-        <!-- Los artículos son las cartas del hero; los tres primeros se ven al entrar -->
-        <div class="blog-grid in-baraja">
-          ${cards.replace(/loading="lazy"/g, (m, pos) => cards.slice(0, pos).split('loading="lazy"').length <= 3 ? 'loading="eager"' : m)}
-        </div>
+        <h1 id="blog-hero-title" class="bl-portada__titulo${heroTitle.length > 26 ? ' bl-portada__titulo--largo' : ''}">${escapeHTML(heroTitle)}</h1>
+        <p class="bl-portada__sub">${heroSubtitle}</p>
+        ${portada.replace('loading="lazy"', 'loading="eager" fetchpriority="high"').replace(/tinta-\w+/, tintaPortada)}
       </div>
     </section>
 
-    <div class="section">
-      <div class="container">
+    <div class="bl-numero">
+      <div class="ar-wrap">
+        ${renderTagBar(tagList, activeTag)}
+        ${resto.length ? `<div class="bl-paginas">
+          ${resto.join('\n\n          ')}
+        </div>` : ''}
 
         ${paginationHTML}
 
@@ -887,6 +894,8 @@ if (posts.length === 0) {
   console.log('Todos los posts marcados draft. No se generó nada.');
   process.exit(0);
 }
+
+const ordenTinta = posts.map(p => p.slug).reverse();
 
 // Limpiar listados anteriores (page/, tag/) para no dejar huérfanos
 if (existsSync(PAGE_OUT)) rmSync(PAGE_OUT, { recursive: true, force: true });

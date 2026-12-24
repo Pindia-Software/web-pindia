@@ -36,10 +36,10 @@
   <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 
   <!-- Critical CSS (tokens + base + responsive merged, minified) -->
-  <link rel="stylesheet" href="/css/styles.min.css?v=20261225a">
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261225b">
   <!-- Páginas interiores: mismas piezas que la home (home.css) y su capa propia -->
-  <link rel="stylesheet" href="/css/home.css?v=20261225a">
-  <link rel="stylesheet" href="/css/internas.css?v=20261225a">
+  <link rel="stylesheet" href="/css/home.css?v=20261225b">
+  <link rel="stylesheet" href="/css/internas.css?v=20261225b">
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="Blog Pindia Software" href="/blog/rss.xml">
@@ -75,10 +75,11 @@
       </div>
       <div class="pn-menu__principal">
         <nav class="pn-menu__enlaces" aria-label="Navegación principal">
-          <a href="/servicios/" style="--i:0">Servicios</a>
-          <a href="/proyectos/" style="--i:1">Proyectos</a>
-          <a href="/blog/" style="--i:2" aria-current="page">Blog</a>
-          <a href="/contacto/" style="--i:3">Contacto</a>
+          <a href="/" style="--i:0">Inicio</a>
+          <a href="/servicios/" style="--i:1">Servicios</a>
+          <a href="/proyectos/" style="--i:2">Proyectos</a>
+          <a href="/blog/" style="--i:3" aria-current="page">Blog</a>
+          <a href="/contacto/" style="--i:4">Contacto</a>
         </nav>
         <nav class="pn-menu__legal" aria-label="Legal">
           <a href="/aviso-legal/">Aviso legal</a>
@@ -91,10 +92,9 @@
 
   <main id="main">
 
-    <!-- HERO -->
-    <section class="ar-hero in-hero in-hero--blog in-hero--cartas" id="hero" data-nav="claro" aria-labelledby="blog-hero-title">
-      <div class="ar-hero__grid" aria-hidden="true"></div>
-      <div class="ar-wrap ar-hero__in">
+    <!-- PORTADA: a una tinta, con el artículo más reciente impreso en ella -->
+    <section class="bl-portada tinta-navy" id="hero" data-nav="oscuro" aria-labelledby="blog-hero-title">
+      <div class="ar-wrap">
         
     <nav class="in-migas" aria-label="Ruta de navegación">
         <ol>
@@ -105,28 +105,12 @@
           <li><span aria-current="page">Negocio &amp; Estrategia Digital · página 2</span></li>
         </ol>
     </nav>
-        <p class="ar-hero__kick">Etiqueta del blog</p>
-        <h1 id="blog-hero-title" class="ar-hero__title in-hero__title in-hero__title--linea">Negocio &amp; Estrategia Digital</h1>
-        <p class="ar-hero__sub">Artículos sobre <strong>Negocio &amp; Estrategia Digital</strong> (20 artículos).</p>
-        
-    <nav class="blog-filters" aria-label="Filtrar por etiqueta">
-      <div class="container">
-        <div class="blog-filters__list" role="list">
-          <span role="listitem"><a class="blog-filter" href="/blog/">Todos</a></span>
-          <span role="listitem"><a class="blog-filter" href="/blog/tag/diseno-desarrollo-web/">Diseño &amp; Desarrollo Web <span class="blog-filter__count" aria-label="(20 artículos)">20</span></a></span>
-          <span role="listitem"><a class="blog-filter is-active" href="/blog/tag/negocio-estrategia-digital/" aria-current="page">Negocio &amp; Estrategia Digital <span class="blog-filter__count" aria-label="(20 artículos)">20</span></a></span>
-          <span role="listitem"><a class="blog-filter" href="/blog/tag/general/">General <span class="blog-filter__count" aria-label="(4 artículos)">4</span></a></span>
-          <span role="listitem"><a class="blog-filter" href="/blog/tag/seo-crecimiento/">SEO &amp; Crecimiento <span class="blog-filter__count" aria-label="(4 artículos)">4</span></a></span>
-          <span role="listitem"><a class="blog-filter" href="/blog/tag/cumplimiento-accesibilidad/">Cumplimiento &amp; Accesibilidad <span class="blog-filter__count" aria-label="(3 artículos)">3</span></a></span>
-        </div>
-      </div>
-    </nav>
-        <!-- Los artículos son las cartas del hero; los tres primeros se ven al entrar -->
-        <div class="blog-grid in-baraja">
-          <article class="blog-card">
+        <h1 id="blog-hero-title" class="bl-portada__titulo bl-portada__titulo--largo">Negocio &amp; Estrategia Digital</h1>
+        <p class="bl-portada__sub">Artículos sobre <strong>Negocio &amp; Estrategia Digital</strong> (20 artículos).</p>
+        <article class="blog-card tinta-navy">
             
             <a href="/blog/posts/precio-tienda-online/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/precio-tienda-online/portada.webp" alt="Dueño de un pequeño comercio consultando pedidos en el portátil junto a cajas preparadas" class="blog-card__cover" loading="eager" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/precio-tienda-online/portada.webp" alt="Dueño de un pequeño comercio consultando pedidos en el portátil junto a cajas preparadas" class="blog-card__cover" loading="eager" fetchpriority="high" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -144,11 +128,29 @@
               </a>
             </div>
           </article>
+      </div>
+    </section>
 
-          <article class="blog-card">
+    <div class="bl-numero">
+      <div class="ar-wrap">
+        
+    <nav class="blog-filters" aria-label="Filtrar por etiqueta">
+      <div class="container">
+        <div class="blog-filters__list" role="list">
+          <span role="listitem"><a class="blog-filter" href="/blog/">Todos</a></span>
+          <span role="listitem"><a class="blog-filter" href="/blog/tag/diseno-desarrollo-web/">Diseño &amp; Desarrollo Web <span class="blog-filter__count" aria-label="(20 artículos)">20</span></a></span>
+          <span role="listitem"><a class="blog-filter is-active" href="/blog/tag/negocio-estrategia-digital/" aria-current="page">Negocio &amp; Estrategia Digital <span class="blog-filter__count" aria-label="(20 artículos)">20</span></a></span>
+          <span role="listitem"><a class="blog-filter" href="/blog/tag/general/">General <span class="blog-filter__count" aria-label="(4 artículos)">4</span></a></span>
+          <span role="listitem"><a class="blog-filter" href="/blog/tag/seo-crecimiento/">SEO &amp; Crecimiento <span class="blog-filter__count" aria-label="(4 artículos)">4</span></a></span>
+          <span role="listitem"><a class="blog-filter" href="/blog/tag/cumplimiento-accesibilidad/">Cumplimiento &amp; Accesibilidad <span class="blog-filter__count" aria-label="(3 artículos)">3</span></a></span>
+        </div>
+      </div>
+    </nav>
+        <div class="bl-paginas">
+          <article class="blog-card tinta-coral">
             
             <a href="/blog/posts/wordpress-vs-desarrollo-medida-cantabria/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/portada.webp" alt="Desarrollador programando con varios monitores en una oficina luminosa" class="blog-card__cover" loading="eager" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/wordpress-vs-desarrollo-medida-cantabria/portada.webp" alt="Desarrollador programando con varios monitores en una oficina luminosa" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -167,10 +169,10 @@
             </div>
           </article>
 
-          <article class="blog-card">
+          <article class="blog-card tinta-arena">
             
             <a href="/blog/posts/app-nativa-hibrida-web/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
-              <img src="/assets/img/blog/app-nativa-hibrida-web/portada.webp" alt="Diseñador probando una aplicación en el móvil junto a los bocetos de la interfaz" class="blog-card__cover" loading="eager" decoding="async" width="800" height="450">
+              <img src="/assets/img/blog/app-nativa-hibrida-web/portada.webp" alt="Diseñador probando una aplicación en el móvil junto a los bocetos de la interfaz" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
             </a>
             <div class="blog-card__body">
               <div class="blog-card__date">
@@ -189,7 +191,7 @@
             </div>
           </article>
 
-          <article class="blog-card">
+          <article class="blog-card tinta-navy">
             
             <a href="/blog/posts/cuanto-cuesta-hacer-una-app/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
               <img src="/assets/img/blog/cuanto-cuesta-hacer-una-app/portada.webp" alt="Móvil y tableta sobre una mesa con bocetos de las pantallas de una aplicación" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
@@ -211,7 +213,7 @@
             </div>
           </article>
 
-          <article class="blog-card">
+          <article class="blog-card tinta-turquesa">
             
             <a href="/blog/posts/erp-a-medida/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
               <img src="/assets/img/blog/erp-a-medida/portada.webp" alt="Gestión de stock con una tableta en un almacén con estanterías y cajas" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
@@ -233,7 +235,7 @@
             </div>
           </article>
 
-          <article class="blog-card">
+          <article class="blog-card tinta-coral">
             
             <a href="/blog/posts/diseno-web-profesional/" class="blog-card__cover-link" tabindex="-1" aria-hidden="true">
               <img src="/assets/img/blog/diseno-web-profesional/portada.webp" alt="Diseñador revisando las pantallas de una web en el portátil" class="blog-card__cover" loading="lazy" decoding="async" width="800" height="450">
@@ -255,11 +257,6 @@
             </div>
           </article>
         </div>
-      </div>
-    </section>
-
-    <div class="section">
-      <div class="container">
 
         
         <nav class="pagination" aria-label="Paginación del blog">
@@ -552,9 +549,9 @@
   </div>
 
   <!-- JS (minified) -->
-  <script src="/js/main.min.js?v=20261225a" defer></script>
-  <script src="/js/home.js?v=20261225a" defer></script>
-  <script src="/js/internas.js?v=20261225a" defer></script>
+  <script src="/js/main.min.js?v=20261225b" defer></script>
+  <script src="/js/home.js?v=20261225b" defer></script>
+  <script src="/js/internas.js?v=20261225b" defer></script>
 
 </body>
 </html>

@@ -5016,6 +5016,8 @@ main > section:first-child .section__label { color: var(--turquesa); }
 .pn__toggle[aria-expanded="true"] span:nth-child(2) { transform: translateY(-7.5px) rotate(-45deg); }
 /* Sobre la banda coral del hero el naranja no contrasta: main.js la pinta blanca. */
 .pn__toggle--blanco { color: #fff; }
+.pn__toggle--tinta:not([aria-expanded="true"]) { color: #000; }
+body:not(:has(.pn-menu.is-abierto)) .pn.es-tinta .pn__logo img { content: url(/assets/icons/logo-nav-tinta.svg); }
 
 /* ── Menú a pantalla completa ──────────────────────── */
 .pn-menu {

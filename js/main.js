@@ -146,6 +146,12 @@
   function revisar() {
     pendiente = false;
     barra.classList.toggle('es-claro', fondoClaro());
+    /* Portadas del blog: logo y botón en negro, como impresos a una tinta */
+    const capa = document.elementsFromPoint(innerWidth / 2, logo.offsetTop + logo.offsetHeight / 2)
+      .find(e => !barra.contains(e) && !menu.contains(e) && e !== toggle);
+    const tinta = !!(capa && capa.closest('[data-nav="tinta"]'));
+    barra.classList.toggle('es-tinta', tinta);
+    toggle.classList.toggle('pn__toggle--tinta', tinta);
     toggle.classList.toggle('pn__toggle--blanco', sobreBandaCoral());
   }
   const alScroll = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(revisar); } };
@@ -159,7 +165,7 @@
   /* Se mide con la sección siguiente: en móvil el hero es sticky y su
      offsetTop cambia al bajar. */
   const trasHero = heroHome && heroHome.nextElementSibling;
-  const umbral = () => trasHero && !heroHome.matches('.in-hero--cartas')
+  const umbral = () => trasHero
     ? Math.max(40, trasHero.offsetTop - window.innerHeight)
     : 40;
   const cristal = () => barra.classList.toggle('is-cristal', window.scrollY > umbral());

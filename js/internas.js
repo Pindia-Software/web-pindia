@@ -5,17 +5,15 @@
 
   /* Paso del hero al contenido: al bajar un 20 % de pantalla cambia todo el
      fondo de golpe y el contenido entra con un fundido (css/internas.css). */
-  const hero = document.querySelector('.in-hero:not(.in-hero--legal)');
+  const hero = document.querySelector('.in-hero:not(.in-hero--legal), .bl-portada');
   const tras = hero && hero.nextElementSibling;
   if (tras) {
     hero.classList.add('is-paso');
-    const aNegro = tras.matches('.in-paneles');
     const navHero = hero.dataset.nav;
     const intro = tras.matches('.in-intro');
     const paso = () => {
       const si = scrollY > innerHeight * 0.2;
-      hero.classList.toggle(aNegro ? 'is-negro' : 'is-claro', si);
-      if (aNegro) return;
+      hero.classList.toggle('is-claro', si);
       hero.dataset.nav = si ? 'claro' : navHero;
       /* La cabecera lleva velo sobre blanco, y no sobre el círculo coral ya
          abierto (en móvil lo está desde el principio) */
@@ -36,6 +34,7 @@
   const clamp = (v) => Math.min(1, Math.max(0, v));
   const escenas = [...document.querySelectorAll('.in-escena')];
   const titulares = [...document.querySelectorAll('.section .section__headline, .cta-final__title')];
+  const paneles = [...document.querySelectorAll('.in-panel')];
   if (!escenas.length && !titulares.length) return;
   let pend = false;
   const pintar = () => {
@@ -47,6 +46,8 @@
       if (r.bottom < 0 || r.top > vh) return;
       e.style.setProperty('--p', clamp(r.height > vh ? (vh * 0.35 - r.top) / (r.height - vh * 0.9) : (vh - r.top) / (vh * 0.7) - 0.3).toFixed(3));
     });
+    /* Carteles de servicios: el objeto sube a su sitio mientras entra */
+    paneles.forEach(e => e.style.setProperty('--p', clamp(1 - e.getBoundingClientRect().top / vh).toFixed(3)));
     /* Titulares gigantes: crecen al entrar, como «qué hacemos» en la home */
     titulares.forEach(t => {
       const r = t.parentElement.getBoundingClientRect();
