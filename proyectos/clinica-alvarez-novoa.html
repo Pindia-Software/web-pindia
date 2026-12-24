@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Clínica Álvarez-Nóvoa: web de odontología en Santander | Pindia Software</title>
+  <meta name="description" content="Rediseño editorial de la web de la Clínica Dental Álvarez-Nóvoa, odontología en Santander desde 1986: especialidades, equipo médico, diagnóstico digital, blog y cero cookies.">
+  <link rel="canonical" href="https://pindia.es/proyectos/clinica-alvarez-novoa">
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="article">
+  <meta property="og:title"       content="Caso de éxito: Clínica Álvarez-Nóvoa | Pindia Software">
+  <meta property="og:description" content="Rediseño editorial para una clínica dental de Santander con 40 años de historia: especialidades, equipo, diagnóstico digital, blog de 40 artículos y cero cookies.">
+  <meta property="og:image"       content="https://pindia.es/assets/img/case-alvarez-novoa/og.webp">
+  <meta property="og:url"         content="https://pindia.es/proyectos/clinica-alvarez-novoa">
+  <meta property="og:locale"      content="es_ES">
+  <meta property="og:site_name"   content="Pindia Software">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Caso de éxito: Clínica Álvarez-Nóvoa | Pindia Software">
+  <meta name="twitter:description" content="Web de odontología para la Clínica Álvarez-Nóvoa (Santander): dirección editorial, diagnóstico digital, blog y cero cookies.">
+  <meta name="twitter:image"       content="https://pindia.es/assets/img/case-alvarez-novoa/og.webp">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon.svg">
+  <link rel="icon" type="image/png" href="/assets/favicons/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/favicons/favicon.png">
+  <link rel="manifest"         href="/manifest.webmanifest">
+  <meta name="theme-color"     content="#03253b">
+
+  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+
+  <!-- Critical CSS (tokens + base + responsive merged, minified) -->
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261224c">
+
+  <!-- Estilos específicos de la página de caso de éxito -->
+  <style>
+    .case-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: var(--sp-6);
+      padding: var(--sp-6) var(--sp-8);
+      margin-top: var(--sp-8);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius:var(--r-md);
+    }
+    .case-meta__item { display: flex; flex-direction: column; gap: 4px; }
+    .case-meta__label {
+      font-size: var(--text-xs);
+      font-weight: var(--w-md);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-3);
+    }
+    .case-meta__value {
+      font-size: var(--text-base);
+      font-weight: var(--w-md);
+      color: var(--text-1);
+    }
+    .case-meta__value a { color: var(--orange-h); text-decoration: underline; text-underline-offset: 3px; }
+    .case-meta__value a:hover { text-decoration: underline; }
+
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: var(--sp-6) 0 0;
+      display: grid;
+      gap: var(--sp-3);
+    }
+    .check-list li {
+      display: flex;
+      gap: var(--sp-3);
+      align-items: flex-start;
+      color: var(--text-2);
+      font-size: var(--text-base);
+      line-height: var(--lh-base);
+    }
+    .check-list li::before {
+      content: "";
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      background: rgba(229 86 63 / 0.15);
+      border-radius: 50%;
+      background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e5563f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+      background-size: 12px 12px;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    /* Capturas del sitio */
+    .shot {
+      margin: 0;
+      border: 1px solid var(--border);
+      border-radius:var(--r-img);
+      overflow: hidden;
+      background: var(--bg-card);
+    }
+    .shot img { display: block; width: 100%; height: auto; }
+    .shot figcaption {
+      padding: var(--sp-3) var(--sp-5);
+      font-size: var(--text-sm);
+      color: var(--text-3);
+      border-top: 1px solid var(--border);
+    }
+    .mock-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--sp-6);
+      margin-top: var(--sp-10);
+    }
+    @media (min-width: 880px) { .mock-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    /* Chips de stack y etiquetas */
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--sp-3);
+      margin-top: var(--sp-6);
+    }
+    .chip-row .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      padding: .45rem 1rem;
+      border-radius: var(--r-full);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      font-size: var(--text-sm);
+      font-weight: var(--w-md);
+      color: var(--text-2);
+    }
+    .chip-row .chip--accent {
+      background: rgba(229 86 63 / 0.08);
+      color: var(--accent);
+      border-color: rgba(229 86 63 / 0.25);
+    }
+  </style>
+
+  <!-- Schema: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Inicio",    "item": "https://pindia.es/" },
+      { "@type": "ListItem", "position": 2, "name": "Proyectos", "item": "https://pindia.es/proyectos/" },
+      { "@type": "ListItem", "position": 3, "name": "Clínica Álvarez-Nóvoa", "item": "https://pindia.es/proyectos/clinica-alvarez-novoa" }
+    ]
+  }
+  </script>
+
+  <!-- Schema: CreativeWork (caso de éxito) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Clínica Dental Álvarez-Nóvoa: web de odontología en Santander",
+    "description": "Diseño y desarrollo de la nueva web de la Clínica Dental Álvarez-Nóvoa, clínica de odontología en Santander fundada en 1986 y hoy en su segunda generación: dirección editorial de aire documental, especialidades, equipo médico, método, diagnóstico digital con escáner intraoral 3Shape, blog de 40 artículos orientado a SEO, redirecciones 301 para conservar el posicionamiento, cero cookies y cabeceras de seguridad con CSP estricta.",
+    "url": "https://pindia.es/proyectos/clinica-alvarez-novoa",
+    "image": "https://pindia.es/assets/img/case-alvarez-novoa/og.webp",
+    "author":  { "@id": "https://pindia.es/#organization" },
+    "creator": { "@id": "https://pindia.es/#organization" },
+    "datePublished": "2026-12-24",
+    "inLanguage": "es-ES",
+    "keywords": "diseño web, desarrollo web, web para clínica dental, odontología, SEO local, blog, Santander, Cantabria",
+    "about": [
+      "Diseño web", "Desarrollo web", "Odontología", "Clínica dental", "SEO", "Santander"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Skip link (accesibilidad) -->
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ============================================================
+       NAVEGACIÓN
+  ============================================================ -->
+  <header class="pn" data-pn role="banner">
+    <div class="pn-desenfoque" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="pn__bar">
+      <a class="pn__logo" href="/" aria-label="Pindia Software, inicio">
+        <img class="pn__logo-claro" src="/assets/icons/logo-nav.svg" alt="" width="140" height="56" loading="eager" fetchpriority="high">
+      </a>
+    </div>
+  </header>
+  <button class="pn__toggle" type="button" aria-expanded="false" aria-controls="pn-menu" aria-label="Abrir menú">
+    <span></span><span></span>
+  </button>
+
+  <!-- Menú a pantalla completa -->
+  <div class="pn-menu" id="pn-menu" role="dialog" aria-modal="true" aria-label="Menú">
+    <div class="pn-menu__inner">
+      <div class="pn-menu__info">
+        <p class="pn-menu__frase">Estamos en <em>Cantabria</em> y trabajamos con empresas de toda España.</p>
+        <div class="pn-menu__contacto">
+          <a href="tel:+34679551518">679 55 15 18</a>
+          <a href="mailto:info@pindia.es">info@pindia.es</a>
+        </div>
+      </div>
+      <div class="pn-menu__principal">
+        <nav class="pn-menu__enlaces" aria-label="Navegación principal">
+          <a href="/servicios/" style="--i:0">Servicios</a>
+          <a href="/proyectos/" style="--i:1" aria-current="page">Proyectos</a>
+          <a href="/blog/" style="--i:2">Blog</a>
+          <a href="/contacto/" style="--i:3">Contacto</a>
+        </nav>
+        <nav class="pn-menu__legal" aria-label="Legal">
+          <a href="/aviso-legal/">Aviso legal</a>
+          <a href="/politica-privacidad/">Privacidad</a>
+          <a href="/politica-cookies/">Cookies</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAIN
+  ============================================================ -->
+  <main id="main">
+
+    <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
+    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
+      <div class="container">
+        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
+          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
+            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
+            <li aria-hidden="true" style="color:var(--text-4)">/</li>
+            <li><a href="/proyectos/" style="color:var(--text-3);text-decoration:none;">Proyectos</a></li>
+            <li aria-hidden="true" style="color:var(--text-4)">/</li>
+            <li style="color:var(--text-1)">Clínica Álvarez-Nóvoa</li>
+          </ol>
+        </nav>
+
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">Caso de éxito · Odontología</span>
+          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
+            40 años <span class="text-accent">cuidando sonrisas</span>. Toda una vida avanzando en odontología.
+          </h1>
+          <p class="section__sub">
+            Especialistas en periodoncia, implantes y estética dental. Primero diagnosticar con rigor y conservar siempre que sea posible. Para una clínica fundada en 1986, hicimos el <a href="/servicios/diseno-web" style="color:var(--orange-h);text-decoration:underline;text-underline-offset:3px;">diseño y desarrollo web a medida en Santander</a>: diseño, desarrollo, SEO y blog, con una dirección editorial a la altura de sus 40 años de historia.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+            <a href="/contacto/" class="btn btn--primary btn--lg">Quiero algo así</a>
+            <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver más proyectos</a>
+          </div>
+        </div>
+
+        <div class="case-meta" data-reveal>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Cliente</span>
+            <span class="case-meta__value">Clínica Dental Álvarez-Nóvoa</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Sector</span>
+            <span class="case-meta__value">Odontología · Clínica dental</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Ubicación</span>
+            <span class="case-meta__value">Santander, Cantabria</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Año</span>
+            <span class="case-meta__value">2026</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Servicios</span>
+            <span class="case-meta__value">Diseño · Desarrollo · SEO · Blog</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">URL</span>
+            <span class="case-meta__value">En desarrollo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HERO VISUAL ───────────────────────────────────────── -->
+    <section class="section section--alt" aria-label="Interior de la clínica">
+      <div class="container">
+        <figure class="shot" data-reveal>
+          <img src="/assets/img/case-alvarez-novoa/hero.webp" width="1280" height="720" alt="Interior de la Clínica Dental Álvarez-Nóvoa en Santander" loading="lazy" decoding="async">
+          <figcaption>El interior de la clínica, en un fotograma del vídeo real que abre la home.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ── EL RETO ───────────────────────────────────────────── -->
+    <section class="section" aria-labelledby="reto-title">
+      <div class="container">
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">El reto</span>
+          <h2 id="reto-title" class="section__headline">Una web <span class="text-accent">a la altura</span> de 40 años</h2>
+          <p class="section__sub">
+            La Clínica Dental Álvarez-Nóvoa abrió en 1986 y hoy la lleva la segunda generación de la familia (el Dr. Juan Pablo Álvarez-Nóvoa y las Dras. Carmen y Marta). Cuatro décadas de consulta, formación y tecnología que su web anterior no contaba: una presencia anticuada, muy lejos del nivel de la clínica. El reto era construir una web a la altura de esos 40 años, sin perder el posicionamiento que ya tenían ganado en Google.
+          </p>
+          <p style="color:var(--text-2);line-height:var(--lh-base);margin-top:var(--sp-4)">
+            Cuatro objetivos guiaron el proyecto:
+          </p>
+          <ul class="check-list">
+            <li><strong>Contar 40 años de historia:</strong> una clínica familiar nacida en 1986, hoy en su segunda generación, con el prestigio que eso da.</li>
+            <li><strong>Dirección editorial, no plantilla:</strong> una web que se lee como un reportaje, con tipografía de autor (Newsreader para los titulares y Manrope para el texto).</li>
+            <li><strong>Conservar el SEO:</strong> mantener los slugs antiguos y mapear las redirecciones 301 desde el WordPress anterior para no perder el posicionamiento.</li>
+            <li><strong>Cero cookies por diseño:</strong> sin banner, con cabeceras de seguridad y una política de contenidos (CSP) estricta.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EL DISEÑO ─────────────────────────────────────────── -->
+    <section class="section section--alt" aria-labelledby="diseno-title">
+      <div class="container">
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">Solución · Dirección de diseño</span>
+          <h2 id="diseno-title" class="section__headline">Odontología de autor, con aire <span class="text-accent">de documental</span></h2>
+          <p class="section__sub">
+            Elegimos una dirección editorial de aire documental contemporáneo: fotografía real de la clínica, mucho aire y una tipografía con carácter (Newsreader en los titulares, Manrope en el texto). La home abre con un vídeo real de la clínica, no con un banco de imágenes.
+          </p>
+          <p style="color:var(--text-2);line-height:var(--lh-base);margin-top:var(--sp-4)">
+            El resultado respira calma y rigor, los dos valores con los que trabaja el equipo: primero diagnosticar, y conservar el diente siempre que sea posible. Una web que no parece de clínica dental de catálogo, porque la clínica tampoco lo es.
+          </p>
+        </div>
+        <figure class="shot" data-reveal style="max-width:720px;margin-top:var(--sp-10);margin-left:auto;margin-right:auto">
+          <img src="/assets/img/case-alvarez-novoa/equipo.webp" width="1600" height="1600" alt="Equipo de la Clínica Dental Álvarez-Nóvoa" loading="lazy" decoding="async">
+          <figcaption>El equipo que lleva hoy la clínica, segunda generación de la familia Álvarez-Nóvoa.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ── LO QUE CONSTRUIMOS ────────────────────────────────── -->
+    <section class="section" aria-labelledby="construimos-title">
+      <div class="container">
+
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">Solución · Lo que construimos</span>
+          <h2 id="construimos-title" class="section__headline">Seis piezas que sostienen la web</h2>
+          <p class="section__sub">
+            La web no parte de una plantilla rellena con texto. Cada pieza responde a cómo trabaja la clínica y a cómo busca un paciente antes de pedir cita.
+          </p>
+        </div>
+
+        <div class="especialidades__grid especialidades__grid--3" data-reveal-group>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3z"/></svg>
+            </div>
+            <h3 class="service-card__title">Especialidades al frente</h3>
+            <p class="service-card__desc">Las especialidades de la clínica, con periodoncia, implantes y estética dental al frente, explicadas en un lenguaje claro y sin tecnicismos de más. El paciente entiende qué se hace y por qué.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="service-card__title">Historia y equipo médico</h3>
+            <p class="service-card__desc">La historia de la clínica desde 1986 y el equipo que la lleva hoy, la segunda generación de la familia. Poner cara y trayectoria a quien te va a tratar genera la confianza que vende una clínica.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+            </div>
+            <h3 class="service-card__title">Un método en tres pasos</h3>
+            <p class="service-card__desc">El recorrido del paciente explicado en tres pasos, del diagnóstico al tratamiento y el seguimiento. Deja claro cómo trabaja la clínica antes incluso de pedir la primera cita.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12"/></svg>
+            </div>
+            <h3 class="service-card__title">Diagnóstico digital</h3>
+            <p class="service-card__desc">La clínica diagnostica con un escáner intraoral 3Shape, sin pastas ni moldes. La web lo cuenta como lo que es, una ventaja real para el paciente, con la tecnología a la vista.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <h3 class="service-card__title">Un blog de 40 artículos</h3>
+            <p class="service-card__desc">Cuarenta artículos orientados a las búsquedas reales de los pacientes, de la periodoncia a los implantes. El blog es el motor de SEO de la clínica y buena parte de la razón por la que la encuentran en Google.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+            </div>
+            <h3 class="service-card__title">Sin perder posicionamiento</h3>
+            <p class="service-card__desc">Conservamos los slugs antiguos y mapeamos las redirecciones 301 desde el WordPress anterior. El contenido y los enlaces de antes no se tiran a la basura: el posicionamiento viaja intacto a la web nueva.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── GALERÍA ───────────────────────────────────────────── -->
+    <section class="section section--alt" aria-label="Fotografías de la clínica">
+      <div class="container">
+
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">La clínica, por dentro</span>
+          <h2 class="section__headline">Fotografía real, de principio a fin</h2>
+          <p class="section__sub">
+            Ni stock ni renders: la web se construye con fotografía de la clínica, su gente y su tecnología. Es lo que separa una web que parece de verdad de otra que parece de plantilla.
+          </p>
+        </div>
+
+        <div class="mock-grid" data-reveal-group>
+          <figure class="shot">
+            <img src="/assets/img/case-alvarez-novoa/quirofano.webp" width="1600" height="1600" alt="Equipo médico de la Clínica Álvarez-Nóvoa en el gabinete" loading="lazy" decoding="async">
+            <figcaption>El equipo médico en el gabinete</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="/assets/img/case-alvarez-novoa/escaner.webp" width="1600" height="1600" alt="Diagnóstico digital con escáner intraoral 3Shape" loading="lazy" decoding="async">
+            <figcaption>Diagnóstico digital con escáner intraoral 3Shape</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="/assets/img/case-alvarez-novoa/sala.webp" width="1600" height="1600" alt="Sala de tratamiento de la Clínica Álvarez-Nóvoa" loading="lazy" decoding="async">
+            <figcaption>Una de las salas de tratamiento</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── STACK TECNOLÓGICO ─────────────────────────────────── -->
+    <section class="section" aria-labelledby="stack-title">
+      <div class="container">
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">Stack tecnológico</span>
+          <h2 id="stack-title" class="section__headline">HTML a medida, servido por Cloudflare</h2>
+          <p class="section__sub">
+            La web está escrita a mano, sin framework ni gestor de contenidos: HTML, CSS y JavaScript, con un sistema de build en Node que compila las páginas desde partials y el blog desde Markdown, y minifica el CSS y el JavaScript. Se sirve como static assets en Cloudflare Workers, con las fuentes autoalojadas, cero cookies y una política de seguridad de contenidos estricta.
+          </p>
+          <div class="chip-row">
+            <span class="chip chip--accent">HTML/CSS/JS a medida</span>
+            <span class="chip">Build en Node</span>
+            <span class="chip">Blog en Markdown</span>
+            <span class="chip">Cloudflare Workers</span>
+            <span class="chip">CSP estricta</span>
+            <span class="chip">Sin cookies</span>
+            <span class="chip">Redirecciones 301</span>
+            <span class="chip">Fuentes propias · woff2</span>
+            <span class="chip">Imágenes WebP</span>
+            <span class="chip">Schema.org</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ETIQUETAS ─────────────────────────────────────────── -->
+    <section class="section section--alt" aria-labelledby="tags-title">
+      <div class="container">
+        <div data-reveal style="max-width:820px">
+          <h2 id="tags-title" class="section__label" style="margin-bottom:var(--sp-4)">Etiquetas del proyecto</h2>
+          <div class="chip-row" style="margin-top:0">
+            <span class="chip">Diseño web</span>
+            <span class="chip">Desarrollo web</span>
+            <span class="chip">Web para clínica dental</span>
+            <span class="chip">Odontología</span>
+            <span class="chip">SEO</span>
+            <span class="chip">Blog</span>
+          </div>
+          <p style="font-size:var(--text-sm);color:var(--text-3);margin-top:var(--sp-8)">
+            Diseño, desarrollo, SEO y blog: Pindia Software. Fotografía, vídeo y marca: aportados por la Clínica Dental Álvarez-Nóvoa.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA FINAL ─────────────────────────────────────────── -->
+    <section class="cta-final" aria-labelledby="cta-title">
+      <div class="container" style="position:relative;z-index:1">
+        <p class="cta-final__label" data-reveal>¿Tu clínica necesita una web a la altura de tu trabajo?</p>
+        <h2 id="cta-title" class="cta-final__title" data-reveal>
+          Hagamos tu próximo<br>caso de éxito.
+        </h2>
+        <p class="cta-final__sub" data-reveal>
+          Así trabajamos el <a href="/servicios/diseno-web" style="color:var(--orange-h);text-decoration:underline;text-underline-offset:3px;">diseño web a medida en Santander</a>. Presupuesto personalizado en menos de 48 horas, sin compromiso y sin letra pequeña.
+        </p>
+        <div data-reveal style="display:flex;flex-wrap:wrap;gap:var(--sp-4);justify-content:center">
+          <a href="/contacto/" class="btn btn--primary btn--lg">Solicitar presupuesto gratuito</a>
+          <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver más proyectos</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <img src="/assets/icons/logo-nav.svg" alt="Pindia Software" class="footer__logo" width="120" height="48" loading="lazy">
+          <p>Agencia de software a medida y diseño web en Santander. Construimos tu presencia digital desde Cantabria para toda España.</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Servicios">
+          <h3>Servicios</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="/servicios/desarrollo-software">Desarrollo software</a></li>
+            <li><a href="/servicios/diseno-web">Diseño web</a></li>
+            <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
+            <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+            <li><a href="/servicios/apps-mobile-api">Apps móviles</a></li>
+            <li><a href="/servicios/apps-mobile-api">APIs e integraciones</a></li>
+            <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Empresa">
+          <h3>Empresa</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="/proyectos/">Proyectos</a></li>
+            <li><a href="/trowelapp/">TrowelApp</a></li>
+            <li><a href="/trowelapp/">Trowel + KIT Digital</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/contacto/">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col footer__nap">
+          <h3>Contacto</h3>
+          <address>
+            <a href="tel:+34679551518" class="footer__nap-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+              +34 679 55 15 18
+            </a>
+            <a href="mailto:info@pindia.es" class="footer__nap-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              info@pindia.es
+            </a>
+            <a href="https://wa.me/34679551518" target="_blank" rel="noopener nofollow" class="footer__nap-item">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="color:var(--accent)"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp Business
+            </a>
+            <span class="footer__nap-item" style="cursor:default">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Calle Ramón Ramírez 5, 1º, 39100 Santa Cruz de Bezana</span>
+            </span>
+          </address>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2024 PINDIA SOFTWARE S.L. · CIF B67353748</p>
+        <nav class="footer__legal" aria-label="Páginas legales">
+          <a href="/aviso-legal/">Aviso legal</a>
+          <a href="/politica-privacidad/">Política de privacidad</a>
+          <a href="/politica-cookies/">Política de cookies</a>
+          <a href="#" data-cookie-settings>Preferencias de cookies</a>
+        </nav>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- WhatsApp: burbuja flotante + filtro de 2 pasos (qué necesita → dónde está).
+       Sin JS, la burbuja es un enlace directo a wa.me. main.js la convierte en panel. -->
+  <aside class="wa" aria-label="Contacto por WhatsApp" data-wa data-wa-phone="34679551518">
+    <div class="wa__panel" id="wa-panel" role="dialog" aria-labelledby="wa-title" hidden>
+      <div class="wa__head">
+        <span class="wa__avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </span>
+        <div class="wa__head-text">
+          <p class="wa__title" id="wa-title">Hablemos de tu web</p>
+          <p class="wa__subtitle">Diseño y desarrollo web a medida en Cantabria</p>
+        </div>
+        <button type="button" class="wa__close" data-wa-close aria-label="Cerrar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="wa__step" data-wa-step="1">
+        <p class="wa__question" id="wa-q1">¿Qué necesitas?</p>
+        <ul class="wa__options" role="list" aria-labelledby="wa-q1">
+          <li>
+            <button type="button" class="wa__option" data-wa-topic="tener una web a medida para mi empresa">
+              <span class="wa__option-title">Una web nueva a medida</span>
+              <span class="wa__option-desc">Diseñada y programada desde cero, sin plantillas</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="wa__option" data-wa-topic="rediseñar la web de mi empresa">
+              <span class="wa__option-title">Rediseñar mi web actual</span>
+              <span class="wa__option-desc">Más rápida, más clara y pensada para captar clientes</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="wa__option wa__option--minor" data-wa-topic="haceros una consulta">
+              <span class="wa__option-title">Otra consulta</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="wa__step" data-wa-step="2" hidden>
+        <p class="wa__question" id="wa-q2" tabindex="-1">¿Dónde está tu empresa?</p>
+        <ul class="wa__options" role="list" aria-labelledby="wa-q2">
+          <li>
+            <a class="wa__option" data-wa-place="Mi empresa está en Cantabria." href="https://wa.me/34679551518" target="_blank" rel="noopener nofollow">
+              <span class="wa__option-title">En Cantabria</span>
+              <span class="wa__option-desc">Santander, Torrelavega y alrededores. Podemos vernos en persona</span>
+            </a>
+          </li>
+          <li>
+            <a class="wa__option" data-wa-place="Mi empresa está fuera de Cantabria." href="https://wa.me/34679551518" target="_blank" rel="noopener nofollow">
+              <span class="wa__option-title">En otra provincia</span>
+              <span class="wa__option-desc">Trabajamos en remoto con toda España</span>
+            </a>
+          </li>
+        </ul>
+        <button type="button" class="wa__back" data-wa-back>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          Volver
+        </button>
+      </div>
+
+      <p class="wa__foot">Se abrirá WhatsApp con tu mensaje listo · <a href="tel:+34679551518">+34 679 55 15 18</a></p>
+    </div>
+
+    <a class="wa__toggle" href="https://wa.me/34679551518" target="_blank" rel="noopener nofollow" aria-label="Escríbenos por WhatsApp" data-wa-toggle>
+      <svg class="wa__icon-open" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <svg class="wa__icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </a>
+  </aside>
+
+  <!-- ============================================================
+       COOKIE BANNER
+  ============================================================ -->
+  <div
+    id="cookie-banner"
+    class="cookie-banner"
+    role="dialog"
+    aria-live="polite"
+    aria-labelledby="cookie-banner-title"
+    aria-describedby="cookie-banner-text">
+    <div class="cookie-banner__card">
+      <div class="cookie-banner__mascot" aria-hidden="true">
+        <img
+          src="/assets/img/cookie-mascot.webp"
+          alt=""
+          aria-hidden="true"
+          width="128"
+          height="128"
+          loading="lazy"
+          decoding="async">
+      </div>
+      <div class="cookie-banner__body">
+        <p class="cookie-banner__eyebrow">
+          <span class="cookie-banner__dot" aria-hidden="true"></span>
+          Cookies
+        </p>
+        <h2 id="cookie-banner-title" class="cookie-banner__title">
+          ¡Hola! Soy Pin <span aria-hidden="true">👋</span>
+        </h2>
+        <p id="cookie-banner-text" class="cookie-banner__text">
+          Utilizamos cookies para entender qué funciona y mejorar la web. Nada raro, nada vendido a terceros, tú decides. Detalles en la <a href="/politica-cookies/">política de cookies</a>.
+        </p>
+        <div class="cookie-banner__actions">
+          <button id="cookie-reject" type="button" class="btn btn--ghost cookie-banner__btn">Rechazar</button>
+          <button id="cookie-settings-open" type="button" class="btn btn--secondary cookie-banner__btn">Configurar</button>
+          <button id="cookie-accept" type="button" class="btn btn--primary cookie-banner__btn">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div
+    id="cookie-settings"
+    class="cookie-settings"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cookie-settings-title"
+    hidden>
+    <div class="cookie-settings__backdrop" data-cookie-close></div>
+
+    <div class="cookie-settings__panel" role="document">
+      <header class="cookie-settings__header">
+        <div class="cookie-settings__brand">
+          <span class="cookie-settings__mascot" aria-hidden="true">
+            <img src="/assets/img/cookie-mascot.webp" alt="" width="48" height="48" loading="lazy" decoding="async">
+          </span>
+          <div>
+            <p class="cookie-settings__eyebrow">Configuración</p>
+            <h2 id="cookie-settings-title" class="cookie-settings__title">Tus preferencias de cookies</h2>
+          </div>
+        </div>
+        <button type="button" class="cookie-settings__close" data-cookie-close aria-label="Cerrar configuración de cookies">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <div class="cookie-settings__body">
+        <p class="cookie-settings__intro">
+          Tú decides qué cookies activar. Las técnicas son imprescindibles para que la web funcione; el resto solo se cargan si das tu consentimiento. Más detalle en la <a href="/politica-cookies/" target="_blank" rel="noopener noreferrer">política de cookies</a>.
+        </p>
+
+        <section class="cookie-cat" data-cookie-cat="necessary">
+          <header class="cookie-cat__head">
+            <div class="cookie-cat__heading">
+              <h3 class="cookie-cat__title">Cookies técnicas</h3>
+              <span class="cookie-cat__badge cookie-cat__badge--required">Siempre activas</span>
+            </div>
+            <label class="cookie-toggle" aria-label="Cookies técnicas (siempre activas)">
+              <input type="checkbox" checked disabled>
+              <span class="cookie-toggle__track" aria-hidden="true"><span class="cookie-toggle__thumb"></span></span>
+            </label>
+          </header>
+          <p class="cookie-cat__text">
+            Imprescindibles para el funcionamiento del sitio (recordar tu consentimiento, navegación segura, formulario de contacto). No identifican personalmente y no requieren consentimiento.
+          </p>
+          <details class="cookie-cat__details">
+            <summary>Ver cookies técnicas</summary>
+            <table class="cookie-cat__table">
+              <thead><tr><th>Cookie</th><th>Proveedor</th><th>Duración</th><th>Finalidad</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><code>pindia_cookies_v2</code></td>
+                  <td>Pindia (propia)</td>
+                  <td>1 año</td>
+                  <td>Almacena tu preferencia de consentimiento.</td>
+                </tr>
+              </tbody>
+            </table>
+          </details>
+        </section>
+
+        <section class="cookie-cat" data-cookie-cat="analytics">
+          <header class="cookie-cat__head">
+            <div class="cookie-cat__heading">
+              <h3 class="cookie-cat__title">Cookies analíticas</h3>
+              <span class="cookie-cat__badge">Opcional</span>
+            </div>
+            <label class="cookie-toggle" aria-label="Activar cookies analíticas">
+              <input type="checkbox" id="cookie-toggle-analytics" data-cookie-toggle="analytics">
+              <span class="cookie-toggle__track" aria-hidden="true"><span class="cookie-toggle__thumb"></span></span>
+            </label>
+          </header>
+          <p class="cookie-cat__text">
+            Google Analytics 4 con IP anonimizada. Nos ayudan a entender qué páginas funcionan y mejorar la web. Datos agregados, nunca compartidos para publicidad.
+          </p>
+          <details class="cookie-cat__details">
+            <summary>Ver cookies analíticas</summary>
+            <table class="cookie-cat__table">
+              <thead><tr><th>Cookie</th><th>Proveedor</th><th>Duración</th><th>Finalidad</th></tr></thead>
+              <tbody>
+                <tr><td><code>_ga</code></td><td>Google</td><td>2 años</td><td>Identificador anónimo de usuario.</td></tr>
+                <tr><td><code>_ga_*</code></td><td>Google</td><td>2 años</td><td>Estado de sesión de GA4.</td></tr>
+                <tr><td><code>_gid</code></td><td>Google</td><td>24 horas</td><td>Distingue usuarios.</td></tr>
+              </tbody>
+            </table>
+          </details>
+        </section>
+      </div>
+
+      <footer class="cookie-settings__footer">
+        <button id="cookie-settings-reject" type="button" class="btn btn--ghost cookie-settings__btn">Rechazar todas</button>
+        <button id="cookie-settings-save" type="button" class="btn btn--secondary cookie-settings__btn">Guardar preferencias</button>
+        <button id="cookie-settings-accept" type="button" class="btn btn--primary cookie-settings__btn">Aceptar todas</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- JS (minified) -->
+  <script src="/js/main.min.js?v=20261224c" defer></script>
+
+</body>
+</html>

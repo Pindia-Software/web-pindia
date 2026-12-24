@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lautaro Romero, profesor de esquí: web multiidioma | Pindia Software</title>
+  <meta name="description" content="Web multiidioma para Lautaro Romero, profesor de esquí en Baqueira Beret y Cerro Catedral: selector de nivel que abre WhatsApp, escena WebGL con el sol real e Instagram en vivo.">
+  <link rel="canonical" href="https://pindia.es/proyectos/romero-ski">
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="article">
+  <meta property="og:title"       content="Caso de éxito: Lautaro Romero | Pindia Software">
+  <meta property="og:description" content="Landing personal y multiidioma para un profesor de esquí que sigue el invierno entre dos hemisferios: Baqueira Beret y Cerro Catedral. Escena WebGL con el sol real e Instagram en vivo.">
+  <meta property="og:image"       content="https://pindia.es/assets/img/case-romeroski/og.webp">
+  <meta property="og:url"         content="https://pindia.es/proyectos/romero-ski">
+  <meta property="og:locale"      content="es_ES">
+  <meta property="og:site_name"   content="Pindia Software">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Caso de éxito: Lautaro Romero | Pindia Software">
+  <meta name="twitter:description" content="Web multiidioma para un profesor de esquí entre dos hemisferios: selector de nivel que abre WhatsApp, escena WebGL con el sol real e Instagram en vivo.">
+  <meta name="twitter:image"       content="https://pindia.es/assets/img/case-romeroski/og.webp">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicons/favicon.svg">
+  <link rel="icon" type="image/png" href="/assets/favicons/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/favicons/favicon.png">
+  <link rel="manifest"         href="/manifest.webmanifest">
+  <meta name="theme-color"     content="#03253b">
+
+  <!-- Inter self-hosted (variable, latin subset). Preload del woff2 crítico -->
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
+
+  <!-- Critical CSS (tokens + base + responsive merged, minified) -->
+  <link rel="stylesheet" href="/css/styles.min.css?v=20261224c">
+
+  <!-- Estilos específicos de la página de caso de éxito -->
+  <style>
+    .case-meta {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: var(--sp-6);
+      padding: var(--sp-6) var(--sp-8);
+      margin-top: var(--sp-8);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius:var(--r-md);
+    }
+    .case-meta__item { display: flex; flex-direction: column; gap: 4px; }
+    .case-meta__label {
+      font-size: var(--text-xs);
+      font-weight: var(--w-md);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-3);
+    }
+    .case-meta__value {
+      font-size: var(--text-base);
+      font-weight: var(--w-md);
+      color: var(--text-1);
+    }
+    .case-meta__value a { color: var(--orange-h); text-decoration: underline; text-underline-offset: 3px; }
+    .case-meta__value a:hover { text-decoration: underline; }
+
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: var(--sp-6) 0 0;
+      display: grid;
+      gap: var(--sp-3);
+    }
+    .check-list li {
+      display: flex;
+      gap: var(--sp-3);
+      align-items: flex-start;
+      color: var(--text-2);
+      font-size: var(--text-base);
+      line-height: var(--lh-base);
+    }
+    .check-list li::before {
+      content: "";
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      background: rgba(229 86 63 / 0.15);
+      border-radius: 50%;
+      background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e5563f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+      background-size: 12px 12px;
+      background-repeat: no-repeat;
+      background-position: center;
+    }
+
+    /* Capturas del sitio */
+    .shot {
+      margin: 0;
+      border: 1px solid var(--border);
+      border-radius:var(--r-img);
+      overflow: hidden;
+      background: var(--bg-card);
+    }
+    .shot img { display: block; width: 100%; height: auto; }
+    .shot figcaption {
+      padding: var(--sp-3) var(--sp-5);
+      font-size: var(--text-sm);
+      color: var(--text-3);
+      border-top: 1px solid var(--border);
+    }
+    .mock-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--sp-6);
+      margin-top: var(--sp-10);
+    }
+    @media (min-width: 880px) { .mock-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    /* Chips de stack y etiquetas */
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--sp-3);
+      margin-top: var(--sp-6);
+    }
+    .chip-row .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      padding: .45rem 1rem;
+      border-radius: var(--r-full);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      font-size: var(--text-sm);
+      font-weight: var(--w-md);
+      color: var(--text-2);
+    }
+    .chip-row .chip--accent {
+      background: rgba(229 86 63 / 0.08);
+      color: var(--accent);
+      border-color: rgba(229 86 63 / 0.25);
+    }
+  </style>
+
+  <!-- Schema: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Inicio",    "item": "https://pindia.es/" },
+      { "@type": "ListItem", "position": 2, "name": "Proyectos", "item": "https://pindia.es/proyectos/" },
+      { "@type": "ListItem", "position": 3, "name": "Lautaro Romero", "item": "https://pindia.es/proyectos/romero-ski" }
+    ]
+  }
+  </script>
+
+  <!-- Schema: CreativeWork (caso de éxito) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Lautaro Romero (romero.ski): landing multiidioma para un profesor de esquí",
+    "description": "Diseño y desarrollo de la landing personal y multiidioma (español, inglés, francés y portugués) de Lautaro Romero, profesor de esquí en Baqueira Beret y Cerro Catedral: selector de estación y nivel que abre WhatsApp, escena WebGL con el día y la noche calculados por la posición real del sol y el parte horario de MET Norway, e Instagram en vivo servido por un Worker de Cloudflare.",
+    "url": "https://pindia.es/proyectos/romero-ski",
+    "image": "https://pindia.es/assets/img/case-romeroski/og.webp",
+    "author":  { "@id": "https://pindia.es/#organization" },
+    "creator": { "@id": "https://pindia.es/#organization" },
+    "datePublished": "2026-12-24",
+    "inLanguage": "es-ES",
+    "keywords": "diseño web, desarrollo web, landing, web multiidioma, i18n, WebGL, Cloudflare Workers, esquí, profesor de esquí, Baqueira Beret, Cerro Catedral, Bariloche",
+    "about": [
+      "Diseño web", "Desarrollo web", "Landing multiidioma", "WebGL", "Cloudflare Workers", "Esquí"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Skip link (accesibilidad) -->
+  <a href="#main" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ============================================================
+       NAVEGACIÓN
+  ============================================================ -->
+  <header class="pn" data-pn role="banner">
+    <div class="pn-desenfoque" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="pn__bar">
+      <a class="pn__logo" href="/" aria-label="Pindia Software, inicio">
+        <img class="pn__logo-claro" src="/assets/icons/logo-nav.svg" alt="" width="140" height="56" loading="eager" fetchpriority="high">
+      </a>
+    </div>
+  </header>
+  <button class="pn__toggle" type="button" aria-expanded="false" aria-controls="pn-menu" aria-label="Abrir menú">
+    <span></span><span></span>
+  </button>
+
+  <!-- Menú a pantalla completa -->
+  <div class="pn-menu" id="pn-menu" role="dialog" aria-modal="true" aria-label="Menú">
+    <div class="pn-menu__inner">
+      <div class="pn-menu__info">
+        <p class="pn-menu__frase">Estamos en <em>Cantabria</em> y trabajamos con empresas de toda España.</p>
+        <div class="pn-menu__contacto">
+          <a href="tel:+34679551518">679 55 15 18</a>
+          <a href="mailto:info@pindia.es">info@pindia.es</a>
+        </div>
+      </div>
+      <div class="pn-menu__principal">
+        <nav class="pn-menu__enlaces" aria-label="Navegación principal">
+          <a href="/servicios/" style="--i:0">Servicios</a>
+          <a href="/proyectos/" style="--i:1" aria-current="page">Proyectos</a>
+          <a href="/blog/" style="--i:2">Blog</a>
+          <a href="/contacto/" style="--i:3">Contacto</a>
+        </nav>
+        <nav class="pn-menu__legal" aria-label="Legal">
+          <a href="/aviso-legal/">Aviso legal</a>
+          <a href="/politica-privacidad/">Privacidad</a>
+          <a href="/politica-cookies/">Cookies</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MAIN
+  ============================================================ -->
+  <main id="main">
+
+    <!-- ── HERO PEQUEÑO ──────────────────────────────────────── -->
+    <section class="page-hero" aria-labelledby="page-hero-title" style="padding-top:calc(var(--nav-h) + 80px);padding-bottom:var(--sp-16);background:var(--bg-main);">
+      <div class="container">
+        <nav aria-label="Ruta de navegación" style="margin-bottom:var(--sp-6)">
+          <ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:var(--sp-2);font-size:var(--text-sm);color:var(--text-3)">
+            <li><a href="/" style="color:var(--text-3);text-decoration:none;">Inicio</a></li>
+            <li aria-hidden="true" style="color:var(--text-4)">/</li>
+            <li><a href="/proyectos/" style="color:var(--text-3);text-decoration:none;">Proyectos</a></li>
+            <li aria-hidden="true" style="color:var(--text-4)">/</li>
+            <li style="color:var(--text-1)">Lautaro Romero</li>
+          </ol>
+        </nav>
+
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">Caso de éxito · Deporte</span>
+          <h1 id="page-hero-title" class="section__headline" style="font-size:clamp(2rem,5vw,3.5rem)">
+            <span class="text-accent">Lautaro Romero</span>: dos montañas, un invierno sin fin
+          </h1>
+          <p class="section__sub">
+            Lautaro Romero es profesor de esquí en Baqueira Beret y en Cerro Catedral, para todas las edades y todos los niveles. Le hicimos el <a href="/servicios/diseno-web" style="color:var(--orange-h);text-decoration:underline;text-underline-offset:3px;">diseño y desarrollo web a medida</a>: una landing personal y multiidioma que vive al ritmo de la montaña. Su lema lo resume: «Vivo de invierno en invierno».
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-8)">
+            <a href="/contacto/" class="btn btn--primary btn--lg">Quiero algo así</a>
+            <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver más proyectos</a>
+          </div>
+        </div>
+
+        <div class="case-meta" data-reveal>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Cliente</span>
+            <span class="case-meta__value">Lautaro Romero</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Sector</span>
+            <span class="case-meta__value">Clases particulares de esquí</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Ubicación</span>
+            <span class="case-meta__value">Baqueira Beret y Cerro Catedral</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Año</span>
+            <span class="case-meta__value">2026</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">Servicios</span>
+            <span class="case-meta__value">Diseño · Desarrollo · SEO · Multiidioma</span>
+          </div>
+          <div class="case-meta__item">
+            <span class="case-meta__label">URL</span>
+            <span class="case-meta__value">En desarrollo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HERO VISUAL ───────────────────────────────────────── -->
+    <section class="section section--alt" aria-label="La montaña">
+      <div class="container">
+        <div data-reveal>
+          <figure class="shot">
+            <img src="/assets/img/case-romeroski/baqueira.webp" width="2800" height="1389" alt="Amanecer sobre las pistas de Baqueira Beret" loading="lazy" decoding="async">
+            <figcaption>Baqueira Beret, de diciembre a abril</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EL RETO ───────────────────────────────────────────── -->
+    <section class="section" aria-labelledby="reto-title">
+      <div class="container">
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">El reto</span>
+          <h2 id="reto-title" class="section__headline">Vender clases privadas <span class="text-accent">sin temporada baja</span></h2>
+          <p class="section__sub">
+            Lautaro da clases privadas siguiendo el invierno entre dos hemisferios: de diciembre a abril en Baqueira Beret y de junio a octubre en Cerro Catedral, en Bariloche. Su público es internacional y su calendario no para nunca. La web tenía que sostener las dos estaciones y los cuatro idiomas sin convertirse en dos sitios pegados.
+          </p>
+          <p style="color:var(--text-2);line-height:var(--lh-base);margin-top:var(--sp-4)">
+            Cuatro objetivos marcaron el proyecto:
+          </p>
+          <ul class="check-list">
+            <li><strong>Seguir el invierno:</strong> una web que tenga sentido en diciembre en el Pirineo y en julio en los Andes, sin parecer dos páginas distintas.</li>
+            <li><strong>Hablarle a medio mundo:</strong> cuatro idiomas (español, inglés, francés y portugués), porque sus alumnos llegan de muchos países.</li>
+            <li><strong>Convertir la duda en mensaje:</strong> que quien «nunca ha esquiado» o quien «esquía bajo pero sufre» encuentre su sitio y escriba sin fricción.</li>
+            <li><strong>No parecer una plantilla:</strong> una landing con carácter, que se recuerde a la primera.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EL DISEÑO ─────────────────────────────────────────── -->
+    <section class="section section--alt" aria-labelledby="diseno-title">
+      <div class="container">
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">El diseño</span>
+          <h2 id="diseno-title" class="section__headline">Una landing personal y <span class="text-accent">sin miedo</span></h2>
+          <p class="section__sub">
+            Nada de catálogo de escuela. La página es de Lautaro: tipografía display pesada (Anybody) junto a una Instrument Sans de lectura, la montaña a sangre y una paleta de nieve y tinta con un acento frambuesa. El tono lo pone su segundo lema: «El esquí es para ti. También si te da miedo».
+          </p>
+          <ul class="check-list">
+            <li><strong>La montaña, protagonista:</strong> foto a pantalla completa y una escena en tres dimensiones que ocupa el fondo, en lugar de un collage de iconos.</li>
+            <li><strong>Tipografía con voz:</strong> títulos enormes en Anybody y texto en Instrument Sans, para que se lea igual de bien en el móvil de un padre que en el portátil de una agencia de viajes.</li>
+            <li><strong>Cercana, no solemne:</strong> habla de tú, nombra los miedos reales y acompaña hasta el botón de WhatsApp.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── LO QUE CONSTRUIMOS ────────────────────────────────── -->
+    <section class="section" aria-labelledby="construimos-title">
+      <div class="container">
+
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">Lo que construimos</span>
+          <h2 id="construimos-title" class="section__headline">Más una <span class="text-accent">pequeña app</span> que una página</h2>
+          <p class="section__sub">
+            Es el proyecto más ambicioso del portfolio. Por fuera parece una landing; por dentro trabaja con datos en vivo (el tiempo, la luz del día, las redes) y reacciona a cada visitante. Estas son las piezas que la hacen especial.
+          </p>
+        </div>
+
+        <div class="especialidades__grid especialidades__grid--3" data-reveal-group>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </div>
+            <h3 class="service-card__title">Del nivel al WhatsApp, sin formularios</h3>
+            <p class="service-card__desc">El visitante elige su estación (Baqueira o Cerro Catedral) y su nivel («Nunca he esquiado», «Quiero que aprendan mis hijos», «Esquío bajo pero sufro»…) y abre WhatsApp con el mensaje ya redactado. Cero fricción entre la duda y el primer «hola».</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="service-card__title">Cuatro idiomas de verdad</h3>
+            <p class="service-card__desc">Español, inglés, francés y portugués. La web detecta el idioma del navegador y redirige sola, y recuerda la preferencia para la siguiente visita. No es un botón de traducir: es contenido pensado en cada lengua.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            </div>
+            <h3 class="service-card__title">Una escena 3D con el sol de verdad</h3>
+            <p class="service-card__desc">La escena en WebGL amanece y anochece cuando lo hace la montaña: el día y la noche se calculan con la posición real del sol y con el parte horario de MET Norway. Si entras de madrugada en Baqueira, la web también está de noche.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <h3 class="service-card__title">Instagram en directo</h3>
+            <p class="service-card__desc">Su feed entra en vivo a través de la API de Instagram. Un Worker de Cloudflare lo refresca y lo cachea, así que la web siempre enseña lo último sin cargar lento ni obligar a Lautaro a publicar dos veces.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 class="service-card__title">Movimiento que no estorba</h3>
+            <p class="service-card__desc">Animaciones ligadas al scroll (animation-timeline), transiciones de vista nativas, un menú tipo «lente» y, en el móvil, profundidad con el giroscopio. Si el navegador no lo soporta o pides menos movimiento, todo degrada con elegancia.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <h3 class="service-card__title">Datos en vivo, no estáticos</h3>
+            <p class="service-card__desc">Entre el tiempo, la luz y las redes, la landing se comporta casi como una aplicación pequeña. Y aun así es HTML, CSS y JavaScript, sin ningún framework que la engorde.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── DOS MONTAÑAS ──────────────────────────────────────── -->
+    <section class="section section--alt" aria-labelledby="montanas-title">
+      <div class="container">
+
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">Dos montañas</span>
+          <h2 id="montanas-title" class="section__headline">Un invierno <span class="text-accent">sin fin</span></h2>
+          <p class="section__sub">
+            Cuando en el Pirineo se funde la nieve, en los Andes empieza a caer. La web acompaña a Lautaro de una estación a la otra sin cambiar de piel: la misma marca, los mismos idiomas, otro hemisferio.
+          </p>
+        </div>
+
+        <div class="mock-grid" data-reveal-group>
+          <figure class="shot">
+            <img src="/assets/img/case-romeroski/lautaro.webp" width="1440" height="1600" alt="Lautaro Romero, profesor de esquí" loading="lazy" decoding="async">
+            <figcaption>Clases privadas, todas las edades y todos los niveles</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="/assets/img/case-romeroski/catedral.webp" width="2000" height="1500" alt="Cerro Catedral, en Bariloche" loading="lazy" decoding="async">
+            <figcaption>Cerro Catedral (Bariloche), de junio a octubre</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="/assets/img/case-romeroski/lautaro-perfil.webp" width="1440" height="1800" alt="Lautaro Romero esquiando" loading="lazy" decoding="async">
+            <figcaption>«Vivo de invierno en invierno»</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── STACK TECNOLÓGICO ─────────────────────────────────── -->
+    <section class="section" aria-labelledby="stack-title">
+      <div class="container">
+        <div data-reveal style="max-width:820px">
+          <span class="section__label">Stack tecnológico</span>
+          <h2 id="stack-title" class="section__headline">Vanilla por fuera, un Worker por dentro</h2>
+          <p class="section__sub">
+            HTML, CSS y JavaScript escritos a mano, sin framework ni gestor de contenidos, con un build propio y sin dependencias que compila las fuentes a la carpeta de publicación. Un Worker de Cloudflare se encarga de lo que necesita servidor: los idiomas, el tiempo y el puente con Instagram. Todo desplegado en Cloudflare Workers.
+          </p>
+          <div class="chip-row">
+            <span class="chip chip--accent">HTML/CSS/JS a medida</span>
+            <span class="chip">Worker de Cloudflare</span>
+            <span class="chip">WebGL</span>
+            <span class="chip">API de Instagram</span>
+            <span class="chip">Tiempo · MET Norway</span>
+            <span class="chip">i18n · 4 idiomas</span>
+            <span class="chip">Build sin dependencias</span>
+            <span class="chip">Cloudflare Workers</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ETIQUETAS ─────────────────────────────────────────── -->
+    <section class="section section--alt" aria-labelledby="tags-title">
+      <div class="container">
+        <div data-reveal style="max-width:820px">
+          <h2 id="tags-title" class="section__label" style="margin-bottom:var(--sp-4)">Etiquetas del proyecto</h2>
+          <div class="chip-row" style="margin-top:0">
+            <span class="chip">Diseño web</span>
+            <span class="chip">Desarrollo web</span>
+            <span class="chip">Landing multiidioma</span>
+            <span class="chip">WebGL</span>
+            <span class="chip">Cloudflare Workers</span>
+            <span class="chip">Sector deporte</span>
+          </div>
+          <p style="font-size:var(--text-sm);color:var(--text-3);margin-top:var(--sp-8)">
+            Diseño y desarrollo web: Pindia Software. Fotografías y contenidos: aportados por Lautaro Romero.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA FINAL ─────────────────────────────────────────── -->
+    <section class="cta-final" aria-labelledby="cta-title">
+      <div class="container" style="position:relative;z-index:1">
+        <p class="cta-final__label" data-reveal>¿Quieres una web que no se parezca a ninguna otra?</p>
+        <h2 id="cta-title" class="cta-final__title" data-reveal>
+          Hagamos tu próximo<br>caso de éxito.
+        </h2>
+        <p class="cta-final__sub" data-reveal>
+          Así trabajamos el <a href="/servicios/diseno-web" style="color:var(--orange-h);text-decoration:underline;text-underline-offset:3px;">diseño web a medida</a>. Presupuesto personalizado en menos de 48 horas, sin compromiso y sin letra pequeña.
+        </p>
+        <div data-reveal style="display:flex;flex-wrap:wrap;gap:var(--sp-4);justify-content:center">
+          <a href="/contacto/" class="btn btn--primary btn--lg">Solicitar presupuesto gratuito</a>
+          <a href="/proyectos/" class="btn btn--secondary btn--lg">Ver más proyectos</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <img src="/assets/icons/logo-nav.svg" alt="Pindia Software" class="footer__logo" width="120" height="48" loading="lazy">
+          <p>Agencia de software a medida y diseño web en Santander. Construimos tu presencia digital desde Cantabria para toda España.</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Servicios">
+          <h3>Servicios</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="/servicios/desarrollo-software">Desarrollo software</a></li>
+            <li><a href="/servicios/diseno-web">Diseño web</a></li>
+            <li><a href="/servicios/diseno-web-torrelavega">Diseño web en Torrelavega</a></li>
+            <li><a href="/servicios/rediseno-web">Rediseño web</a></li>
+            <li><a href="/servicios/apps-mobile-api">Apps móviles</a></li>
+            <li><a href="/servicios/apps-mobile-api">APIs e integraciones</a></li>
+            <li><a href="/servicios/mantenimiento-web">Mantenimiento web</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Empresa">
+          <h3>Empresa</h3>
+          <ul class="footer__links" role="list">
+            <li><a href="/proyectos/">Proyectos</a></li>
+            <li><a href="/trowelapp/">TrowelApp</a></li>
+            <li><a href="/trowelapp/">Trowel + KIT Digital</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/contacto/">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col footer__nap">
+          <h3>Contacto</h3>
+          <address>
+            <a href="tel:+34679551518" class="footer__nap-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+              +34 679 55 15 18
+            </a>
+            <a href="mailto:info@pindia.es" class="footer__nap-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              info@pindia.es
+            </a>
+            <a href="https://wa.me/34679551518" target="_blank" rel="noopener nofollow" class="footer__nap-item">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="color:var(--accent)"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp Business
+            </a>
+            <span class="footer__nap-item" style="cursor:default">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Calle Ramón Ramírez 5, 1º, 39100 Santa Cruz de Bezana</span>
+            </span>
+          </address>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2024 PINDIA SOFTWARE S.L. · CIF B67353748</p>
+        <nav class="footer__legal" aria-label="Páginas legales">
+          <a href="/aviso-legal/">Aviso legal</a>
+          <a href="/politica-privacidad/">Política de privacidad</a>
+          <a href="/politica-cookies/">Política de cookies</a>
+          <a href="#" data-cookie-settings>Preferencias de cookies</a>
+        </nav>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- WhatsApp: burbuja flotante + filtro de 2 pasos (qué necesita → dónde está).
+       Sin JS, la burbuja es un enlace directo a wa.me. main.js la convierte en panel. -->
+  <aside class="wa" aria-label="Contacto por WhatsApp" data-wa data-wa-phone="34679551518">
+    <div class="wa__panel" id="wa-panel" role="dialog" aria-labelledby="wa-title" hidden>
+      <div class="wa__head">
+        <span class="wa__avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </span>
+        <div class="wa__head-text">
+          <p class="wa__title" id="wa-title">Hablemos de tu web</p>
+          <p class="wa__subtitle">Diseño y desarrollo web a medida en Cantabria</p>
+        </div>
+        <button type="button" class="wa__close" data-wa-close aria-label="Cerrar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="wa__step" data-wa-step="1">
+        <p class="wa__question" id="wa-q1">¿Qué necesitas?</p>
+        <ul class="wa__options" role="list" aria-labelledby="wa-q1">
+          <li>
+            <button type="button" class="wa__option" data-wa-topic="tener una web a medida para mi empresa">
+              <span class="wa__option-title">Una web nueva a medida</span>
+              <span class="wa__option-desc">Diseñada y programada desde cero, sin plantillas</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="wa__option" data-wa-topic="rediseñar la web de mi empresa">
+              <span class="wa__option-title">Rediseñar mi web actual</span>
+              <span class="wa__option-desc">Más rápida, más clara y pensada para captar clientes</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="wa__option wa__option--minor" data-wa-topic="haceros una consulta">
+              <span class="wa__option-title">Otra consulta</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="wa__step" data-wa-step="2" hidden>
+        <p class="wa__question" id="wa-q2" tabindex="-1">¿Dónde está tu empresa?</p>
+        <ul class="wa__options" role="list" aria-labelledby="wa-q2">
+          <li>
+            <a class="wa__option" data-wa-place="Mi empresa está en Cantabria." href="https://wa.me/34679551518" target="_blank" rel="noopener nofollow">
+              <span class="wa__option-title">En Cantabria</span>
+              <span class="wa__option-desc">Santander, Torrelavega y alrededores. Podemos vernos en persona</span>
+            </a>
+          </li>
+          <li>
+            <a class="wa__option" data-wa-place="Mi empresa está fuera de Cantabria." href="https://wa.me/34679551518" target="_blank" rel="noopener nofollow">
+              <span class="wa__option-title">En otra provincia</span>
+              <span class="wa__option-desc">Trabajamos en remoto con toda España</span>
+            </a>
+          </li>
+        </ul>
+        <button type="button" class="wa__back" data-wa-back>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          Volver
+        </button>
+      </div>
+
+      <p class="wa__foot">Se abrirá WhatsApp con tu mensaje listo · <a href="tel:+34679551518">+34 679 55 15 18</a></p>
+    </div>
+
+    <a class="wa__toggle" href="https://wa.me/34679551518" target="_blank" rel="noopener nofollow" aria-label="Escríbenos por WhatsApp" data-wa-toggle>
+      <svg class="wa__icon-open" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <svg class="wa__icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </a>
+  </aside>
+
+  <!-- ============================================================
+       COOKIE BANNER
+  ============================================================ -->
+  <div
+    id="cookie-banner"
+    class="cookie-banner"
+    role="dialog"
+    aria-live="polite"
+    aria-labelledby="cookie-banner-title"
+    aria-describedby="cookie-banner-text">
+    <div class="cookie-banner__card">
+      <div class="cookie-banner__mascot" aria-hidden="true">
+        <img
+          src="/assets/img/cookie-mascot.webp"
+          alt=""
+          aria-hidden="true"
+          width="128"
+          height="128"
+          loading="lazy"
+          decoding="async">
+      </div>
+      <div class="cookie-banner__body">
+        <p class="cookie-banner__eyebrow">
+          <span class="cookie-banner__dot" aria-hidden="true"></span>
+          Cookies
+        </p>
+        <h2 id="cookie-banner-title" class="cookie-banner__title">
+          ¡Hola! Soy Pin <span aria-hidden="true">👋</span>
+        </h2>
+        <p id="cookie-banner-text" class="cookie-banner__text">
+          Utilizamos cookies para entender qué funciona y mejorar la web. Nada raro, nada vendido a terceros, tú decides. Detalles en la <a href="/politica-cookies/">política de cookies</a>.
+        </p>
+        <div class="cookie-banner__actions">
+          <button id="cookie-reject" type="button" class="btn btn--ghost cookie-banner__btn">Rechazar</button>
+          <button id="cookie-settings-open" type="button" class="btn btn--secondary cookie-banner__btn">Configurar</button>
+          <button id="cookie-accept" type="button" class="btn btn--primary cookie-banner__btn">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div
+    id="cookie-settings"
+    class="cookie-settings"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cookie-settings-title"
+    hidden>
+    <div class="cookie-settings__backdrop" data-cookie-close></div>
+
+    <div class="cookie-settings__panel" role="document">
+      <header class="cookie-settings__header">
+        <div class="cookie-settings__brand">
+          <span class="cookie-settings__mascot" aria-hidden="true">
+            <img src="/assets/img/cookie-mascot.webp" alt="" width="48" height="48" loading="lazy" decoding="async">
+          </span>
+          <div>
+            <p class="cookie-settings__eyebrow">Configuración</p>
+            <h2 id="cookie-settings-title" class="cookie-settings__title">Tus preferencias de cookies</h2>
+          </div>
+        </div>
+        <button type="button" class="cookie-settings__close" data-cookie-close aria-label="Cerrar configuración de cookies">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <div class="cookie-settings__body">
+        <p class="cookie-settings__intro">
+          Tú decides qué cookies activar. Las técnicas son imprescindibles para que la web funcione; el resto solo se cargan si das tu consentimiento. Más detalle en la <a href="/politica-cookies/" target="_blank" rel="noopener noreferrer">política de cookies</a>.
+        </p>
+
+        <section class="cookie-cat" data-cookie-cat="necessary">
+          <header class="cookie-cat__head">
+            <div class="cookie-cat__heading">
+              <h3 class="cookie-cat__title">Cookies técnicas</h3>
+              <span class="cookie-cat__badge cookie-cat__badge--required">Siempre activas</span>
+            </div>
+            <label class="cookie-toggle" aria-label="Cookies técnicas (siempre activas)">
+              <input type="checkbox" checked disabled>
+              <span class="cookie-toggle__track" aria-hidden="true"><span class="cookie-toggle__thumb"></span></span>
+            </label>
+          </header>
+          <p class="cookie-cat__text">
+            Imprescindibles para el funcionamiento del sitio (recordar tu consentimiento, navegación segura, formulario de contacto). No identifican personalmente y no requieren consentimiento.
+          </p>
+          <details class="cookie-cat__details">
+            <summary>Ver cookies técnicas</summary>
+            <table class="cookie-cat__table">
+              <thead><tr><th>Cookie</th><th>Proveedor</th><th>Duración</th><th>Finalidad</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><code>pindia_cookies_v2</code></td>
+                  <td>Pindia (propia)</td>
+                  <td>1 año</td>
+                  <td>Almacena tu preferencia de consentimiento.</td>
+                </tr>
+              </tbody>
+            </table>
+          </details>
+        </section>
+
+        <section class="cookie-cat" data-cookie-cat="analytics">
+          <header class="cookie-cat__head">
+            <div class="cookie-cat__heading">
+              <h3 class="cookie-cat__title">Cookies analíticas</h3>
+              <span class="cookie-cat__badge">Opcional</span>
+            </div>
+            <label class="cookie-toggle" aria-label="Activar cookies analíticas">
+              <input type="checkbox" id="cookie-toggle-analytics" data-cookie-toggle="analytics">
+              <span class="cookie-toggle__track" aria-hidden="true"><span class="cookie-toggle__thumb"></span></span>
+            </label>
+          </header>
+          <p class="cookie-cat__text">
+            Google Analytics 4 con IP anonimizada. Nos ayudan a entender qué páginas funcionan y mejorar la web. Datos agregados, nunca compartidos para publicidad.
+          </p>
+          <details class="cookie-cat__details">
+            <summary>Ver cookies analíticas</summary>
+            <table class="cookie-cat__table">
+              <thead><tr><th>Cookie</th><th>Proveedor</th><th>Duración</th><th>Finalidad</th></tr></thead>
+              <tbody>
+                <tr><td><code>_ga</code></td><td>Google</td><td>2 años</td><td>Identificador anónimo de usuario.</td></tr>
+                <tr><td><code>_ga_*</code></td><td>Google</td><td>2 años</td><td>Estado de sesión de GA4.</td></tr>
+                <tr><td><code>_gid</code></td><td>Google</td><td>24 horas</td><td>Distingue usuarios.</td></tr>
+              </tbody>
+            </table>
+          </details>
+        </section>
+      </div>
+
+      <footer class="cookie-settings__footer">
+        <button id="cookie-settings-reject" type="button" class="btn btn--ghost cookie-settings__btn">Rechazar todas</button>
+        <button id="cookie-settings-save" type="button" class="btn btn--secondary cookie-settings__btn">Guardar preferencias</button>
+        <button id="cookie-settings-accept" type="button" class="btn btn--primary cookie-settings__btn">Aceptar todas</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- JS (minified) -->
+  <script src="/js/main.min.js?v=20261224c" defer></script>
+
+</body>
+</html>
