@@ -36,6 +36,7 @@ Pindia Software es una empresa de desarrollo de software y diseño web con sede 
 
 ## Empresa
 
+- [Cómo trabajamos](https://pindia.es/como-trabajamos/): Fases de un proyecto, qué incluye siempre una web, por qué se cobra el presupuesto de software (1.500 €, que se descuentan al contratar) y precios de partida.
 - [Contacto](https://pindia.es/contacto/): Formulario, teléfono y datos de contacto.
 - [Blog](https://pindia.es/blog/): Artículos sobre diseño y desarrollo web, SEO y crecimiento, negocio y estrategia digital, y cumplimiento y accesibilidad.
 

@@ -808,6 +808,7 @@ function renderSitemap(posts, totalPages, tagPlan = []) {
     { loc: `${SITE_URL}/servicios/apps-mobile-api`,          lastmod: pageLastModified('src/servicios/apps-mobile-api.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/servicios/mantenimiento-web`,        lastmod: pageLastModified('src/servicios/mantenimiento-web.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/servicios/posicionamiento-web`,      lastmod: pageLastModified('src/servicios/posicionamiento-web.html'), changefreq: 'monthly', priority: '0.8' },
+    { loc: `${SITE_URL}/como-trabajamos/`,                   lastmod: pageLastModified('src/como-trabajamos/index.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/trowelapp/`,                         lastmod: pageLastModified('src/trowelapp/index.html'), changefreq: 'monthly', priority: '0.9' },
     { loc: `${SITE_URL}/proyectos/`,                         lastmod: pageLastModified('src/proyectos/index.html'), changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_URL}/proyectos/trowelapp`,                lastmod: pageLastModified('src/proyectos/trowelapp.html'), changefreq: 'monthly', priority: '0.9' },

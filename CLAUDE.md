@@ -53,6 +53,7 @@ web-pindia/
 │   ├── politica-cookies/index.html
 │   ├── politica-privacidad/index.html
 │   ├── contacto/index.html
+│   ├── como-trabajamos/index.html  (fases, qué incluye y precios de partida)
 │   ├── trowelapp/index.html      (landing del producto propio)
 │   ├── proyectos/
 │   │   ├── index.html            (portfolio)
@@ -297,7 +298,7 @@ El script `scripts/check-precios.mjs` lee las cifras de esta tabla (entre los do
 | SEO continuo | desde 600 € al mes |
 | Auditoría de rendimiento (Core Web Vitals) | desde 600 € |
 | Auditoría de accesibilidad | de 600 a 1.500 € |
-| Presupuesto a medida de software, ERP o app | 1.500 € |
+| Presupuesto a medida de software, ERP o app | 1.500 €, se descuentan si contratan |
 | Software a medida | desde 15.000 €* |
 | ERP a medida | de 20.000 a 35.000 €* · desde 40.000 €* |
 | App móvil | desde 15.000 €* |
