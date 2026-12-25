@@ -94,11 +94,9 @@ Si estás en alguno de estos casos, coge una herramienta estándar y ahórrate l
 
 ## Cuánto cuesta el software a medida
 
-Depende del alcance, pero para situarte:
+Para situarte: un software a medida parte de **15.000 €**\*.
 
-- **Una herramienta o automatización sencilla** (un módulo, una integración concreta): **desde unos 6.000 €**.
-- **Una aplicación a medida** con varias pantallas y usuarios: **desde 12.000 a 20.000 €**.
-- **Un sistema de gestión completo** con varios módulos e integraciones: **desde 25.000 €** en adelante.
+\* Depende del alcance y la funcionalidad del software a desarrollar. Para dar un precio hace falta un presupuesto riguroso, y ese trabajo se cobra: **1.500 €** por el presupuesto a medida. Los precios no incluyen IVA.
 
 Los factores que mueven el precio: número de módulos, integraciones con otros sistemas, número de usuarios, nivel de seguridad y si los datos ya existen o hay que migrarlos.
 
@@ -145,7 +143,7 @@ Eso significa tres cosas para tu proyecto: que la arquitectura y la seguridad no
 
 Trabajamos desde Santa Cruz de Bezana para toda Cantabria y España.
 
-**[Cuéntanos tu proceso y te damos presupuesto en 48h](https://pindia.es/contacto/)**
+**[Cuéntanos tu proceso](https://pindia.es/contacto/)**
 
 Y si vemos que con un software estándar resuelves, te lo diremos. Preferimos perder un proyecto a venderte algo que no necesitas.
 
@@ -161,7 +159,7 @@ Para automatizar un proceso propio (presupuestos, partes, stock), unir sistemas 
 
 ### ¿Cuánto cuesta el software a medida?
 
-Desde unos 6.000 € una herramienta sencilla, desde 12.000 a 20.000 € una aplicación a medida y desde 25.000 € un sistema de gestión completo. Depende de los módulos, las integraciones, los usuarios y la seguridad. Compara siempre el coste a tres años frente a las licencias de un software estándar.
+Un software a medida parte de 15.000 €. Para dar un precio cerrado hacemos antes un presupuesto a medida, que cuesta 1.500 €. La cifra depende del alcance y la funcionalidad: los módulos, las integraciones, los usuarios y la seguridad. Compara siempre el coste a tres años frente a las licencias de un software estándar. Los precios no incluyen IVA.
 
 ### ¿Qué diferencia hay entre software a medida y software estándar?
 
@@ -216,7 +214,7 @@ Sí. Reduce el tiempo de las partes mecánicas del desarrollo, y eso baja precio
       "name": "¿Cuánto cuesta el software a medida?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Desde unos 6.000 € una herramienta sencilla, desde 12.000 a 20.000 € una aplicación a medida y desde 25.000 € un sistema de gestión completo. Depende de los módulos, las integraciones, los usuarios y la seguridad. Compara siempre el coste a tres años frente a las licencias de un software estándar."
+        "text": "Un software a medida parte de 15.000 €. Para dar un precio cerrado hacemos antes un presupuesto a medida, que cuesta 1.500 €. La cifra depende del alcance y la funcionalidad: los módulos, las integraciones, los usuarios y la seguridad. Compara siempre el coste a tres años frente a las licencias de un software estándar. Los precios no incluyen IVA."
       }
     },
     {

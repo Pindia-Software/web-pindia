@@ -74,6 +74,8 @@ Depende mucho del ERP y del alcance, pero rangos orientativos para una empresa c
 - **Área de cliente con datos vivos del ERP**: a partir de **5.000 euros**
 - **Configurador B2B integrado**: **6.000-15.000 euros** según complejidad
 
+Los precios no incluyen IVA.
+
 A esto se suma mantenimiento, porque las APIs cambian y el ERP también.
 
 ## Lo que falla en integraciones mal hechas

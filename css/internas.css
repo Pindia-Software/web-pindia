@@ -655,6 +655,7 @@ body.in { background: #fff; color: var(--tinta); }
 .in--serv .price-card .price-card__price { font-size: clamp(4rem, 8vw, 8.5rem); font-weight: 800; letter-spacing: -.07em; line-height: .9; }
 /* Precios en tres columnas dentro de una sección a una tinta */
 .in--serv .in-precios { margin-top: clamp(3rem, 6vw, 6rem); }
+@media (min-width: 1025px) { .in--serv .in-precios:has(> :nth-child(2):last-child) > * { grid-column: span 3; } }
 .in--serv .in-precios .price-card__tier { font-family: var(--serif); font-weight: 400; font-size: clamp(1.7rem, 2.4vw, 2.6rem); letter-spacing: -.035em; line-height: 1; text-transform: none; margin: 0 0 1.5rem; min-height: 2em; color: inherit; }
 .in--serv .in-precios .price-card.price-card { color: #000; --text-1: #000; --text-2: #000; --text-3: #000; }
 .in--serv .in-precios .price-card.is-featured.is-featured { color: #fff; --text-1: #fff; --text-2: #fff; --text-3: #fff; }

@@ -116,7 +116,7 @@ Si lo que necesitas es una web institucional sencilla y barata, probablemente te
 
 ### ¿Cuánto cuesta contratar una empresa de diseño web en Santander?
 
-Una web corporativa a medida parte de unos 3.000 € y sube según páginas, integraciones e idiomas. Por debajo de 1.500 € normalmente estás comprando una plantilla configurada, lo cual puede bastar si solo necesitas presencia.
+Una web corporativa a medida parte de unos 4.500 € y sube según páginas, integraciones e idiomas. Por debajo de 1.500 € normalmente estás comprando una plantilla configurada, lo cual puede bastar si solo necesitas presencia. Los precios no incluyen IVA.
 
 ### ¿Cómo sé si una empresa de diseño web es buena?
 
@@ -161,7 +161,7 @@ Si quieres una opinión sobre lo que te han presupuestado, aunque no sea nuestro
       "name": "¿Cuánto cuesta contratar una empresa de diseño web en Santander?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Una web corporativa a medida parte de unos 3.000 € y sube según páginas, integraciones e idiomas. Por debajo de 1.500 € normalmente estás comprando una plantilla configurada, lo cual puede bastar si solo necesitas presencia."
+        "text": "Una web corporativa a medida parte de unos 4.500 € y sube según páginas, integraciones e idiomas. Por debajo de 1.500 € normalmente estás comprando una plantilla configurada, lo cual puede bastar si solo necesitas presencia. Los precios no incluyen IVA."
       }
     },
     {

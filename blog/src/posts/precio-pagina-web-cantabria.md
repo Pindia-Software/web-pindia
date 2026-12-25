@@ -14,21 +14,23 @@ coverAlt: 'Empresario calculando un presupuesto con calculadora delante del orde
 draft: false
 ---
 
-Una página web corporativa hecha a medida cuesta **desde unos 3.000 €**, y una plantilla configurada se mueve entre **600 y 1.500 €**. A partir de ahí, todo depende de qué tenga que hacer la web. Esa es la respuesta corta, y el resto del artículo es por qué el mismo encargo recibe presupuestos de 400 € y de 8.000 €, y cómo saber cuál de los dos te va a salir caro.
+Una página web corporativa hecha a medida cuesta **desde unos 4.500 €** con nosotros, y una plantilla configurada se mueve en el mercado entre **600 y 1.500 €**, IVA no incluido. A partir de ahí, todo depende de qué tenga que hacer la web. Esa es la respuesta corta, y el resto del artículo es por qué el mismo encargo recibe presupuestos de 400 € y de 8.000 €, y cómo saber cuál de los dos te va a salir caro.
 
 Somos una empresa de [diseño y desarrollo web a medida](https://pindia.es/servicios/diseno-web), así que vamos a poner cifras concretas en lugar de "depende de tus necesidades". Depende, sí. Pero se puede acotar.
 
 ## Cuánto cuesta una página web: los tramos de 2026
 
-Estos son los rangos que se manejan en el mercado español, y en los que nos movemos nosotros:
+La primera cifra es la que se maneja en el mercado para una plantilla, que nosotros no hacemos. El resto son nuestros precios:
 
 - **Plantilla configurada** (tema comprado, tus textos y tu logo encima): **600 a 1.500 €**.
-- **Web corporativa a medida** (diseño propio, cinco a diez páginas, SEO técnico, formulario, panel para editar contenido): **desde unos 3.000 €**.
-- **Web corporativa con SEO trabajado, blog e integraciones ligeras** (CRM, calendario de citas, newsletter): **3.500 a 7.000 €**. Es la franja donde entra la mayoría de pymes que se toman la web como canal de venta.
-- **Tienda online a medida**: **desde 6.000 €** una tienda sencilla, y **12.000 a 20.000 €** si se integra con tu ERP o almacén. El desglose completo, con los costes recurrentes de vender online, está en [precio de una tienda online](https://pindia.es/blog/posts/precio-tienda-online/).
+- **Web corporativa a medida** (diseño propio, cinco a diez páginas, SEO técnico, formulario, panel para editar contenido): **desde unos 4.500 €**.
+- **Web corporativa con SEO trabajado, blog e integraciones ligeras** (CRM, calendario de citas, newsletter): **7.000 a 12.000 €**. Es la franja de las pymes que se toman la web como canal de venta.
+- **Tienda online a medida**: **desde 9.000 €** una tienda sencilla, y **12.000 a 20.000 €** si se integra con tu ERP o almacén. El desglose completo, con los costes recurrentes de vender online, está en [precio de una tienda online](https://pindia.es/blog/posts/precio-tienda-online/).
 - **Web con desarrollo propio detrás** (área de cliente, configuradores, multi-idioma, procesos de negocio): a partir de ahí y hasta donde pida el proyecto. Aquí ya no estás comprando una web, estás comprando [software a medida](https://pindia.es/blog/posts/software-a-medida/).
 
-Y una cifra que casi nadie pone en la misma tabla, aunque forma parte del precio: el **mantenimiento**, que en el mercado va de 40 a 200 € al mes y en nuestro caso son 99 € para una web corporativa y 199 € para una pyme con web activa. Volvemos a ello al final, porque es donde se decide si la web fue cara o barata de verdad.
+Los precios no incluyen IVA.
+
+Y una cifra que casi nadie pone en la misma tabla, aunque forma parte del precio: el **mantenimiento**, que en el mercado va de 40 a 200 € al mes y en nuestro caso son 149 € para una web corporativa y 349 € para una pyme con web activa. Volvemos a ello al final, porque es donde se decide si la web fue cara o barata de verdad.
 
 ## Por qué el mismo encargo tiene presupuestos de 400 € y de 8.000 €
 
@@ -46,15 +48,15 @@ Una plantilla. Perfectamente legítimo si lo que necesitas es presencia mínima:
 
 Lo que no vas a tener: velocidad real en móvil, control sobre el código, ni margen para crecer sin rehacerla. Y algo que sorprende a mucha gente, normalmente tampoco tienes la propiedad del resultado si se hizo sobre una plataforma cerrada.
 
-### Entre 1.500 y 3.000 €
+### Entre 1.500 y 4.500 €
 
 La tierra de nadie. Aquí conviven plantillas bien montadas por alguien que sabe lo que hace, y webs a medida muy acotadas: pocas páginas, contenido que aportas tú, sin integraciones. Ambas cosas son razonables, pero son productos distintos y conviene saber cuál te están vendiendo. La pregunta que lo aclara en un minuto está más abajo.
 
-### Entre 3.000 y 7.000 €
+### Entre 4.500 y 12.000 €
 
 Aquí empieza el trabajo a medida con recorrido: arquitectura pensada para lo que vende tu empresa, diseño propio, [SEO técnico](https://pindia.es/blog/posts/posicionamiento-web-santander/) desde el primer día, rendimiento medido, cumplimiento legal resuelto y blog si la estrategia lo pide. Es el tramo donde la web deja de ser una tarjeta de visita y empieza a traer trabajo.
 
-### Por encima de 7.000 €
+### Por encima de 12.000 €
 
 Ya no se presupuesta por "web". Se presupuesta por funcionalidad: qué tiene que hacer el sistema, con qué se integra, cuántos usuarios lo usan y qué pasa cuando falla. Tiendas online con reglas de negocio, áreas privadas, conexiones con el [ERP](https://pindia.es/blog/posts/erp-a-medida/). El precio sale de las horas que cuesta construir eso, no del número de páginas.
 
@@ -88,7 +90,7 @@ Ninguno de estos es un sobrecoste oculto por mala fe. Simplemente se presupuesta
 
 Esta es la única comparación que sirve, y casi nadie la hace.
 
-Una plantilla de 900 € que necesita 4 plugins de pago, se rompe con cada actualización mayor, obliga a un mantenimiento más caro porque hay más piezas que vigilar, y hay que rehacer a los dos años y medio, no ha costado 900 €. Una web a medida de 4.000 € que sigue funcionando y creciendo cinco años después, tampoco ha costado 4.000 €.
+Una plantilla de 900 € que necesita 4 plugins de pago, se rompe con cada actualización mayor, obliga a un mantenimiento más caro porque hay más piezas que vigilar, y hay que rehacer a los dos años y medio, no ha costado 900 €. Una web a medida de 6.000 € que sigue funcionando y creciendo cinco años después, tampoco ha costado 6.000 €.
 
 Cuando compares presupuestos, súmale a cada uno el mantenimiento de 36 meses, las licencias anuales y la probabilidad de rehacerla. El orden de los presupuestos cambia con una frecuencia que sorprende.
 
@@ -128,7 +130,7 @@ Sin entrar en tecnicismos, hay cuatro cosas que deberías tener por escrito:
 
 ## Y el mantenimiento
 
-Se olvida en el presupuesto inicial y luego sorprende. Una web profesional necesita actualizaciones, copias de seguridad probadas, monitorización y alguien a quien llamar. Nuestros planes van de **99 € al mes** para una web corporativa a **199 €** para una pyme con web activa, y suben desde ahí si hay tienda online o integraciones. El detalle completo está en [mantenimiento web](https://pindia.es/blog/posts/mantenimiento-web-empresas-cantabria/).
+Se olvida en el presupuesto inicial y luego sorprende. Una web profesional necesita actualizaciones, copias de seguridad probadas, monitorización y alguien a quien llamar. Nuestros planes van de **149 € al mes** para una web corporativa a **349 €** para una pyme con web activa, y suben desde ahí si hay tienda online o integraciones. El detalle completo está en [mantenimiento web](https://pindia.es/blog/posts/mantenimiento-web-empresas-cantabria/).
 
 ## Cómo presupuestamos en Pindia
 
@@ -138,19 +140,19 @@ No damos un número por teléfono, y desconfía de quien lo haga sin preguntarte
 
 ### ¿Cuánto cuesta una página web en 2026?
 
-Una plantilla configurada entre 600 y 1.500 €, una web corporativa a medida desde unos 3.000 €, y de 3.500 a 7.000 € si lleva SEO trabajado, blog e integraciones. Una tienda online va de 1.500 a 4.000 € sobre una plataforma como Shopify o WooCommerce, y parte de 6.000 € si es a medida. La cifra fiable siempre es un presupuesto cerrado tras analizar el proyecto.
+Una plantilla configurada cuesta en el mercado entre 600 y 1.500 €. Con nosotros, una web corporativa a medida parte de unos 4.500 €, y va de 7.000 a 12.000 € si lleva SEO trabajado, blog e integraciones. Una tienda online parte de 5.000 € sobre una plataforma como Shopify o WooCommerce, y de 9.000 € si es a medida. La cifra fiable siempre es un presupuesto cerrado tras analizar el proyecto. Los precios no incluyen IVA.
 
 ### ¿Cuál es el precio de una página web para una pyme?
 
-La mayoría de pymes que quieren que la web capte clientes acaban entre 3.500 y 7.000 €. Por debajo de 1.500 € normalmente estás comprando una plantilla, que puede ser suficiente si solo necesitas presencia.
+Una pyme que quiere que la web capte clientes se mueve entre 4.500 y 12.000 €, según el SEO, el blog y las integraciones que necesite. Por debajo de 1.500 € normalmente estás comprando una plantilla, que puede ser suficiente si solo necesitas presencia.
 
 ### ¿Por qué hay webs de 400 € y webs de 8.000 €?
 
-Porque no incluyen el mismo trabajo. La de 400 € es una plantilla rellenada, sin análisis previo ni revisión posterior. La de 8.000 € suma más páginas, idiomas o integraciones al trabajo de entender tu negocio, diseño propio, rendimiento, SEO y cumplimiento legal. Entre las dos está la web corporativa a medida, que parte de unos 3.000 €.
+Porque no incluyen el mismo trabajo. La de 400 € es una plantilla rellenada, sin análisis previo ni revisión posterior. La de 8.000 € suma más páginas, idiomas o integraciones al trabajo de entender tu negocio, diseño propio, rendimiento, SEO y cumplimiento legal. Entre las dos está la web corporativa a medida, que parte de unos 4.500 €.
 
 ### ¿Cuánto cuesta mantener una página web al mes?
 
-Entre 40 y 200 € al mes según el alcance. Nuestros planes son de 99 € para una web corporativa y 199 € para una pyme con web activa. Por debajo de 20 € normalmente solo estás pagando alojamiento con otro nombre.
+En el mercado, entre 40 y 200 € al mes según el alcance. Nuestros planes son de 149 € para una web corporativa y 349 € para una pyme con web activa. Por debajo de 20 € normalmente solo estás pagando alojamiento con otro nombre. Los precios no incluyen IVA.
 
 ### ¿Qué precio tiene el diseño de una web, sin el desarrollo?
 
@@ -187,7 +189,7 @@ Si estás valorando hacer o rehacer la web de tu empresa y quieres un presupuest
       "name": "¿Cuánto cuesta una página web en 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Una plantilla configurada entre 600 y 1.500 €, una web corporativa a medida desde unos 3.000 €, y de 3.500 a 7.000 € si lleva SEO trabajado, blog e integraciones. Una tienda online va de 1.500 a 4.000 € sobre una plataforma como Shopify o WooCommerce, y parte de 6.000 € si es a medida. La cifra fiable siempre es un presupuesto cerrado tras analizar el proyecto."
+        "text": "Una plantilla configurada cuesta en el mercado entre 600 y 1.500 €. Con nosotros, una web corporativa a medida parte de unos 4.500 €, y va de 7.000 a 12.000 € si lleva SEO trabajado, blog e integraciones. Una tienda online parte de 5.000 € sobre una plataforma como Shopify o WooCommerce, y de 9.000 € si es a medida. La cifra fiable siempre es un presupuesto cerrado tras analizar el proyecto. Los precios no incluyen IVA."
       }
     },
     {
@@ -195,7 +197,7 @@ Si estás valorando hacer o rehacer la web de tu empresa y quieres un presupuest
       "name": "¿Cuál es el precio de una página web para una pyme?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La mayoría de pymes que quieren que la web capte clientes acaban entre 3.500 y 7.000 €. Por debajo de 1.500 € normalmente estás comprando una plantilla, que puede ser suficiente si solo necesitas presencia."
+        "text": "Una pyme que quiere que la web capte clientes se mueve entre 4.500 y 12.000 €, según el SEO, el blog y las integraciones que necesite. Por debajo de 1.500 € normalmente estás comprando una plantilla, que puede ser suficiente si solo necesitas presencia."
       }
     },
     {
@@ -203,7 +205,7 @@ Si estás valorando hacer o rehacer la web de tu empresa y quieres un presupuest
       "name": "¿Por qué hay webs de 400 € y webs de 8.000 €?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Porque no incluyen el mismo trabajo. La de 400 € es una plantilla rellenada, sin análisis previo ni revisión posterior. La de 8.000 € suma más páginas, idiomas o integraciones al trabajo de entender tu negocio, diseño propio, rendimiento, SEO y cumplimiento legal. Entre las dos está la web corporativa a medida, que parte de unos 3.000 €."
+        "text": "Porque no incluyen el mismo trabajo. La de 400 € es una plantilla rellenada, sin análisis previo ni revisión posterior. La de 8.000 € suma más páginas, idiomas o integraciones al trabajo de entender tu negocio, diseño propio, rendimiento, SEO y cumplimiento legal. Entre las dos está la web corporativa a medida, que parte de unos 4.500 €."
       }
     },
     {
@@ -211,7 +213,7 @@ Si estás valorando hacer o rehacer la web de tu empresa y quieres un presupuest
       "name": "¿Cuánto cuesta mantener una página web al mes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Entre 40 y 200 € al mes según el alcance. Los planes de Pindia son de 99 € para una web corporativa y 199 € para una pyme con web activa. Por debajo de 20 € normalmente solo estás pagando alojamiento con otro nombre."
+        "text": "En el mercado, entre 40 y 200 € al mes según el alcance. Los planes de Pindia son de 149 € para una web corporativa y 349 € para una pyme con web activa. Por debajo de 20 € normalmente solo estás pagando alojamiento con otro nombre. Los precios no incluyen IVA."
       }
     },
     {

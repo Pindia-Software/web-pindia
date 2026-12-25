@@ -523,14 +523,6 @@ ul { padding: 0; list-style: none; }
   align-items: center; margin-top: clamp(3rem, 6vw, 5rem);
 }
 .ar-precio__centro { text-align: center; }
-.ar-toggle {
-  display: inline-flex; padding: 4px; border-radius: var(--r-full); background: #000; margin-bottom: 1.75rem;
-}
-.ar-toggle button {
-  border: 0; background: none; color: var(--beige); font: inherit; font-size: .88rem; font-weight: 600;
-  padding: .55rem 1.1rem; border-radius: var(--r-full); cursor: pointer; min-height: 40px;
-}
-.ar-toggle button[aria-selected="true"] { background: var(--blanco); color: #000; }
 .ar-plan__titulo { font-size: clamp(1.4rem, 2.2vw, 1.9rem); letter-spacing: -.03em; line-height: 1.15; max-width: 20ch; margin-inline: auto; font-weight: 500; }
 .ar-plan__precio { font-size: clamp(3rem, 5.5vw, 4.6rem); font-weight: 700; letter-spacing: -.05em; margin-top: 1.25rem; line-height: 1; }
 .ar-plan__precio small { font-size: .9rem; letter-spacing: 0; font-weight: 500; color: var(--tinta-2); }
@@ -548,7 +540,6 @@ ul { padding: 0; list-style: none; }
 .ar-precio__otros dl > div:last-child { border-bottom: 1px solid var(--linea); }
 .ar-precio__otros dt { font-weight: 600; }
 .ar-precio__otros dd { color: var(--tinta-2); font-size: .92rem; }
-.ar-precio__software { margin-top: 1.25rem; font-size: .88rem; color: var(--tinta-2); }
 
 /* ── 9. FAQ ─────────────────────────────────────────────────── */
 .ar-faq { background: var(--blanco); color: var(--tinta); padding-top: 0; }

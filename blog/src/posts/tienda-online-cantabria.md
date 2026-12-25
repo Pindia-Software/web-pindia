@@ -64,7 +64,7 @@ Eso cambia dos cosas prácticas. La primera es que necesita **alguien dedicado**
 
 ## Cuánto cuesta
 
-Una tienda online sólida de pyme, con catálogo de hasta unos cientos de productos, pagos, envíos, cumplimiento legal y diseño propio, parte de unos **6.000 €**. Con sincronización con el ERP o multi-idioma, se mueve **de 12.000 a 20.000 €**, y una tienda B2B parte de **25.000 €**.
+Una tienda online sólida de pyme, con catálogo de hasta unos cientos de productos, pagos, envíos, cumplimiento legal y diseño propio, parte de unos **9.000 €** si es a medida, y de **5.000 €** sobre una plataforma como Shopify o WooCommerce. Con sincronización con el ERP o multi-idioma, se mueve **de 12.000 a 20.000 €**, y una tienda B2B parte de **25.000 €**. Los precios no incluyen IVA.
 
 La cifra final depende menos del número de productos y más de cuántos sistemas tiene que tocar y de cuánto contenido hay que crear.
 
@@ -82,7 +82,7 @@ No hay una mejor en abstracto. Si tu stock y tus precios viven en un ERP necesit
 
 ### ¿Cuánto cuesta montar una tienda online?
 
-Desde unos 6.000 € una tienda de pyme con catálogo de unos cientos de productos, de 12.000 a 20.000 € con sincronización con el ERP o multi-idioma, y desde 25.000 € si es una tienda B2B. A eso hay que sumar los costes recurrentes de vender online.
+Desde unos 9.000 € una tienda a medida de pyme con catálogo de unos cientos de productos (5.000 € si va sobre una plataforma), de 12.000 a 20.000 € con sincronización con el ERP o multi-idioma, y desde 25.000 € si es una tienda B2B. A eso hay que sumar los costes recurrentes de vender online. Los precios no incluyen IVA.
 
 ### ¿Por qué se retrasan los proyectos de tienda online?
 
@@ -131,7 +131,7 @@ Si estás valorando dar el paso, [hablemos](/contacto/). Empezamos por la operat
       "name": "¿Cuánto cuesta montar una tienda online?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Desde unos 6.000 € una tienda de pyme con catálogo de unos cientos de productos, de 12.000 a 20.000 € con sincronización con el ERP o multi-idioma, y desde 25.000 € si es una tienda B2B. A eso hay que sumar los costes recurrentes de vender online."
+        "text": "Desde unos 9.000 € una tienda a medida de pyme con catálogo de unos cientos de productos (5.000 € si va sobre una plataforma), de 12.000 a 20.000 € con sincronización con el ERP o multi-idioma, y desde 25.000 € si es una tienda B2B. A eso hay que sumar los costes recurrentes de vender online. Los precios no incluyen IVA."
       }
     },
     {

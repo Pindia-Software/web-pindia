@@ -2,25 +2,6 @@
 (() => {
   const reducido = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* Selector de precios (pestañas accesibles) */
-  const tabs = [...document.querySelectorAll('.ar-toggle [role="tab"]')];
-  const activar = (tab) => {
-    tabs.forEach(t => {
-      const sel = t === tab;
-      t.setAttribute('aria-selected', String(sel));
-      t.tabIndex = sel ? 0 : -1;
-      document.getElementById(t.getAttribute('aria-controls')).hidden = !sel;
-    });
-  };
-  tabs.forEach((t, i) => {
-    t.addEventListener('click', () => activar(t));
-    t.addEventListener('keydown', (e) => {
-      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-      const sig = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
-      activar(sig); sig.focus();
-    });
-  });
-
   /* Animaciones ligadas al scroll */
   const crece = document.querySelector('[data-crece]');
   const intro = document.querySelector('.ar-intro');

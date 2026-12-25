@@ -1004,8 +1004,8 @@ document.querySelectorAll('.yt-facade').forEach(wrapper => {
     var ayudas = {
       reunion: 'Cuéntanos en dos líneas tu caso y qué días y horas te vienen bien. Dinos también si prefieres vernos en Bezana o por videollamada.',
       auditoria: 'Dinos qué te preocupa de tu web: si va lenta, si no aparece en Google, si no llegan contactos… Pon la dirección en el campo Web actual.',
-      'desarrollo-software': 'Cuéntanos qué proceso quieres resolver y con qué trabajáis hoy. En software y ERP a medida el presupuesto sale de una reunión y un análisis previo de pago.',
-      'app-movil': 'Cuéntanos qué tiene que hacer la app y quién la va a usar. En apps a medida el presupuesto sale de una reunión y un análisis previo de pago.',
+      'desarrollo-software': 'Cuéntanos qué proceso quieres resolver y con qué trabajáis hoy. En software y ERP a medida el presupuesto sale de una reunión y un análisis previo de pago (1.500 € + IVA).',
+      'app-movil': 'Cuéntanos qué tiene que hacer la app y quién la va a usar. En apps a medida el presupuesto sale de una reunión y un análisis previo de pago (1.500 € + IVA).',
       rediseno: 'Cuéntanos qué no te convence de tu web actual y qué te gustaría que hiciera. Pon la dirección en el campo Web actual.'
     };
     select.addEventListener('change', function () {

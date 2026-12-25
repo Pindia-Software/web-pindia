@@ -286,24 +286,29 @@ El script `scripts/check-precios.mjs` lee las cifras de esta tabla (entre los do
 <!-- precios:inicio -->
 | Servicio | Precio |
 |---|---|
-| Plantilla configurada | de 600 a 1.500 € |
-| Web corporativa a medida | desde 3.000 € |
-| Web con SEO trabajado, blog e integraciones | de 3.500 a 7.000 € |
-| Landing page | de 800 a 1.500 € |
-| Tienda sobre plataforma (Shopify, WooCommerce, PrestaShop) | de 1.500 a 4.000 € |
-| Tienda online a medida | desde 6.000 € |
+| Web corporativa a medida | desde 4.500 € |
+| Web con SEO trabajado, blog e integraciones | de 7.000 a 12.000 € |
+| Landing page | desde 1.800 € |
+| Tienda sobre plataforma, con diseño propio (Shopify, WooCommerce, PrestaShop) | desde 5.000 € |
+| Tienda online a medida | desde 9.000 € |
 | Tienda con integración a ERP o almacén | de 12.000 a 20.000 € |
 | Ecommerce complejo o B2B | desde 25.000 € |
-| Mantenimiento web | 99 € al mes (Básico) · 199 € al mes (Estándar) |
-| SEO continuo | de 300 a 800 € al mes |
-| Auditoría de rendimiento (Core Web Vitals) | de 300 a 600 € |
+| Mantenimiento web | 149 € al mes (Básico) · 349 € al mes (Estándar) |
+| SEO continuo | desde 600 € al mes |
+| Auditoría de rendimiento (Core Web Vitals) | desde 600 € |
 | Auditoría de accesibilidad | de 600 a 1.500 € |
-| Software a medida | desde 6.000 € · de 12.000 a 20.000 € · desde 25.000 € |
-| ERP a medida | de 8.000 a 12.000 € · de 20.000 a 35.000 € · desde 40.000 € |
-| App móvil | de 6.000 a 15.000 € · de 15.000 a 40.000 € · desde 45.000 € |
+| Presupuesto a medida de software, ERP o app | 1.500 € |
+| Software a medida | desde 15.000 €* |
+| ERP a medida | de 20.000 a 35.000 €* · desde 40.000 €* |
+| App móvil | desde 15.000 €* |
 | Integración de la web con el ERP | catálogo en un sentido de 1.500 a 3.000 € · bidireccional con stock y pedidos de 3.500 a 8.000 € · área de cliente desde 5.000 € · configurador B2B de 6.000 a 15.000 € |
 | TrowelApp (SaaS propio) | de 0 a 70 € por usuario al mes · mínimo 299 € al mes, IVA no incluido |
 <!-- precios:fin -->
+
+
+**Tarifa nueva (25-dic-2026), de agencia premium.** No vendemos plantillas: sus 600-1.500 € solo salen en el blog, como precio de mercado. El asterisco de software, ERP y apps acompaña siempre a la cifra y dice que depende del alcance y la funcionalidad, y que el presupuesto riguroso se cobra (1.500 €). Para esos servicios no se promete presupuesto gratis ni en 48 horas; para las webs, sí en 48 horas. La revisión inicial de una web se llama «primera revisión», no «auditoría gratuita». La home solo da el precio de la web; el resto, en cada landing.
+
+**IVA:** todos estos precios van sin IVA, y se dice donde se publican: «+ IVA» en frases cortas y tarjetas, «IVA no incluido» en notas y preguntas frecuentes.
 
 **Qué no es un precio de Pindia** y puede llevar otras cifras: rangos de mercado ("el mantenimiento en el mercado va de 40 a 200 € al mes"), ejemplos de presupuestos ajenos ("webs de 300 € y de 8.000 €"), multas de la AEPD, cuotas de plataformas, comisiones y costes de hora. Al escribirlos, que quede claro en la frase que no es lo que cobra Pindia.
 

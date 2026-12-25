@@ -14,7 +14,7 @@ coverAlt: 'Técnico revisando un servidor con el portátil en un centro de datos
 draft: false
 ---
 
-El **mantenimiento web** es lo que hace que tu web siga funcionando, siendo rápida y estando segura después del día que te la entregaron. Cuesta entre 40 y 200 € al mes según el alcance, y es la diferencia entre una web que dura años y una que un día deja de funcionar sin que nadie se entere.
+El **mantenimiento web** es lo que hace que tu web siga funcionando, siendo rápida y estando segura después del día que te la entregaron. En el mercado cuesta entre 40 y 200 € al mes según el alcance, y es la diferencia entre una web que dura años y una que un día deja de funcionar sin que nadie se entere.
 
 Hay una conversación que tenemos casi cada mes: "nos hicieron la web hace tres años, pagamos, y no hemos vuelto a saber del que la hizo". Funcionar funciona. Pero en algún momento se rompe el formulario, o WordPress avisa de una actualización crítica, o aparece un error de SSL. Y entonces empieza la película.
 
@@ -58,11 +58,13 @@ Y el reverso: pagar 200 € por una web de cinco páginas que no cambia nunca ta
 
 En Pindia lo tenemos en tres niveles, sin letra pequeña. **No somos los baratos y no queremos competir por precio**, así que te ahorramos el regateo: si buscas la cifra más baja, la vas a encontrar fuera. Lo que cuesta más caro es lo que hace que no te enteres de que algo se ha roto, porque se arregló antes: actualizaciones probadas en staging, copias que se restauran de verdad y una persona con nombre a la que llamar.
 
-- **Básico, 99 €/mes**: actualizaciones, copias diarias con prueba de restauración, monitorización de caídas y soporte. Para una web corporativa que cambia poco.
-- **Estándar, 199 €/mes**: todo lo del Básico + **4 horas mensuales** de cambios, entorno de *staging* e informe mensual legible. Para la pyme con web activa.
+- **Básico, 149 €/mes**: actualizaciones, copias diarias con prueba de restauración, monitorización de caídas y soporte. Para una web corporativa que cambia poco.
+- **Estándar, 349 €/mes**: todo lo del Básico + **4 horas mensuales** de cambios, entorno de *staging* e informe mensual legible. Para la pyme con web activa.
 - **Avanzado**: para tienda online o web con integraciones, donde hay que vigilar pasarela de pago, stock y rendimiento de forma continua. No lleva tarifa fija porque no hay dos casos iguales; se presupuesta sobre lo que tengas montado.
 
-Los tienes con el detalle completo en **[nuestra página de mantenimiento web](https://pindia.es/servicios/mantenimiento-web)**. Y si no sabes qué estás pagando ahora, te lo auditamos gratis.
+Los precios no incluyen IVA.
+
+Los tienes con el detalle completo en **[nuestra página de mantenimiento web](https://pindia.es/servicios/mantenimiento-web)**. Y si no sabes qué estás pagando ahora, hacemos una primera revisión.
 
 ## Qué debe poner en tu contrato de mantenimiento
 
@@ -121,9 +123,9 @@ Somos una empresa de desarrollo de software y [agencia de diseño web en Santand
 
 Cada cliente tiene su persona de contacto, sus copias se prueban de verdad, y los partes mensuales son legibles para alguien no técnico.
 
-**¿No sabes qué mantenimiento tienes contratado?** Te lo miramos gratis y te decimos qué encontramos, aunque luego no nos contrates.
+**¿No sabes qué mantenimiento tienes contratado?** Hacemos una primera revisión y te decimos qué encontramos, aunque luego no nos contrates.
 
-**[Ver planes de mantenimiento](https://pindia.es/servicios/mantenimiento-web)** · **[Auditoría gratuita de tu web](https://pindia.es/contacto/)**
+**[Ver planes de mantenimiento](https://pindia.es/servicios/mantenimiento-web)** · **[Pide una primera revisión de tu web](https://pindia.es/contacto/)**
 
 ## Preguntas frecuentes
 
@@ -133,7 +135,7 @@ Es el conjunto de tareas que mantienen una web funcionando, segura y actualizada
 
 ### ¿Cuánto cuesta el mantenimiento de una página web al mes?
 
-Entre 40 y 200 € mensuales según el alcance. Con soporte real, horas incluidas y copias que se restauran de verdad, una web corporativa de pyme se mueve en la parte alta de esa horquilla. Por debajo de 20 € normalmente solo estás pagando hosting.
+En el mercado, entre 40 y 200 € mensuales según el alcance. Con soporte real, horas incluidas y copias que se restauran de verdad, una web corporativa de pyme se mueve en la parte alta de esa horquilla o por encima: nuestros planes parten de 149 €, IVA no incluido. Por debajo de 20 € normalmente solo estás pagando hosting.
 
 ### ¿Es obligatorio el mantenimiento web?
 
@@ -157,7 +159,7 @@ Más que una web corporativa, porque hay que vigilar la pasarela de pago, el sto
 
 ### ¿Cuánto cuesta el mantenimiento web en Pindia?
 
-Trabajamos con tres planes: Básico 99 €/mes, Estándar 199 €/mes (con 4 horas mensuales de cambios incluidas) y Avanzado, sin tarifa fija, presupuestado a medida para tiendas online o webs con integraciones. Todos incluyen copias con prueba de restauración, monitorización y soporte con persona de contacto. Los ves en detalle en nuestra [página de mantenimiento web](https://pindia.es/servicios/mantenimiento-web).
+Trabajamos con tres planes: Básico 149 €/mes, Estándar 349 €/mes (con 4 horas mensuales de cambios incluidas) y Avanzado, sin tarifa fija, presupuestado a medida para tiendas online o webs con integraciones. Todos incluyen copias con prueba de restauración, monitorización y soporte con persona de contacto. Los ves en detalle en nuestra [página de mantenimiento web](https://pindia.es/servicios/mantenimiento-web). Los precios no incluyen IVA.
 
 ## Más en el blog
 
@@ -184,7 +186,7 @@ Trabajamos con tres planes: Básico 99 €/mes, Estándar 199 €/mes (con 4 hor
       "name": "¿Cuánto cuesta el mantenimiento de una página web al mes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Entre 40 y 200 € mensuales según el alcance. Con soporte real, horas incluidas y copias que se restauran de verdad, una web corporativa de pyme se mueve en la parte alta de esa horquilla. Por debajo de 20 € normalmente solo estás pagando hosting."
+        "text": "En el mercado, entre 40 y 200 € mensuales según el alcance. Con soporte real, horas incluidas y copias que se restauran de verdad, una web corporativa de pyme se mueve en la parte alta de esa horquilla o por encima: nuestros planes parten de 149 €, IVA no incluido. Por debajo de 20 € normalmente solo estás pagando hosting."
       }
     },
     {
@@ -232,7 +234,7 @@ Trabajamos con tres planes: Básico 99 €/mes, Estándar 199 €/mes (con 4 hor
       "name": "¿Cuánto cuesta el mantenimiento web en Pindia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tres planes: Básico 99 €/mes, Estándar 199 €/mes (con 4 horas mensuales de cambios incluidas) y Avanzado, sin tarifa fija, presupuestado a medida para tiendas online o webs con integraciones. Todos incluyen copias con prueba de restauración, monitorización y soporte con persona de contacto."
+        "text": "Tres planes: Básico 149 €/mes, Estándar 349 €/mes (con 4 horas mensuales de cambios incluidas) y Avanzado, sin tarifa fija, presupuestado a medida para tiendas online o webs con integraciones. Todos incluyen copias con prueba de restauración, monitorización y soporte con persona de contacto. Los precios no incluyen IVA."
       }
     }
   ]

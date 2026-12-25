@@ -100,7 +100,7 @@ Cuatro preguntas que separan bastante bien:
 
 ## Cuánto cuesta y cuánto se tarda
 
-Un proyecto de desarrollo ecommerce va de unos 1.500 a 4.000 € si es una plataforma configurada, desde 6.000 € una tienda a medida sencilla, de 12.000 a 20.000 € con integración a ERP y desde 25.000 € un ecommerce complejo o B2B. El plazo, entre 6 y 12 semanas para complejidad media.
+Un proyecto de desarrollo ecommerce parte de unos 5.000 € si va sobre una plataforma con diseño propio, de 9.000 € si es una tienda a medida sencilla, va de 12.000 a 20.000 € con integración a ERP y parte de 25.000 € en un ecommerce complejo o B2B. El plazo, entre 6 y 12 semanas para complejidad media. Los precios no incluyen IVA.
 
 El desglose completo, con los costes recurrentes que no aparecen en el presupuesto de desarrollo, está en [precio de una tienda online](https://pindia.es/blog/posts/precio-tienda-online/).
 
@@ -116,7 +116,7 @@ Es el diseño y la construcción del sistema que sostiene una venta online: cat�
 
 ### ¿Cuánto cuesta un proyecto de desarrollo ecommerce?
 
-De 1.500 a 4.000 € una plataforma configurada, desde 6.000 € una tienda a medida sencilla, de 12.000 a 20.000 € con integración a ERP y desde 25.000 € un ecommerce complejo o B2B. A eso hay que sumar los costes recurrentes de vender online.
+Desde 5.000 € sobre una plataforma con diseño propio, desde 9.000 € una tienda a medida sencilla, de 12.000 a 20.000 € con integración a ERP y desde 25.000 € un ecommerce complejo o B2B. A eso hay que sumar los costes recurrentes de vender online. Los precios no incluyen IVA.
 
 ### ¿Cuánto se tarda en desarrollar una tienda online?
 
@@ -165,7 +165,7 @@ Si tienes un proyecto de ecommerce entre manos, o una tienda que se te ha quedad
       "name": "¿Cuánto cuesta un proyecto de desarrollo ecommerce?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "De 1.500 a 4.000 € una plataforma configurada, desde 6.000 € una tienda a medida sencilla, de 12.000 a 20.000 € con integración a ERP y desde 25.000 € un ecommerce complejo o B2B. A eso hay que sumar los costes recurrentes de vender online."
+        "text": "Desde 5.000 € sobre una plataforma con diseño propio, desde 9.000 € una tienda a medida sencilla, de 12.000 a 20.000 € con integración a ERP y desde 25.000 € un ecommerce complejo o B2B. A eso hay que sumar los costes recurrentes de vender online. Los precios no incluyen IVA."
       }
     },
     {

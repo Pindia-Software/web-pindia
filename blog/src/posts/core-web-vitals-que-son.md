@@ -115,7 +115,7 @@ Y hay un punto en el que optimizar deja de salir a cuenta y compensa más un [di
 
 ## Cuánto cuesta arreglarlo
 
-Una auditoría de rendimiento con datos de usuario real y un plan priorizado se mueve entre 300 y 600 euros. Aplicar las mejoras, según el alcance, entre 600 y 2.000.
+Una auditoría de rendimiento con datos de usuario real y un plan priorizado cuesta desde 600 euros. Aplicar las mejoras se presupuesta aparte, según lo que salga. Los precios no incluyen IVA.
 
 En la mayoría de pymes se amortiza en pocos meses, y no por el SEO: por la gente que sí llega a ver la web.
 

@@ -99,7 +99,7 @@ Las herramientas automáticas (Axe, WAVE, Lighthouse) detectan en torno a un ter
 
 El resto exige revisión manual: recorrer la web con teclado, escucharla con lector de pantalla, comprobar que los mensajes de error se anuncian, verificar que el contenido tiene sentido leído en orden. Eso lo hace una persona, tarda, y es la parte que separa un informe útil de un PDF de capturas.
 
-Una auditoría de accesibilidad sobre una web de pyme, con revisión manual e informe priorizado, se mueve entre 600 y 1.500 euros. La refactorización posterior depende de lo que salga, y es donde cambia mucho según cómo esté construida la web: sobre un [diseño web a medida](https://pindia.es/servicios/diseno-web) se toca el marcado y ya está, sobre una plantilla cerrada a veces no hay por dónde entrar.
+Una auditoría de accesibilidad sobre una web de pyme, con revisión manual e informe priorizado, se mueve entre 600 y 1.500 euros, IVA no incluido. La refactorización posterior depende de lo que salga, y es donde cambia mucho según cómo esté construida la web: sobre un [diseño web a medida](https://pindia.es/servicios/diseno-web) se toca el marcado y ya está, sobre una plantilla cerrada a veces no hay por dónde entrar.
 
 ## Cuesta mucho menos antes que después
 
@@ -139,7 +139,7 @@ No. Un script externo no puede describir tus imágenes, reordenar tu HTML ni eti
 
 ### ¿Cuánto cuesta hacer accesible una web?
 
-Una auditoría con revisión manual e informe priorizado, entre 600 y 1.500 euros. La corrección depende de cómo esté construida la web: si es a medida suele ser asumible, y si es una plantilla con constructor visual a veces sale más a cuenta rehacerla.
+Una auditoría con revisión manual e informe priorizado, entre 600 y 1.500 euros. La corrección depende de cómo esté construida la web: si es a medida suele ser asumible, y si es una plantilla con constructor visual a veces sale más a cuenta rehacerla. Los precios no incluyen IVA.
 
 ### ¿Qué pasa si mi web no es accesible?
 
@@ -196,7 +196,7 @@ Si tienes que acreditar accesibilidad para un pliego o quieres saber a qué dist
       "name": "¿Cuánto cuesta hacer accesible una web?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Una auditoría con revisión manual e informe priorizado, entre 600 y 1.500 euros. La corrección depende de cómo esté construida la web: si es a medida suele ser asumible, y si es una plantilla con constructor visual a veces sale más a cuenta rehacerla."
+        "text": "Una auditoría con revisión manual e informe priorizado, entre 600 y 1.500 euros. La corrección depende de cómo esté construida la web: si es a medida suele ser asumible, y si es una plantilla con constructor visual a veces sale más a cuenta rehacerla. Los precios no incluyen IVA."
       }
     },
     {

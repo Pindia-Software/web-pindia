@@ -96,7 +96,7 @@ Cuatro meses después estaba entre los tres primeros resultados para la búsqued
 
 ## Cuánto cuesta
 
-Una web de restaurante completa, con carta gestionable, reservas integradas y SEO local trabajado, parte de unos **3.000 €**. Si entran multi-idioma, integración con el TPV o fidelización, se mueve de 3.500 a 7.000 €. La sesión de fotos va aparte.
+Una web de restaurante completa, con carta gestionable, reservas integradas y SEO local trabajado, parte de unos **4.500 €**. Si entran multi-idioma, integración con el TPV o fidelización, se mueve de 7.000 a 12.000 €. La sesión de fotos va aparte. Los precios no incluyen IVA.
 
 Los tramos del resto de proyectos web están en [cuánto cuesta una página web](https://pindia.es/blog/posts/precio-pagina-web-cantabria/).
 
@@ -104,7 +104,7 @@ Los tramos del resto de proyectos web están en [cuánto cuesta una página web]
 
 ### ¿Cuánto cuesta la web de un restaurante?
 
-Desde unos 3.000 € una web completa con carta gestionable, reservas integradas y SEO local, y de 3.500 a 7.000 € si añades multi-idioma, integración con el TPV o fidelización. La fotografía profesional se presupuesta aparte.
+Desde unos 4.500 € una web completa con carta gestionable, reservas integradas y SEO local, y de 7.000 a 12.000 € si añades multi-idioma, integración con el TPV o fidelización. La fotografía profesional se presupuesta aparte. Los precios no incluyen IVA.
 
 ### ¿Es mejor tener la carta en PDF o como página web?
 
@@ -149,7 +149,7 @@ Si tienes un restaurante y la web no te trae reservas, [hablemos](/contacto/). E
       "name": "¿Cuánto cuesta la web de un restaurante?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Desde unos 3.000 € una web completa con carta gestionable, reservas integradas y SEO local, y de 3.500 a 7.000 € si añades multi-idioma, integración con el TPV o fidelización. La fotografía profesional se presupuesta aparte."
+        "text": "Desde unos 4.500 € una web completa con carta gestionable, reservas integradas y SEO local, y de 7.000 a 12.000 € si añades multi-idioma, integración con el TPV o fidelización. La fotografía profesional se presupuesta aparte. Los precios no incluyen IVA."
       }
     },
     {

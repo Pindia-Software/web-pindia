@@ -64,7 +64,7 @@ Y tiene una consecuencia práctica incómoda: si tu proveedor te presupuesta una
 
 ## Cuánto cuesta
 
-Una landing bien hecha, con estructura, diseño, mensaje trabajado y la integración con tu sistema de contacto, parte de **800 a 1.500 euros** según el nivel. Lo que mueve el precio hacia arriba es el trabajo de mensaje, si lo escribimos nosotros, y las integraciones.
+Una landing bien hecha, con estructura, diseño, mensaje trabajado y la integración con tu sistema de contacto, parte de **1.800 euros**. Lo que mueve el precio hacia arriba es el trabajo de mensaje, si lo escribimos nosotros, y las integraciones. Los precios no incluyen IVA.
 
 Una landing barata sin trabajo de mensaje y sin medición es un gasto, no una inversión, sobre todo si detrás vas a poner presupuesto de publicidad: estarás pagando por llevar gente a una página que no cierra.
 
@@ -84,7 +84,7 @@ La home sirve a perfiles distintos que llegan por motivos distintos, así que ti
 
 ### ¿Cuánto cuesta una landing page?
 
-Entre 800 y 1.500 euros una landing bien hecha, con estructura, diseño, trabajo de mensaje e integración con tu sistema de contacto. Lo que más mueve el precio es quién escribe los textos y las integraciones que necesite.
+Desde 1.800 euros una landing bien hecha, con estructura, diseño, trabajo de mensaje e integración con tu sistema de contacto. Lo que más mueve el precio es quién escribe los textos y las integraciones que necesite. Los precios no incluyen IVA.
 
 ### ¿Por qué mi landing no convierte?
 
@@ -129,7 +129,7 @@ Si estás poniendo dinero en campañas y las consultas no llegan, [hablemos](/co
       "name": "¿Cuánto cuesta una landing page?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Entre 800 y 1.500 euros una landing bien hecha, con estructura, diseño, trabajo de mensaje e integración con tu sistema de contacto. Lo que más mueve el precio es quién escribe los textos y las integraciones que necesite."
+        "text": "Desde 1.800 euros una landing bien hecha, con estructura, diseño, trabajo de mensaje e integración con tu sistema de contacto. Lo que más mueve el precio es quién escribe los textos y las integraciones que necesite. Los precios no incluyen IVA."
       }
     },
     {

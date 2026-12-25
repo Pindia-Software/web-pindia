@@ -16,17 +16,17 @@ draft: false
 
 La respuesta corta: **si el trabajo de tu web es publicar contenido que edita tu equipo, WordPress**. Si tu web tiene que hacer algo (calcular, reservar, configurar, hablar con tu ERP, cargar en medio segundo), **desarrollo a medida**. Y si solo necesitas existir con dignidad durante un año, **una plantilla decente**, sin complejos.
 
-El problema es que casi nadie plantea la pregunta así. Se plantea como una guerra de religión, normalmente por parte de quien solo sabe hacer una de las tres. Nosotros hacemos las tres, incluido el [desarrollo web a medida](https://pindia.es/servicios/diseno-web), así que vamos a comparar sin bando.
+El problema es que casi nadie plantea la pregunta así. Se plantea como una guerra de religión, normalmente por parte de quien solo sabe hacer una de las tres. Nosotros hacemos dos, WordPress trabajado y a medida (plantillas, no), incluido el [desarrollo web a medida](https://pindia.es/servicios/diseno-web), así que vamos a comparar sin bando.
 
 ## Son tres opciones, no dos
 
 El debate se suele presentar como "WordPress o a medida", y ahí ya se pierde información. En la práctica hay tres productos distintos con precios y consecuencias distintas:
 
-**Una plantilla configurada.** Compras un tema, se rellena con tus textos y tu logo, y se publica. Entre 600 y 1.500 €. Existe, se ve bien en las capturas y funciona el primer día.
+**Una plantilla configurada.** Compras un tema, se rellena con tus textos y tu logo, y se publica. En el mercado, entre 600 y 1.500 €. Existe, se ve bien en las capturas y funciona el primer día.
 
 **WordPress trabajado.** El mismo CMS, pero con criterio: tema hijo, solo los plugins necesarios, estructura pensada para tu negocio, rendimiento vigilado y un editor que tu equipo entiende. Ya no es "poner una plantilla", es un proyecto. Se mueve en la franja de una web corporativa seria.
 
-**Desarrollo a medida.** La web se construye desde tu problema, con el stack que pida el caso. Desde unos 3.000 € una corporativa, y sube según lo que tenga que hacer.
+**Desarrollo a medida.** La web se construye desde tu problema, con el stack que pida el caso. Desde unos 4.500 € una corporativa, y sube según lo que tenga que hacer. Los precios no incluyen IVA.
 
 Confundir la primera con la segunda es el origen de casi todas las decepciones con WordPress. "WordPress es lento y se rompe" casi siempre significa "compré una plantilla con veinte plugins y nadie la mantiene".
 
@@ -72,7 +72,7 @@ Aquí está el error más caro del sector, y no tiene que ver con WordPress.
 
 Una plantilla arrastra todo lo que no usas. Un tema comercial trae funciones para mil casos de uso y tu web las carga todas aunque uses tres. Encima, los huecos que deja se tapan con plugins, muchos de suscripción anual. Acabas con una web que carga cuatro veces lo necesario, cuesta más de mantener porque hay más piezas que vigilar, y en la que cualquier cambio de fondo choca con las decisiones que tomó el autor del tema.
 
-La comparación correcta no es "900 € contra 3.000 €". Es esto, a tres años:
+La comparación correcta no es "900 € contra 4.500 €". Es esto, a tres años:
 
 - **Plantilla**: precio inicial bajo, licencias anuales, mantenimiento más caro (más piezas), y una probabilidad alta de rehacerla al segundo o tercer año.
 - **A medida**: precio inicial más alto, sin licencias, mantenimiento más barato, y una vida útil que se mide en años y se amplía por partes.

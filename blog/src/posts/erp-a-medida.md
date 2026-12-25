@@ -93,9 +93,11 @@ Un ERP lo usa gente cada día, así que la formación es parte del proyecto. Y c
 
 Depende del alcance, pero para situarte:
 
-- **Un módulo o sistema de gestión acotado** (por ejemplo, solo producción o solo stock, con una integración): **desde unos 8.000 a 12.000 €**.
-- **Un ERP a medida con varios módulos** e integraciones para una pyme: **desde 20.000 a 35.000 €**.
-- **Un sistema completo** para una empresa con operativa compleja o varias sedes: **desde 40.000 €** en adelante.
+- **Un módulo o sistema de gestión acotado** (por ejemplo, solo producción o solo stock): es [software a medida](https://pindia.es/blog/posts/software-a-medida/), **desde 15.000 €**\*.
+- **Un ERP a medida con varios módulos** e integraciones para una pyme: **de 20.000 a 35.000 €**\*.
+- **Un sistema completo** para una empresa con operativa compleja o varias sedes: **desde 40.000 €**\* en adelante.
+
+\* Depende del alcance y la funcionalidad del software a desarrollar. Para dar un precio hace falta un presupuesto riguroso, y ese trabajo se cobra: **1.500 €** por el presupuesto a medida. Los precios no incluyen IVA.
 
 Los factores que mueven el precio: número de módulos, integraciones con otros sistemas, número de usuarios, complejidad de la producción y si los datos ya existen o hay que migrarlos.
 
@@ -140,7 +142,7 @@ Eso significa tres cosas para tu proyecto: que la arquitectura y la seguridad no
 
 Trabajamos desde Santa Cruz de Bezana para toda Cantabria y España.
 
-**[Cuéntanos cómo trabaja tu empresa y te damos presupuesto en 48h](https://pindia.es/contacto/)**
+**[Cuéntanos cómo trabaja tu empresa](https://pindia.es/contacto/)**
 
 Y si vemos que con un ERP estándar resuelves, te lo diremos. Preferimos perder un proyecto a venderte algo que no necesitas.
 
@@ -152,7 +154,7 @@ Un sistema de gestión desarrollado específicamente para una empresa y sus proc
 
 ### ¿Cuánto cuesta un ERP a medida?
 
-Desde unos 8.000 a 12.000 € un sistema acotado, desde 20.000 a 35.000 € un ERP con varios módulos para una pyme y desde 40.000 € un sistema completo o multisede. Depende de los módulos, las integraciones, los usuarios y la migración de datos. Compara siempre el coste a varios años frente a las licencias y la consultoría de un ERP estándar.
+Desde 15.000 € un módulo acotado, de 20.000 a 35.000 € un ERP con varios módulos para una pyme y desde 40.000 € un sistema completo o multisede. Para dar un precio cerrado hacemos antes un presupuesto a medida, que cuesta 1.500 €. Depende de los módulos, las integraciones, los usuarios y la migración de datos. Compara siempre el coste a varios años frente a las licencias y la consultoría de un ERP estándar. Los precios no incluyen IVA.
 
 ### ¿Qué diferencia hay entre un ERP a medida y uno estándar como SAP u Odoo?
 
@@ -199,7 +201,7 @@ Sí. Un ERP a medida puede sincronizar productos, stock, precios y pedidos con t
       "name": "¿Cuánto cuesta un ERP a medida?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Desde unos 8.000-12.000 € un sistema acotado, desde 20.000-35.000 € un ERP con varios módulos para una pyme y desde 40.000 € un sistema completo o multisede. Depende de los módulos, las integraciones, los usuarios y la migración de datos. Compara siempre el coste a varios años frente a las licencias y la consultoría de un ERP estándar."
+        "text": "Desde 15.000 € un módulo acotado, de 20.000 a 35.000 € un ERP con varios módulos para una pyme y desde 40.000 € un sistema completo o multisede. Para dar un precio cerrado hacemos antes un presupuesto a medida, que cuesta 1.500 €. Depende de los módulos, las integraciones, los usuarios y la migración de datos. Compara siempre el coste a varios años frente a las licencias y la consultoría de un ERP estándar. Los precios no incluyen IVA."
       }
     },
     {

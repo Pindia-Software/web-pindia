@@ -14,18 +14,20 @@ coverAlt: 'Dueño de un pequeño comercio consultando pedidos en el portátil ju
 draft: false
 ---
 
-Montar una tienda online cuesta **desde unos 1.500 € sobre una plataforma estándar** y **desde unos 6.000 € a medida**. Pero ese número es el que menos importa, y es justo el único que casi todo el mundo compara.
+Montar una tienda online cuesta **desde unos 5.000 € sobre una plataforma estándar** y **desde unos 9.000 € a medida**, IVA no incluido. Pero ese número es el que menos importa, y es justo el único que casi todo el mundo compara.
 
 Un ecommerce no se paga una vez: se paga cada mes y en cada venta, y ese reparto cambia mucho según vayas con una plataforma cerrada o con una [tienda online a medida](https://pindia.es/servicios/tienda-online). Comisión de la pasarela, cuota de la plataforma, aplicaciones de pago, transporte, devoluciones y un mantenimiento más caro que el de una web normal. Este artículo pone números a las dos partes, porque la decisión sensata sale de sumarlas.
 
 ## Cuánto cuesta desarrollar una tienda online
 
-Los tramos que se manejan en el mercado español:
+Estos son nuestros precios:
 
-- **Plataforma estándar configurada** (Shopify, WooCommerce o PrestaShop con una plantilla, catálogo cargado, pagos y envíos básicos): **1.500 a 4.000 €**.
-- **Tienda a medida sencilla** (catálogo acotado, pagos estándar, sin integraciones): **desde unos 6.000 €**.
+- **Tienda sobre plataforma** (Shopify, WooCommerce o PrestaShop con diseño propio, pagos y envíos configurados): **desde unos 5.000 €**.
+- **Tienda a medida sencilla** (catálogo acotado, pagos estándar, sin integraciones): **desde unos 9.000 €**.
 - **Tienda con integración a tu ERP o almacén** y reglas de negocio propias: **12.000 a 20.000 €**.
 - **Ecommerce complejo** (B2B, multi-almacén, catálogo grande, varias integraciones): **desde 25.000 €** en adelante.
+
+Los precios no incluyen IVA.
 
 Los factores que mueven ese número no son los que la gente espera. El número de productos pesa poco: cargar quinientas referencias bien estructuradas es un proceso, no quinientos trabajos. Lo que mueve el precio es cuántos sistemas tiene que tocar la tienda, si la venta es B2C o B2B, cuántas reglas de precio o de descuento hay, y si el catálogo ya existe en algún sitio o hay que construirlo desde cero.
 
@@ -59,11 +61,11 @@ Es una cuenta incómoda porque casi siempre sale peor de lo previsto, y por eso 
 
 Es la única comparación honesta. Dos escenarios, con cifras conservadoras:
 
-**Plataforma estándar.** 3.000 € de puesta en marcha, unos 60 € al mes de cuota, unos 100 € al mes en aplicaciones, mantenimiento y ajustes. A 36 meses: alrededor de **8.700 €**, sin contar comisiones ni una posible migración cuando la plataforma se te quede corta.
+**Plataforma estándar.** 5.000 € de puesta en marcha, unos 60 € al mes de cuota, unos 100 € al mes en aplicaciones, mantenimiento y ajustes. A 36 meses: alrededor de **10.700 €**, sin contar comisiones ni una posible migración cuando la plataforma se te quede corta.
 
-**Tienda a medida sencilla.** 6.000 € de desarrollo, sin cuota de plataforma, sin aplicaciones de suscripción, mantenimiento superior al de una web normal. A 36 meses: en el mismo orden de magnitud, y sin el techo funcional.
+**Tienda a medida sencilla.** 9.000 € de desarrollo, sin cuota de plataforma, sin aplicaciones de suscripción, mantenimiento superior al de una web normal. A 36 meses: en el mismo orden de magnitud, y sin el techo funcional.
 
-No decimos que a medida gane siempre, porque no gana siempre. Decimos que la diferencia real a tres años es mucho menor que la diferencia entre 3.000 y 6.000 €, y que casi nadie hace esta cuenta antes de decidir. Cuándo compensa cada opción lo desarrollamos en [tienda online a medida](https://pindia.es/blog/posts/tienda-online-a-medida/).
+No decimos que a medida gane siempre, porque no gana siempre. Decimos que la diferencia real a tres años es mucho menor que la diferencia entre 5.000 y 9.000 €, y que casi nadie hace esta cuenta antes de decidir. Cuándo compensa cada opción lo desarrollamos en [tienda online a medida](https://pindia.es/blog/posts/tienda-online-a-medida/).
 
 ## El coste que siempre se subestima: el catálogo
 
@@ -105,7 +107,7 @@ Miramos primero qué vendes, a quién y con qué operativa detrás, porque de ah
 
 ### ¿Cuánto cuesta una tienda online?
 
-Desde unos 1.500 a 4.000 € sobre una plataforma estándar configurada, y desde unos 6.000 € a medida. Con integración a ERP o almacén, de 12.000 a 20.000 €, y un ecommerce complejo o B2B parte de 25.000 €. A eso hay que sumar los costes recurrentes, que en un ecommerce son la mitad de la historia.
+Desde unos 5.000 € sobre una plataforma como Shopify o WooCommerce con diseño propio, y desde unos 9.000 € a medida. Con integración a ERP o almacén, de 12.000 a 20.000 €, y un ecommerce complejo o B2B parte de 25.000 €. A eso hay que sumar los costes recurrentes, que en un ecommerce son la mitad de la historia. Los precios no incluyen IVA.
 
 ### ¿Cuánto cuesta mantener una tienda online al mes?
 
@@ -150,7 +152,7 @@ Si estás valorando montar una tienda online y quieres el precio de desarrollo y
       "name": "¿Cuánto cuesta una tienda online?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Desde unos 1.500 a 4.000 € sobre una plataforma estándar configurada, y desde unos 6.000 € a medida. Con integración a ERP o almacén, de 12.000 a 20.000 €, y un ecommerce complejo o B2B parte de 25.000 €. A eso hay que sumar los costes recurrentes, que en un ecommerce son la mitad de la historia."
+        "text": "Desde unos 5.000 € sobre una plataforma como Shopify o WooCommerce con diseño propio, y desde unos 9.000 € a medida. Con integración a ERP o almacén, de 12.000 a 20.000 €, y un ecommerce complejo o B2B parte de 25.000 €. A eso hay que sumar los costes recurrentes, que en un ecommerce son la mitad de la historia. Los precios no incluyen IVA."
       }
     },
     {

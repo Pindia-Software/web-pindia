@@ -100,9 +100,11 @@ Una tienda vive: pasarelas que cambian, dependencias que se actualizan, campaña
 
 Depende del alcance, pero para situarte:
 
-- **Una tienda a medida sencilla** (catálogo acotado, pagos estándar, sin integraciones): **desde unos 6.000 €**.
+- **Una tienda a medida sencilla** (catálogo acotado, pagos estándar, sin integraciones): **desde unos 9.000 €**.
 - **Una tienda con integración a tu ERP o almacén** y reglas de negocio propias: **desde 12.000 a 20.000 €**.
 - **Un ecommerce complejo** (B2B, multi-almacén, catálogo grande, varias integraciones): **desde 25.000 €** en adelante.
+
+Los precios no incluyen IVA.
 
 Los factores que mueven el precio: tamaño y complejidad del catálogo, integraciones con otros sistemas, tipo de venta (B2C o B2B), pasarelas de pago y si los datos y productos ya existen o hay que migrarlos.
 
@@ -159,7 +161,7 @@ Un ecommerce desarrollado específicamente para un negocio y su catálogo, en lu
 
 ### ¿Cuánto cuesta una tienda online a medida?
 
-Desde unos 6.000 € una tienda sencilla, desde 12.000 a 20.000 € una con integración a tu ERP y reglas propias, y desde 25.000 € un ecommerce complejo o B2B. Depende del catálogo, las integraciones, el tipo de venta y las pasarelas. Compara el coste a tres años frente a la cuota y las comisiones de una plataforma estándar.
+Desde unos 9.000 € una tienda sencilla, desde 12.000 a 20.000 € una con integración a tu ERP y reglas propias, y desde 25.000 € un ecommerce complejo o B2B. Depende del catálogo, las integraciones, el tipo de venta y las pasarelas. Compara el coste a tres años frente a la cuota y las comisiones de una plataforma estándar. Los precios no incluyen IVA.
 
 ### ¿Qué es mejor, Shopify o una tienda a medida?
 
@@ -208,7 +210,7 @@ Sí. Se migran productos, categorías, clientes y pedidos, y se cuidan las redir
       "name": "¿Cuánto cuesta una tienda online a medida?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Desde unos 6.000 € una tienda sencilla, desde 12.000 a 20.000 € una con integración a tu ERP y reglas propias, y desde 25.000 € un ecommerce complejo o B2B. Depende del catálogo, las integraciones, el tipo de venta y las pasarelas. Compara el coste a tres años frente a la cuota y las comisiones de una plataforma estándar."
+        "text": "Desde unos 9.000 € una tienda sencilla, desde 12.000 a 20.000 € una con integración a tu ERP y reglas propias, y desde 25.000 € un ecommerce complejo o B2B. Depende del catálogo, las integraciones, el tipo de venta y las pasarelas. Compara el coste a tres años frente a la cuota y las comisiones de una plataforma estándar. Los precios no incluyen IVA."
       }
     },
     {

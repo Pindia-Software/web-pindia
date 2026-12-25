@@ -93,8 +93,10 @@ Si fallas en tres o más, no tienes un problema de diseño: tienes una web que n
 
 Depende del alcance, pero para situarte, y hablando de webs bien hechas (no plantillas):
 
-- **Una web corporativa profesional a medida** (varias páginas, SEO base, responsive, legal): **desde unos 3.000 €**.
-- **Una web con SEO trabajado, blog e integraciones** (CRM, reservas, newsletter): **de 3.500 a 7.000 €**. Si además necesita desarrollo propio o funcionalidades específicas, se presupuesta según el alcance.
+- **Una web corporativa profesional a medida** (varias páginas, SEO base, responsive, legal): **desde unos 4.500 €**.
+- **Una web con SEO trabajado, blog e integraciones** (CRM, reservas, newsletter): **de 7.000 a 12.000 €**. Si además necesita desarrollo propio o funcionalidades específicas, se presupuesta según el alcance.
+
+Los precios no incluyen IVA.
 
 Lo barato de verdad no es la plantilla de 300 €: es la web que te trae clientes. Antes de comparar presupuestos por precio, compáralos por lo que incluyen de estos 7 criterios. Tienes el detalle en [cuánto cuesta una página web](https://pindia.es/blog/posts/precio-pagina-web-cantabria/).
 
@@ -138,7 +140,7 @@ Compruébalo con lo medible: que cargue en menos de 3 segundos (PageSpeed Insigh
 
 ### ¿Cuánto cuesta un diseño web profesional?
 
-Una web corporativa profesional a medida parte de unos 3.000 €, y se mueve de 3.500 a 7.000 € si lleva SEO trabajado, blog e integraciones. Compara los presupuestos por lo que incluyen (velocidad, SEO, accesibilidad, legal), no solo por el precio: una plantilla de 300 € que no te trae clientes es más cara que una web que sí lo hace.
+Una web corporativa profesional a medida parte de unos 4.500 €, y se mueve de 7.000 a 12.000 € si lleva SEO trabajado, blog e integraciones. Compara los presupuestos por lo que incluyen (velocidad, SEO, accesibilidad, legal), no solo por el precio: una plantilla de 300 € que no te trae clientes es más cara que una web que sí lo hace. Los precios no incluyen IVA.
 
 ### ¿El SEO va incluido en un diseño web profesional?
 
@@ -189,7 +191,7 @@ Si tu web es un canal para conseguir clientes, sí. Una pyme se juega más en ca
       "name": "¿Cuánto cuesta un diseño web profesional?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Una web corporativa profesional a medida parte de unos 3.000 €, y se mueve de 3.500 a 7.000 € si lleva SEO trabajado, blog e integraciones. Compara los presupuestos por lo que incluyen (velocidad, SEO, accesibilidad, legal), no solo por el precio: una plantilla de 300 € que no te trae clientes es más cara que una web que sí lo hace."
+        "text": "Una web corporativa profesional a medida parte de unos 4.500 €, y se mueve de 7.000 a 12.000 € si lleva SEO trabajado, blog e integraciones. Compara los presupuestos por lo que incluyen (velocidad, SEO, accesibilidad, legal), no solo por el precio: una plantilla de 300 € que no te trae clientes es más cara que una web que sí lo hace. Los precios no incluyen IVA."
       }
     },
     {

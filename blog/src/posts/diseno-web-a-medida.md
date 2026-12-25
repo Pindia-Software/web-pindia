@@ -115,7 +115,7 @@ Lo hemos comprobado: con una empresa de servicios profesionales rehicimos una so
 
 ## Cuánto cuesta una web a medida
 
-Depende del alcance, pero para situarte: **desde unos 3.000 €** una web a medida corporativa, frente a los 600-1.500 € de una plantilla. Una tienda online o una web con integraciones sube desde ahí.
+Depende del alcance, pero para situarte: **desde unos 4.500 €** una web a medida corporativa, frente a los 600-1.500 € de una plantilla. Una tienda online o una web con integraciones sube desde ahí. Los precios no incluyen IVA.
 
 Los factores que mueven el precio: número de páginas, funcionalidades, integraciones, idiomas y si los contenidos existen o hay que crearlos.
 
@@ -179,7 +179,7 @@ Una web diseñada y programada específicamente para tu empresa, en lugar de ada
 
 ### ¿Cuánto cuesta una web a medida?
 
-Desde unos 3.000 € una web corporativa, frente a 600-1.500 € de una plantilla. El precio depende del número de páginas, las funcionalidades, las integraciones y los idiomas. Compara siempre el coste a tres años, no el inicial.
+Desde unos 4.500 € una web corporativa, frente a 600-1.500 € de una plantilla. El precio depende del número de páginas, las funcionalidades, las integraciones y los idiomas. Compara siempre el coste a tres años, no el inicial. Los precios no incluyen IVA.
 
 ### ¿Cuál es la diferencia entre web a medida y plantilla?
 
@@ -230,7 +230,7 @@ Sí. Reduce el tiempo de las partes mecánicas del desarrollo, y eso baja precio
       "name": "¿Cuánto cuesta una web a medida?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Desde unos 3.000 € una web corporativa, frente a 600-1.500 € de una plantilla. El precio depende del número de páginas, las funcionalidades, las integraciones y los idiomas. Compara siempre el coste a tres años, no el inicial."
+        "text": "Desde unos 4.500 € una web corporativa, frente a 600-1.500 € de una plantilla. El precio depende del número de páginas, las funcionalidades, las integraciones y los idiomas. Compara siempre el coste a tres años, no el inicial. Los precios no incluyen IVA."
       }
     },
     {

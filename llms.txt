@@ -1,6 +1,6 @@
 # Pindia Software
 
-> Agencia de diseño web y desarrollo de software a medida en Santander (Cantabria, España). Webs a medida, rediseños, aplicaciones .NET, apps móviles y APIs para empresas. Presupuesto sin compromiso en 48 horas.
+> Agencia de diseño web y desarrollo de software a medida en Santander (Cantabria, España). Webs a medida, rediseños, aplicaciones .NET, apps móviles y APIs para empresas. Webs a medida desde 4.500 €; software y apps desde 15.000 €, con presupuesto a medida de 1.500 €. IVA no incluido.
 
 Pindia Software es una empresa de desarrollo de software y diseño web con sede en Santa Cruz de Bezana (Cantabria), a diez minutos de Santander. Trabaja con empresas de toda Cantabria y del resto de España. Contacto: info@pindia.es · +34 679 55 15 18 (también WhatsApp).
 
@@ -13,7 +13,7 @@ Pindia Software es una empresa de desarrollo de software y diseño web con sede 
 - [Tiendas online](https://pindia.es/servicios/tienda-online): Tiendas online a medida y sobre plataforma, integración con ERP y almacén, y precios por tramos.
 - [Desarrollo de software](https://pindia.es/servicios/desarrollo-software): Software a medida en .NET, ERPs e integraciones.
 - [Apps móviles y APIs](https://pindia.es/servicios/apps-mobile-api): Apps móviles multiplataforma e integraciones por API.
-- [Mantenimiento web](https://pindia.es/servicios/mantenimiento-web): Planes de mantenimiento desde 99 €/mes.
+- [Mantenimiento web](https://pindia.es/servicios/mantenimiento-web): Planes de mantenimiento desde 149 €/mes, IVA no incluido.
 - [Posicionamiento web](https://pindia.es/servicios/posicionamiento-web): SEO técnico y local para empresas de Santander y Cantabria.
 
 ## Producto propio
