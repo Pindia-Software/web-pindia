@@ -32,7 +32,7 @@ Antes que un número, entiende las palancas. Estas son las que de verdad cambian
 
 Una app a medida (multiplataforma, con funciones propias, backend e integraciones) parte de **15.000 €**\*.
 
-\* Depende del alcance y la funcionalidad del software a desarrollar. Para dar un precio hace falta un presupuesto riguroso, y ese trabajo se cobra: **1.500 €** por el presupuesto a medida. Los precios no incluyen IVA.
+\* Depende del alcance y la funcionalidad del software a desarrollar. Para dar un precio hace falta un presupuesto riguroso, y ese trabajo se cobra: **1.500 €** por el presupuesto a medida, que se descuentan si contratas el proyecto. Lo contamos en [cómo trabajamos](https://pindia.es/como-trabajamos/#presupuesto). Los precios no incluyen IVA.
 
 A partir de ahí, la única cifra fiable es un presupuesto cerrado tras analizar lo que necesitas.
 
@@ -57,7 +57,7 @@ Como referencia, un MVP funcional suele estar listo en **6 a 12 semanas**, y una
 
 ## Cómo lo hacemos en Pindia
 
-Analizamos lo que necesita tu app, te proponemos la opción técnica que mejor encaja (casi siempre **multiplataforma con .NET MAUI**) y preparamos un **presupuesto cerrado y detallado**. Es un trabajo de análisis y se cobra: 1.500 €, IVA no incluido. Y si vemos que con una web te sobra, te lo decimos: preferimos acertar a venderte de más.
+Analizamos lo que necesita tu app, te proponemos la opción técnica que mejor encaja (casi siempre **multiplataforma con .NET MAUI**) y preparamos un **presupuesto cerrado y detallado**. Es un trabajo de análisis y se cobra: 1.500 €, IVA no incluido, que se descuentan si contratas el proyecto. Y si vemos que con una web te sobra, te lo decimos: preferimos acertar a venderte de más.
 
 Al ser una empresa de desarrollo completa, tu app puede conectarse con el resto de tu software (tu web, tu ERP o tus APIs), con un solo proveedor para todo.
 
@@ -67,7 +67,7 @@ Al ser una empresa de desarrollo completa, tu app puede conectarse con el resto 
 
 ### ¿Cuánto cuesta hacer una app?
 
-Una app a medida parte de 15.000 €. Para dar un precio cerrado hacemos antes un presupuesto a medida, que cuesta 1.500 €. El precio depende del número de plataformas, la complejidad de las funciones, el backend y el diseño. Los precios no incluyen IVA.
+Una app a medida parte de 15.000 €. Para dar un precio cerrado hacemos antes un presupuesto a medida, que cuesta 1.500 € y se descuenta si contratas el proyecto. El precio depende del número de plataformas, la complejidad de las funciones, el backend y el diseño. Los precios no incluyen IVA.
 
 ### ¿Es más barato hacer una app para Android o para las dos plataformas?
 
@@ -101,7 +101,7 @@ Debería quedar claro desde el principio qué incluye el presupuesto: diseño, d
       "name": "¿Cuánto cuesta hacer una app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Una app a medida parte de 15.000 €. Para dar un precio cerrado hacemos antes un presupuesto a medida, que cuesta 1.500 €. El precio depende del número de plataformas, la complejidad de las funciones, el backend y el diseño. Los precios no incluyen IVA."
+        "text": "Una app a medida parte de 15.000 €. Para dar un precio cerrado hacemos antes un presupuesto a medida, que cuesta 1.500 € y se descuenta si contratas el proyecto. El precio depende del número de plataformas, la complejidad de las funciones, el backend y el diseño. Los precios no incluyen IVA."
       }
     },
     {
